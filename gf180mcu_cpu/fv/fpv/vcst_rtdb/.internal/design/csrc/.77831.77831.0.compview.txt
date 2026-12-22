@@ -1,0 +1,6 @@
+{"comelab":{"timestamp_begin":1781243214.385305662, "rt":3.41, "ut":1.14, "st":2.93}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1781243212.383764020}
+{"VCS_COMP_START_TIME": 1781243212.383764020}
+{"VCS_COMP_END_TIME": 1781243218.008963048}
+{"VCS_USER_OPTIONS": "-file /home/temporal11/digitalDesign/gf180mcu_cpu/fv/fpv/vcst_rtdb/.internal/design/elaborateCmd -Xvcstatic_extns=0x4 -Xvcstatic_extns=0x1000 -Xvcstatic_extns=0x100 +warn=noSM_CCE -units -error=IRRIPS -kdb=common_elab -Xufe=parallel:incrdump -kdb=incopt +warn=noKDB-ELAB-E -Xverdi_elab_opts=-saveLevel -verdi_opts -logdir /home/temporal11/digitalDesign/gf180mcu_cpu/fv/fpv/vcst_rtdb/verdi/elabcomLog  -Xvd_opts=,-ssy,-ssv,-ssz,-silent,+disable_message+C00373, -full64"}
+{"kdb": {"elabcom_name":"<Elabcom>", "log_dir":"/home/temporal11/digitalDesign/gf180mcu_cpu/fv/fpv/vcst_rtdb/.internal/design/cpu.exe.daidir/elabcomLog"}}

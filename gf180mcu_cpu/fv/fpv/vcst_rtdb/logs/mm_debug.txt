@@ -1,0 +1,36 @@
+2026-06-11 22:46:48 1781243208.99854 | INFO  | Process Limits
+	 Virual Memory -> no limit
+	 Time Limit -> no limit
+	 Stack Size -> no limit
+	 Data Segment -> no limit
+	 File Size -> no limit
+	 Lock Limit -> no limit
+	 CPU Time Limit -> no limit
+	 RSS  -> no limit
+	 Threads  -> 765081 
+Available Cores : 80
+SystemInfo : totalram=191336 freeram=179220 sharedram=277.871 bufferram=7.36719 totalswap=4096 freeswap=4096 procs= 3656
+Executable Args: /opt/Synopsys/vc_formal/X-2025.06-SP1-1/linux64/vcst/bin/svi,-mode64,-file,scripts/fpv_script.tcl,-server,-client,pc-064-243.cic.ipn.mxtemporal11,-session,vcst_rtdb,-fml_license_access,TIERED_ONLY,-fmode,_default,-new_verdi_comm,-x,,-y,,-pathmap,/tmp/specify_pathmap.txt77232pc-064-243.cic.ipn.mx
+
+2026-06-11 22:46:48 1781243208.179882 | INFO  | Share License key => 1381713385529475150 for master run  Old Key => 1381713385529475150
+2026-06-11 22:46:48 1781243208.279585 | INFO  | checkForHostInfo :: /vcwrapmasterhost hostInfoExists: 0
+2026-06-11 22:46:48 1781243208.279596 | INFO  |  hostInfoFile not found
+2026-06-11 22:46:48 1781243208.279598 | INFO  | checkForMmFlow 
+2026-06-11 22:46:48 1781243208.580996 | INFO  | registerSyncPoint: check_cdc cmdPtr: 0x19148000
+2026-06-11 22:46:48 1781243208.581011 | INFO  | registerSyncPoint: check_glitch cmdPtr: 0x1914a000
+2026-06-11 22:46:48 1781243208.581014 | INFO  | registerSyncPoint: check_hazard cmdPtr: 0x1914a550
+2026-06-11 22:46:48 1781243208.581017 | INFO  | registerSyncPoint: check_rdc cmdPtr: 0x19149000
+2026-06-11 22:46:48 1781243208.581020 | INFO  | registerSyncPoint: finish_distributed_run cmdPtr: 0x37266db0
+2026-06-11 22:46:48 1781243208.581025 | INFO  | registerSyncPoint: sync_active_scenarios cmdPtr: 0x381fcff0
+2026-06-11 22:46:48 1781243208.581028 | INFO  | registerSyncPoint: write_abstract_model cmdPtr: 0x3801e000
+2026-06-11 22:46:48 1781243208.581031 | INFO  | registerSyncPoint: write_constr_abstract_model cmdPtr: 0x19154000
+2026-06-11 22:46:48 1781243208.581035 | INFO  | Trigger point for reading scenarioSpecific/common files: check_rdc
+2026-06-11 22:46:48 1781243208.581037 | INFO  | Trigger point for reading scenarioSpecific/common files: check_hazard
+2026-06-11 22:46:48 1781243208.581039 | INFO  | Trigger point for reading scenarioSpecific/common files: check_glitch
+2026-06-11 22:46:48 1781243208.581041 | INFO  | Trigger point for reading scenarioSpecific/common files: check_cdc
+2026-06-11 22:46:51 1781243211.910844 | INFO  | restoreDesignForChildModes child: 0  designShare: 0 isDesignReadProcess: 0 designExists:0
+2026-06-11 22:46:51 1781243211.910855 | INFO  | .. don't restore design
+2026-06-11 22:46:58 1781243218.228434 | INFO  | saveDesignForChildModes: MM not enabled
+2026-06-11 22:50:23 1781243423.463143 | INFO  | shutdownHandler 0
+2026-06-11 22:50:23 1781243423.488617 | INFO  | MultiModeEnabled: 0 dbMerged: 0 Child: 0
+2026-06-11 22:50:23 1781243423.488635 | INFO  | exitChilds

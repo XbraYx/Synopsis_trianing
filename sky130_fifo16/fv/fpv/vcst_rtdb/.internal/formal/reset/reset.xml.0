@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<File version="1">
+	<State>
+		<Pair vector="512'bx" name="fifo_ram.ram" />
+		<Pair vector="1'b1" name="fv_fifo16_inst._SVAC_2_ended_reg" />
+		<Pair vector="1'bx" name="fv_fifo16_inst._SVAC_1_ended_reg" />
+		<Pair vector="1'b1" name="_BM_CLKGEN_.CSR0_2" />
+		<Pair vector="4'b0" name="rd_pt" />
+		<Pair vector="4'b0" name="wr_pt" />
+		<Pair vector="4'b0" name="entries" />
+	</State>
+	<Input>
+		<Pair vector="1'bx" name="clk" />
+		<Pair vector="32'bx" name="data_i" />
+		<Pair vector="1'bx" name="rd_en" />
+		<Pair vector="1'b0" name="rst" />
+		<Pair vector="1'bx" name="wr_en" />
+		<Pair vector="1'bx" name="fv_fifo16_inst._SVAC_2_states" />
+		<Pair vector="1'bx" name="fv_fifo16_inst._SVAC_1_states" />
+		<Pair vector="1'b1" name="_atZero" />
+	</Input>
+</File>

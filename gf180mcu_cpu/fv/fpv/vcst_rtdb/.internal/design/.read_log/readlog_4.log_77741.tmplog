@@ -1,0 +1,80 @@
+BEGIN_VIOLATION
+RULE_NAME:IPDW
+FILE_NAME:/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv
+LINE_NUMBER:31
+VCS_SEVERITY:Warning
+MESSAGE:  Second declaration for identifier &apos;din_1&apos; ignoredVCST_RETIdentifier &apos;din_1&apos; previously declared as input port. VCST_RET[/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv, 8]
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:IPDW
+FILE_NAME:/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv
+LINE_NUMBER:32
+VCS_SEVERITY:Warning
+MESSAGE:  Second declaration for identifier &apos;dout_low&apos; ignoredVCST_RETIdentifier &apos;dout_low&apos; previously declared as output port. VCST_RET[/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv, 15]
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:IPDW
+FILE_NAME:/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv
+LINE_NUMBER:33
+VCS_SEVERITY:Warning
+MESSAGE:  Second declaration for identifier &apos;dout_high&apos; ignoredVCST_RETIdentifier &apos;dout_high&apos; previously declared as output port. VCST_RET[/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv, 14]
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:IPDW
+FILE_NAME:/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv
+LINE_NUMBER:46
+VCS_SEVERITY:Warning
+MESSAGE:  Second declaration for identifier &apos;selmux2&apos; ignoredVCST_RETIdentifier &apos;selmux2&apos; previously declared as logic. VCST_RET[/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv, 34]
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:IPDW
+FILE_NAME:/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv
+LINE_NUMBER:145
+VCS_SEVERITY:Warning
+MESSAGE:  Second declaration for identifier &apos;operand_a&apos; ignoredVCST_RETIdentifier &apos;operand_a&apos; previously declared as logic. VCST_RET[/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv, 26]
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:IPDW
+FILE_NAME:/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv
+LINE_NUMBER:161
+VCS_SEVERITY:Warning
+MESSAGE:  Second declaration for identifier &apos;operand_b&apos; ignoredVCST_RETIdentifier &apos;operand_b&apos; previously declared as logic. VCST_RET[/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv, 27]
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:IPDW
+FILE_NAME:/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv
+LINE_NUMBER:177
+VCS_SEVERITY:Warning
+MESSAGE:  Second declaration for identifier &apos;alu_result&apos; ignoredVCST_RETIdentifier &apos;alu_result&apos; previously declared as logic. VCST_RET[/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv, 25]
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:IPDW
+FILE_NAME:/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv
+LINE_NUMBER:179
+VCS_SEVERITY:Warning
+MESSAGE:  Second declaration for identifier &apos;alu_zero&apos; ignoredVCST_RETIdentifier &apos;alu_zero&apos; previously declared as logic. VCST_RET[/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv, 29]
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:IPDW
+FILE_NAME:/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv
+LINE_NUMBER:180
+VCS_SEVERITY:Warning
+MESSAGE:  Second declaration for identifier &apos;alu_error&apos; ignoredVCST_RETIdentifier &apos;alu_error&apos; previously declared as logic. VCST_RET[/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv, 30]
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:IPDW
+FILE_NAME:/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv
+LINE_NUMBER:245
+VCS_SEVERITY:Warning
+MESSAGE:  Second declaration for identifier &apos;output_reg_q&apos; ignoredVCST_RETIdentifier &apos;output_reg_q&apos; previously declared as logic. VCST_RET[/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv, 28]
+END_VIOLATION
+

@@ -1,0 +1,779 @@
+===============================================================================
+Module : prueba_tb
+===============================================================================
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 68.18 100.00  36.36 --     --     
+
+Source File(s) : 
+
+/home/temporal11/digitalDesign/sky130_traffic_light_2/simulation/prueba_tb.sv
+
+Module self-instances :
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME      
+ 68.18 100.00  36.36 --     --     prueba_tb 
+
+
+
+-------------------------------------------------------------------------------
+Line Coverage for Module : prueba_tb
+
+             Line No.   Total   Covered  Percent
+TOTAL                       68       68   100.00
+INITIAL            38       62       62   100.00
+INITIAL           102        1        1   100.00
+INITIAL           106        3        3   100.00
+INITIAL           126        2        2   100.00
+
+37                      initial begin : start 
+38         1/1              clk = 0; 
+39         1/1              rst = 1;
+40                          
+41         1/1              $display("=== Iniciando Simulación de Semáforos ===");
+42         1/1              $display("Código de colores: 001=Rojo | 010=Verde | 100=Amarillo");
+43                          
+44         2/2              #20;
+45         1/1              rst = 0;
+46                          
+47         1/1              $display("\n--- Reset desactivado, comienza simulación ---");
+48         2/2              #1000;  // Aumenta a 1000ns para ver al menos 2 ciclos completos
+49         1/1              rst = 1;
+50         2/2              #30;
+51         1/1              $display("\n--- Reset activado, finalizando simulación ---");
+52         1/1              rst = 0;
+53         2/2              #200;
+54                      
+55                          //=====================================================
+56                      // Verificar reset desde cada estado
+57                      //=====================================================
+58                      
+59                          // Reset desde state 1
+60         2/2              wait(DUT.state == 1);
+61         2/2              @(posedge clk);
+62         1/1              rst = 1;
+63         2/2              @(posedge clk);
+64         1/1              rst = 0;
+65                      
+66                          // Reset desde state 2
+67         2/2              wait(DUT.state == 2);
+68         2/2              @(posedge clk);
+69         1/1              rst = 1;
+70         2/2              @(posedge clk);
+71         1/1              rst = 0;
+72                      
+73                          // Reset desde state 3
+74         2/2              wait(DUT.state == 3);
+75         2/2              @(posedge clk);
+76         1/1              rst = 1;
+77         2/2              @(posedge clk);
+78         1/1              rst = 0;
+79                      
+80                          // Reset desde state 4
+81         2/2              wait(DUT.state == 4);
+82         2/2              @(posedge clk);
+83         1/1              rst = 1;
+84         2/2              @(posedge clk);
+85         1/1              rst = 0;
+86                      
+87                          // Reset desde state 5
+88         2/2              wait(DUT.state == 5);
+89         2/2              @(posedge clk);
+90         1/1              rst = 1;
+91         2/2              @(posedge clk);
+92         1/1              rst = 0;
+93                      
+94                          // Dejar correr algunos ciclos más
+95         3/3              repeat(50) @(posedge clk);
+                        REPEAT_FALSE
+96                          
+97         1/1              $info("Simulation completed ✅ ✅ ✅");
+98         1/1              $finish;
+99                      end
+100                     
+101                     initial begin
+102        1/1              $monitor("%0t ns | rst=%b | state=%0d | time_counter=%0d | S1=%b | S2=%b", $time, rst, DUT.state, DUT.time_counter, S1, S2);
+103                     end
+104                     
+105                     initial begin
+106        3/3              forever #10 clk = ~clk;
+107                     end
+108                     
+109                     //-------------------------------------------------------------------
+110                     // Stimuli
+111                     //-------------------------------------------------------------------
+112                     
+113                     
+114                     
+115                     //-------------------------------------------------------------------
+116                     // Tasks Definitions
+117                     //-------------------------------------------------------------------
+118                     
+119                     
+120                     
+121                     //-------------------------------------------------------------------
+122                     // FSDB Dump
+123                     //-------------------------------------------------------------------
+124                     
+125                     initial begin
+126        1/1          	$fsdbDumpfile("waveform.fsdb");
+127        1/1          	$fsdbDumpvars(0, DUT, "+all");	
+
+-------------------------------------------------------------------------------
+Toggle Coverage for Module : prueba_tb
+                Total Covered Percent 
+Totals          6     4       66.67   
+Total Bits      44    16      36.36   
+Total Bits 0->1 22    8       36.36   
+Total Bits 1->0 22    8       36.36   
+
+                              
+Signals          6  4  66.67  
+Signal Bits      44 16 36.36  
+Signal Bits 0->1 22 8  36.36  
+Signal Bits 1->0 22 8  36.36  
+
+Signal Details
+           Toggle Toggle 1->0 Toggle 0->1 
+clk        Yes    Yes         Yes         
+rst        Yes    Yes         Yes         
+disp1[6:0] No     No          No          
+disp2[6:0] No     No          No          
+S1[2:0]    Yes    Yes         Yes         
+S2[2:0]    Yes    Yes         Yes         
+
+
+-------------------------------------------------------------------------------
+===============================================================================
+Module Instance : prueba_tb
+===============================================================================
+
+Instance :
+
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 68.18 100.00  36.36 --     --     
+
+
+Instance's subtree :
+
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 91.55  96.75  75.00 100.00  94.44 
+
+
+Module : 
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME      
+ 68.18 100.00  36.36 --     --     prueba_tb 
+
+
+Parent : 
+
+none
+----------------
+
+
+Subtrees :
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME 
+ 96.50  94.19  97.37 100.00  94.44 DUT  
+
+
+
+-------------------------------------------------------------------------------
+Since this is the module's only instance, the coverage report is the same as for the module.
+===============================================================================
+Module : prueba
+===============================================================================
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 96.50  94.19  97.37 100.00  94.44 
+
+Source File(s) : 
+
+/home/temporal11/digitalDesign/sky130_traffic_light_2/simulation/../rtl/prueba.sv
+
+Module self-instances :
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME          
+ 96.50  94.19  97.37 100.00  94.44 prueba_tb.DUT 
+
+
+
+-------------------------------------------------------------------------------
+Line Coverage for Module : prueba
+
+             Line No.   Total   Covered  Percent
+TOTAL                       86       81    94.19
+ROUTINE            50       12       12   100.00
+ALWAYS             77        2        2   100.00
+ALWAYS             87       72       67    93.06
+
+49                      
+50         1/1              case(num)
+51                      
+52         1/1                  4'd0: seven_seg = 7'b1000000;
+53         1/1                  4'd1: seven_seg = 7'b1111001;
+54         1/1                  4'd2: seven_seg = 7'b0100100;
+55         1/1                  4'd3: seven_seg = 7'b0110000;
+56         1/1                  4'd4: seven_seg = 7'b0011001;
+57         1/1                  4'd5: seven_seg = 7'b0010010;
+58         1/1                  4'd6: seven_seg = 7'b0000010;
+59         1/1                  4'd7: seven_seg = 7'b1111000;
+60         1/1                  4'd8: seven_seg = 7'b0000000;
+61         1/1                  4'd9: seven_seg = 7'b0010000;
+62                      
+63                              default:
+64         1/1                      seven_seg = 7'b1111111;
+65                      
+66                          endcase
+67                      
+68                      end
+69                      
+70                      endfunction
+71                      
+72                      //--------------------------------------------------
+73                      // Displays
+74                      //--------------------------------------------------
+75                      
+76                      always @(*) begin
+77         1/1              disp1 = seven_seg(countdown1);
+78         1/1              disp2 = seven_seg(countdown2);
+79                      end
+80                      
+81                      //--------------------------------------------------
+82                      // FSM
+83                      //--------------------------------------------------
+84                      
+85                      always @(posedge clk) begin
+86                      
+87         1/1              if (rst) begin
+88                      
+89         1/1                  state        <= ST_S1_GREEN;
+90         1/1                  time_counter <= 0;
+91         1/1                  toggle       <= 0;
+92                      
+93         1/1                  S1 <= GREEN;
+94         1/1                  S2 <= RED;
+95                      
+96         1/1                  countdown1 <= 11;
+97         1/1                  countdown2 <= 11;
+98                      
+99                          end
+100                         else begin
+101                     
+102        1/1                  case (state)
+103                     
+104                             //--------------------------------------------------
+105                             // Estado 0
+106                             //--------------------------------------------------
+107                     
+108                             ST_S1_GREEN: begin
+109                     
+110        1/1                      S1 <= GREEN;
+111        1/1                      S2 <= RED;
+112                     
+113        1/1                      countdown1 <= 11 - time_counter;
+114        1/1                      countdown2 <= 11;
+115                     
+116        1/1                      if (time_counter < 4) begin
+117        1/1                          time_counter <= time_counter + 1;
+118                                 end
+119                                 else begin
+120        1/1                          state <= ST_S1_YELLOW;
+121        1/1                          time_counter <= 0;
+122                                 end
+123                     
+124                             end
+125                     
+126                             //--------------------------------------------------
+127                             // Estado 1
+128                             //--------------------------------------------------
+129                     
+130                             ST_S1_YELLOW: begin
+131                     
+132        1/1                      S1 <= YELLOW;
+133        1/1                      S2 <= RED;
+134                     
+135        1/1                      countdown1 <= 6 - time_counter;
+136        1/1                      countdown2 <= 6;
+137                     
+138        1/1                      if (time_counter < 2) begin
+139        1/1                          time_counter <= time_counter + 1;
+140                                 end
+141                                 else begin
+142        1/1                          state <= ST_S1_FLASH;
+143        1/1                          time_counter <= 0;
+144                                 end
+145                     
+146                             end
+147                     
+148                             //--------------------------------------------------
+149                             // Estado 2
+150                             //--------------------------------------------------
+151                     
+152                             ST_S1_FLASH: begin
+153                     
+154        1/1                      S2 <= RED;
+155                     
+156        1/1                      countdown1 <= 4 - time_counter;
+157        1/1                      countdown2 <= 4;
+158                     
+159        1/1                      if (toggle)
+160        1/1                          S1 <= YELLOW;
+161                                 else
+162        1/1                          S1 <= OFF;
+163                     
+164        1/1                      toggle <= ~toggle;
+165                     
+166        1/1                      if (time_counter < 4) begin
+167        1/1                          time_counter <= time_counter + 1;
+168                                 end
+169                                 else begin
+170                     
+171        1/1                          S1 <= OFF;
+172                     
+173        1/1                          state <= ST_S2_GREEN;
+174                     
+175        1/1                          time_counter <= 0;
+176        1/1                          toggle <= 0;
+177                     
+178                                 end
+179                     
+180                             end
+181                     
+182                             //--------------------------------------------------
+183                             // Estado 3
+184                             //--------------------------------------------------
+185                     
+186                             ST_S2_GREEN: begin
+187                     
+188        1/1                      S1 <= RED;
+189        1/1                      S2 <= GREEN;
+190                     
+191        1/1                      countdown1 <= 11;
+192        1/1                      countdown2 <= 11 - time_counter;
+193                     
+194        1/1                      if (time_counter < 4) begin
+195        1/1                          time_counter <= time_counter + 1;
+196                                 end
+197                                 else begin
+198        1/1                          state <= ST_S2_YELLOW;
+199        1/1                          time_counter <= 0;
+200                                 end
+201                     
+202                             end
+203                     
+204                             //--------------------------------------------------
+205                             // Estado 4
+206                             //--------------------------------------------------
+207                     
+208                             ST_S2_YELLOW: begin
+209                     
+210        1/1                      S1 <= RED;
+211        1/1                      S2 <= YELLOW;
+212                     
+213        1/1                      countdown1 <= 6;
+214        1/1                      countdown2 <= 6 - time_counter;
+215                     
+216        1/1                      if (time_counter < 2) begin
+217        1/1                          time_counter <= time_counter + 1;
+218                                 end
+219                                 else begin
+220        1/1                          state <= ST_S2_FLASH;
+221        1/1                          time_counter <= 0;
+222                                 end
+223                     
+224                             end
+225                     
+226                             //--------------------------------------------------
+227                             // Estado 5
+228                             //--------------------------------------------------
+229                     
+230                             ST_S2_FLASH: begin
+231                     
+232        1/1                      S1 <= RED;
+233                     
+234        1/1                      countdown1 <= 4;
+235        1/1                      countdown2 <= 4 - time_counter;
+236                     
+237        1/1                      if (toggle)
+238        1/1                          S2 <= YELLOW;
+239                                 else
+240        1/1                          S2 <= OFF;
+241                     
+242        1/1                      toggle <= ~toggle;
+243                     
+244        1/1                      if (time_counter < 4) begin
+245        1/1                          time_counter <= time_counter + 1;
+246                                 end
+247                                 else begin
+248                     
+249        1/1                          S2 <= OFF;
+250                     
+251        1/1                          state <= ST_S1_GREEN;
+252                     
+253        1/1                          time_counter <= 0;
+254        1/1                          toggle <= 0;
+255                     
+256                                 end
+257                     
+258                             end
+259                     
+260                             //--------------------------------------------------
+261                             // Default
+262                             //--------------------------------------------------
+263                     
+264                             default: begin
+265                     
+266        0/1     ==>              state        <= ST_S1_GREEN;
+267        0/1     ==>              time_counter <= 0;
+268        0/1     ==>              toggle       <= 0;
+269                     
+270        0/1     ==>              S1 <= GREEN;
+271        0/1     ==>              S2 <= RED;
+
+-------------------------------------------------------------------------------
+Toggle Coverage for Module : prueba
+                Total Covered Percent 
+Totals          11    10      90.91   
+Total Bits      76    74      97.37   
+Total Bits 0->1 38    37      97.37   
+Total Bits 1->0 38    37      97.37   
+
+                            
+Ports          6  6  100.00 
+Port Bits      44 44 100.00 
+Port Bits 0->1 22 22 100.00 
+Port Bits 1->0 22 22 100.00 
+
+                              
+Signals          5  4  80.00  
+Signal Bits      32 30 93.75  
+Signal Bits 0->1 16 15 93.75  
+Signal Bits 1->0 16 15 93.75  
+
+Port Details
+           Toggle Toggle 1->0 Toggle 0->1 Direction 
+clk        Yes    Yes         Yes         INPUT     
+rst        Yes    Yes         Yes         INPUT     
+S1[2:0]    Yes    Yes         Yes         OUTPUT    
+S2[2:0]    Yes    Yes         Yes         OUTPUT    
+disp1[6:0] Yes    Yes         Yes         OUTPUT    
+disp2[6:0] Yes    Yes         Yes         OUTPUT    
+
+Signal Details
+                  Toggle Toggle 1->0 Toggle 0->1 
+time_counter[2:0] Yes    Yes         Yes         
+time_counter[3]   No     No          No          
+state[2:0]        Yes    Yes         Yes         
+toggle            Yes    Yes         Yes         
+countdown1[3:0]   Yes    Yes         Yes         
+countdown2[3:0]   Yes    Yes         Yes         
+
+
+-------------------------------------------------------------------------------
+FSM Coverage for Module : prueba
+Summary for FSM :: state
+            Total Covered Percent                         
+States      6     6       100.00  (Not included in score) 
+Transitions 10    10      100.00                          
+Sequences   0     0                                       
+
+State, Transition and Sequence Details for FSM :: state
+-------------------------------------------------------------------------------
+states       Line No. Covered 
+ST_S1_FLASH  142      Covered 
+ST_S1_GREEN  89       Covered 
+ST_S1_YELLOW 120      Covered 
+ST_S2_FLASH  220      Covered 
+ST_S2_GREEN  173      Covered 
+ST_S2_YELLOW 198      Covered 
+
+transitions               Line No. Covered 
+ST_S1_FLASH->ST_S1_GREEN  89       Covered 
+ST_S1_FLASH->ST_S2_GREEN  173      Covered 
+ST_S1_GREEN->ST_S1_YELLOW 120      Covered 
+ST_S1_YELLOW->ST_S1_FLASH 142      Covered 
+ST_S1_YELLOW->ST_S1_GREEN 89       Covered 
+ST_S2_FLASH->ST_S1_GREEN  89       Covered 
+ST_S2_GREEN->ST_S1_GREEN  89       Covered 
+ST_S2_GREEN->ST_S2_YELLOW 198      Covered 
+ST_S2_YELLOW->ST_S1_GREEN 89       Covered 
+ST_S2_YELLOW->ST_S2_FLASH 220      Covered 
+
+
+-------------------------------------------------------------------------------
+Branch Coverage for Module : prueba
+         Line No. Total Covered Percent 
+Branches          18    17      94.44   
+IF       87       18    17      94.44   
+
+
+87             if (rst) begin
+               -1-  
+88         
+89                 state        <= ST_S1_GREEN;
+                   ==>
+90                 time_counter <= 0;
+91                 toggle       <= 0;
+92         
+93                 S1 <= GREEN;
+94                 S2 <= RED;
+95         
+96                 countdown1 <= 11;
+97                 countdown2 <= 11;
+98         
+99             end
+100            else begin
+101        
+102                case (state)
+                   -2-  
+103        
+104                //--------------------------------------------------
+105                // Estado 0
+106                //--------------------------------------------------
+107        
+108                ST_S1_GREEN: begin
+109        
+110                    S1 <= GREEN;
+111                    S2 <= RED;
+112        
+113                    countdown1 <= 11 - time_counter;
+114                    countdown2 <= 11;
+115        
+116                    if (time_counter < 4) begin
+                       -3-  
+117                        time_counter <= time_counter + 1;
+                           ==>
+118                    end
+119                    else begin
+120                        state <= ST_S1_YELLOW;
+                           ==>
+121                        time_counter <= 0;
+122                    end
+123        
+124                end
+125        
+126                //--------------------------------------------------
+127                // Estado 1
+128                //--------------------------------------------------
+129        
+130                ST_S1_YELLOW: begin
+131        
+132                    S1 <= YELLOW;
+133                    S2 <= RED;
+134        
+135                    countdown1 <= 6 - time_counter;
+136                    countdown2 <= 6;
+137        
+138                    if (time_counter < 2) begin
+                       -4-  
+139                        time_counter <= time_counter + 1;
+                           ==>
+140                    end
+141                    else begin
+142                        state <= ST_S1_FLASH;
+                           ==>
+143                        time_counter <= 0;
+144                    end
+145        
+146                end
+147        
+148                //--------------------------------------------------
+149                // Estado 2
+150                //--------------------------------------------------
+151        
+152                ST_S1_FLASH: begin
+153        
+154                    S2 <= RED;
+155        
+156                    countdown1 <= 4 - time_counter;
+157                    countdown2 <= 4;
+158        
+159                    if (toggle)
+                       -5-  
+160                        S1 <= YELLOW;
+                           ==>
+161                    else
+162                        S1 <= OFF;
+                           ==>
+163        
+164                    toggle <= ~toggle;
+165        
+166                    if (time_counter < 4) begin
+                       -6-  
+167                        time_counter <= time_counter + 1;
+                           ==>
+168                    end
+169                    else begin
+170        
+171                        S1 <= OFF;
+                           ==>
+172        
+173                        state <= ST_S2_GREEN;
+174        
+175                        time_counter <= 0;
+176                        toggle <= 0;
+177        
+178                    end
+179        
+180                end
+181        
+182                //--------------------------------------------------
+183                // Estado 3
+184                //--------------------------------------------------
+185        
+186                ST_S2_GREEN: begin
+187        
+188                    S1 <= RED;
+189                    S2 <= GREEN;
+190        
+191                    countdown1 <= 11;
+192                    countdown2 <= 11 - time_counter;
+193        
+194                    if (time_counter < 4) begin
+                       -7-  
+195                        time_counter <= time_counter + 1;
+                           ==>
+196                    end
+197                    else begin
+198                        state <= ST_S2_YELLOW;
+                           ==>
+199                        time_counter <= 0;
+200                    end
+201        
+202                end
+203        
+204                //--------------------------------------------------
+205                // Estado 4
+206                //--------------------------------------------------
+207        
+208                ST_S2_YELLOW: begin
+209        
+210                    S1 <= RED;
+211                    S2 <= YELLOW;
+212        
+213                    countdown1 <= 6;
+214                    countdown2 <= 6 - time_counter;
+215        
+216                    if (time_counter < 2) begin
+                       -8-  
+217                        time_counter <= time_counter + 1;
+                           ==>
+218                    end
+219                    else begin
+220                        state <= ST_S2_FLASH;
+                           ==>
+221                        time_counter <= 0;
+222                    end
+223        
+224                end
+225        
+226                //--------------------------------------------------
+227                // Estado 5
+228                //--------------------------------------------------
+229        
+230                ST_S2_FLASH: begin
+231        
+232                    S1 <= RED;
+233        
+234                    countdown1 <= 4;
+235                    countdown2 <= 4 - time_counter;
+236        
+237                    if (toggle)
+                       -9-  
+238                        S2 <= YELLOW;
+                           ==>
+239                    else
+240                        S2 <= OFF;
+                           ==>
+241        
+242                    toggle <= ~toggle;
+243        
+244                    if (time_counter < 4) begin
+                       -10-  
+245                        time_counter <= time_counter + 1;
+                           ==>
+246                    end
+247                    else begin
+248        
+249                        S2 <= OFF;
+                           ==>
+250        
+251                        state <= ST_S1_GREEN;
+252        
+253                        time_counter <= 0;
+254                        toggle <= 0;
+255        
+256                    end
+257        
+258                end
+259        
+260                //--------------------------------------------------
+261                // Default
+262                //--------------------------------------------------
+263        
+264                default: begin
+265        
+266                    state        <= ST_S1_GREEN;
+                       ==>
+
+Branches:
+
+-1- -2-           -3- -4- -5- -6- -7- -8- -9- -10- Status      
+1   -             -   -   -   -   -   -   -   -    Covered     
+0   ST_S1_GREEN   1   -   -   -   -   -   -   -    Covered     
+0   ST_S1_GREEN   0   -   -   -   -   -   -   -    Covered     
+0   ST_S1_YELLOW  -   1   -   -   -   -   -   -    Covered     
+0   ST_S1_YELLOW  -   0   -   -   -   -   -   -    Covered     
+0   ST_S1_FLASH   -   -   1   -   -   -   -   -    Covered     
+0   ST_S1_FLASH   -   -   0   -   -   -   -   -    Covered     
+0   ST_S1_FLASH   -   -   -   1   -   -   -   -    Covered     
+0   ST_S1_FLASH   -   -   -   0   -   -   -   -    Covered     
+0   ST_S2_GREEN   -   -   -   -   1   -   -   -    Covered     
+0   ST_S2_GREEN   -   -   -   -   0   -   -   -    Covered     
+0   ST_S2_YELLOW  -   -   -   -   -   1   -   -    Covered     
+0   ST_S2_YELLOW  -   -   -   -   -   0   -   -    Covered     
+0   ST_S2_FLASH   -   -   -   -   -   -   1   -    Covered     
+0   ST_S2_FLASH   -   -   -   -   -   -   0   -    Covered     
+0   ST_S2_FLASH   -   -   -   -   -   -   -   1    Covered     
+0   ST_S2_FLASH   -   -   -   -   -   -   -   0    Covered     
+0   default       -   -   -   -   -   -   -   -    Not Covered 
+
+
+-------------------------------------------------------------------------------
+===============================================================================
+Module Instance : prueba_tb.DUT
+===============================================================================
+
+Instance :
+
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 96.50  94.19  97.37 100.00  94.44 
+
+
+Instance's subtree :
+
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 96.50  94.19  97.37 100.00  94.44 
+
+
+Module : 
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME   
+ 96.50  94.19  97.37 100.00  94.44 prueba 
+
+
+Parent : 
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME      
+ 68.18 100.00  36.36 --     --     prueba_tb 
+
+
+Subtrees :
+
+
+no children
+----------------
+
+
+-------------------------------------------------------------------------------
+Since this is the module's only instance, the coverage report is the same as for the module.

@@ -1,0 +1,17 @@
+Warning: The congestion map is out dated. Specify -rerun_global_router option to regenerate one.
+
+****************************************
+Report : congestion
+Design : cpu_WIDTH8_MEM_DEPTH256
+Version: X-2025.06-SP2
+Date   : Fri Jun 12 01:58:43 2026
+****************************************
+
+Layer     |    overflow     |              # GRCs has
+Name      |  total  |  max  | overflow (%)      | max overflow
+---------------------------------------------------------------
+Both Dirs |      83 |     3 |      73  ( 0.02%) |       1
+H routing |      33 |     1 |      33  ( 0.02%) |      33
+V routing |      50 |     3 |      40  ( 0.03%) |       1
+
+1

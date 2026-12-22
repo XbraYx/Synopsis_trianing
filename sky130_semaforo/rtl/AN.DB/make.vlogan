@@ -1,0 +1,12 @@
+
+VLOGAN	= vlogan
+VLOGAN_OPT	= -full64 -full64
+
+all :		_VCSgd_XeFzj_1.db \
+
+
+
+_VCSgd_XeFzj_1.db :	counter.sv 
+		${VLOGAN}  ${VLOGAN_OPT} counter.sv
+
+

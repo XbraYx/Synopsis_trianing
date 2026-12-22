@@ -1,0 +1,465 @@
+
+                                   VC Static 
+
+              Version X-2025.06-SP1-1 for linux64 - Oct 16, 2025 
+
+                    Copyright (c) 2010 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+restore_session -level default
+
+PROGRESS_UPDATE: Running: (2026-06-11 22:46:48)   3.27s (Session active)
+MasterSourceFile scripts/fpv_script.tcl
+#->
+#································································
+# 						Proyecto Kutsari						#
+#································································
+#----------------------------------------------------------------
+# Search Path and Logic Library Setup
+#----------------------------------------------------------------
+set DESIGN_NAME "cpu"
+set INPUTS_DIR	"/home/temporal11/digitalDesign/gf180mcu_cpu/rtl"
+#----------------------------------------------------------------
+# Analyze RTL & Properties
+#----------------------------------------------------------------
+set_fml_appmode FPV 
+#
+analyze -format sverilog -vcs $INPUTS_DIR/ALU.sv 
+analyze -format sverilog -vcs $INPUTS_DIR/control.sv
+analyze -format sverilog -vcs $INPUTS_DIR/memory.sv
+analyze -format sverilog -vcs $INPUTS_DIR/reg_en.sv
+analyze -format sverilog -vcs $INPUTS_DIR/${DESIGN_NAME}.sv 
+Warning-[IPDW] Identifier previously declared
+/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv, 31
+  Second declaration for identifier 'din_1' ignored
+  Identifier 'din_1' previously declared as input port. 
+  [/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv, 8]
+
+Warning-[IPDW] Identifier previously declared
+/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv, 32
+  Second declaration for identifier 'dout_low' ignored
+  Identifier 'dout_low' previously declared as output port. 
+  [/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv, 15]
+
+Warning-[IPDW] Identifier previously declared
+/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv, 33
+  Second declaration for identifier 'dout_high' ignored
+  Identifier 'dout_high' previously declared as output port. 
+  [/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv, 14]
+
+Warning-[IPDW] Identifier previously declared
+/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv, 46
+  Second declaration for identifier 'selmux2' ignored
+  Identifier 'selmux2' previously declared as logic. 
+  [/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv, 34]
+
+Warning-[IPDW] Identifier previously declared
+/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv, 145
+  Second declaration for identifier 'operand_a' ignored
+  Identifier 'operand_a' previously declared as logic. 
+  [/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv, 26]
+
+Warning-[IPDW] Identifier previously declared
+/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv, 161
+  Second declaration for identifier 'operand_b' ignored
+  Identifier 'operand_b' previously declared as logic. 
+  [/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv, 27]
+
+Warning-[IPDW] Identifier previously declared
+/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv, 177
+  Second declaration for identifier 'alu_result' ignored
+  Identifier 'alu_result' previously declared as logic. 
+  [/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv, 25]
+
+Warning-[IPDW] Identifier previously declared
+/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv, 179
+  Second declaration for identifier 'alu_zero' ignored
+  Identifier 'alu_zero' previously declared as logic. 
+  [/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv, 29]
+
+Warning-[IPDW] Identifier previously declared
+/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv, 180
+  Second declaration for identifier 'alu_error' ignored
+  Identifier 'alu_error' previously declared as logic. 
+  [/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv, 30]
+
+Warning-[IPDW] Identifier previously declared
+/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv, 245
+  Second declaration for identifier 'output_reg_q' ignored
+  Identifier 'output_reg_q' previously declared as logic. 
+  [/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv, 28]
+
+#
+analyze -format sverilog fpv_properties_tb.sv 
+#----------------------------------------------------------------
+# ELABORATE
+#----------------------------------------------------------------
+elaborate $DESIGN_NAME -parameters WIDTH=8 -parameters MEM_DEPTH=256 -sva
+Warning: duplicate option '-parameters' overrides previous value. (CMD-018)
+[Warning] COM_OPT009: 'search_path' has not been set.
+[Warning] COM_OPT010: 'link_library' has not been set.
+Doing common elaboration 
+assign 256 /cpu/MEM_DEPTH (global:vcst_rtdb/.internal/design/param.list:1)
+
+Warning-[TFIPC] Too few instance port connections
+fpv_properties_tb.sv, 255
+cpu, "fv_cpu fv_cpu_inst( .clk (clk),  .rst (rst),  .cpu_rdy (cpu_rdy),  .zero (zero),  .error (error),  .memoryRead (memoryRead),  .memoryWrite (memoryWrite),  .opcode (opcode),  .out_error_reg_en (out_error_reg_en),  .aluin_reg_en (aluin_reg_en),  .alu_result (alu_result),  .operand_a (operand_a),  .operand_b (operand_b),  .output_reg_q (output_reg_q),  .din_1 (din_1),  .dout_low (dout_low),  .dout_high (dout_high),  .selmux2 (selmux2));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+Warning-[SIOB] Select index out of bounds
+/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv, 280
+"output_reg_q[((2 * WIDTH) - 1):WIDTH]"
+  The select index is out of declared bounds : [7:0].
+  In module : cpu.
+
+Warning-[PCWM-W] Port connection width mismatch
+/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv, 74
+"control control( .clk (clk),  .rst (rst),  .cmd_in (cmd_reg_q),  .cpu_rdy (cpu_rdy),  .data_cmd_reg_en (data_cmd_reg_en),  .aluin_reg_en (aluin_reg_en),  .out_error_reg_en (out_error_reg_en),  .memoryRead (memoryRead),  .memoryWrite (memoryWrite),  .selmux2 (selmux2),  .nvalid_data (nvalid_data),  .in_select_a (in_select_a),  .in_select_b (in_select_b),  .opcode (opcode));"
+  The following 3-bit expression is connected to 4-bit port "opcode" of module
+  "control", instance "control".
+  Expression: opcode
+  Instantiated module defined at: 
+  "/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/control.sv", 1
+  Use +lint=PCWM for more details.
+
+Warning-[PCWM-W] Port connection width mismatch
+/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv, 149
+"reg_en #(WIDTH) reg_a( .clk (clk),  .rst (rst),  .en (aluin_reg_en),  .d (mux_a_out),  .q (operand_a));"
+  The following 1-bit expression is connected to 8-bit port "q" of module 
+  "reg_en", instance "reg_a".
+  Expression: operand_a
+  Instantiated module defined at: 
+  "/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/reg_en.sv", 1
+  Use +lint=PCWM for more details.
+
+Warning-[PCWM-W] Port connection width mismatch
+/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv, 165
+"reg_en #(WIDTH) reg_b( .clk (clk),  .rst (rst),  .en (aluin_reg_en),  .d (mux_b_out),  .q (operand_b));"
+  The following 1-bit expression is connected to 8-bit port "q" of module 
+  "reg_en", instance "reg_b".
+  Expression: operand_b
+  Instantiated module defined at: 
+  "/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/reg_en.sv", 1
+  Use +lint=PCWM for more details.
+
+Warning-[PCWM-W] Port connection width mismatch
+/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv, 185
+"ALU #(WIDTH) alu_inst( .operand_a (operand_a),  .operand_b (operand_b),  .opcode (opcode),  .nvalid_data (nvalid_data),  .result (alu_result),  .zero (alu_zero),  .error (alu_error),  .invalid_data (invalid_data));"
+  The following 1-bit expression is connected to 8-bit port "operand_a" of 
+  module "ALU", instance "alu_inst".
+  Expression: operand_a
+  Instantiated module defined at: 
+  "/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/ALU.sv", 1
+  Use +lint=PCWM for more details.
+
+Warning-[PCWM-W] Port connection width mismatch
+/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv, 185
+"ALU #(WIDTH) alu_inst( .operand_a (operand_a),  .operand_b (operand_b),  .opcode (opcode),  .nvalid_data (nvalid_data),  .result (alu_result),  .zero (alu_zero),  .error (alu_error),  .invalid_data (invalid_data));"
+  The following 1-bit expression is connected to 8-bit port "operand_b" of 
+  module "ALU", instance "alu_inst".
+  Expression: operand_b
+  Instantiated module defined at: 
+  "/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/ALU.sv", 1
+  Use +lint=PCWM for more details.
+
+Warning-[PCWM-W] Port connection width mismatch
+/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv, 185
+"ALU #(WIDTH) alu_inst( .operand_a (operand_a),  .operand_b (operand_b),  .opcode (opcode),  .nvalid_data (nvalid_data),  .result (alu_result),  .zero (alu_zero),  .error (alu_error),  .invalid_data (invalid_data));"
+  The following 1-bit expression is connected to 16-bit port "result" of 
+  module "ALU", instance "alu_inst".
+  Expression: alu_result
+  Instantiated module defined at: 
+  "/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/ALU.sv", 1
+  Use +lint=PCWM for more details.
+
+Warning-[PCWM-W] Port connection width mismatch
+/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv, 249
+"reg_en #((2 * WIDTH)) output_reg( .clk (clk),  .rst (rst),  .en (out_error_reg_en),  .d (mux2_out),  .q (output_reg_q));"
+  The following 8-bit expression is connected to 16-bit port "q" of module 
+  "reg_en", instance "output_reg".
+  Expression: output_reg_q
+  Instantiated module defined at: 
+  "/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/reg_en.sv", 1
+  Use +lint=PCWM for more details.
+
+Warning-[PCWM-W] Port connection width mismatch
+fpv_properties_tb.sv, 255
+"fv_cpu fv_cpu_inst( .clk (clk),  .rst (rst),  .cpu_rdy (cpu_rdy),  .zero (zero),  .error (error),  .memoryRead (memoryRead),  .memoryWrite (memoryWrite),  .opcode (opcode),  .out_error_reg_en (out_error_reg_en),  .aluin_reg_en (aluin_reg_en),  .alu_result (alu_result),  .operand_a (operand_a),  .operand_b (operand_b),  .output_reg_q (output_reg_q),  .din_1 (din_1),  .dout_low (dout_low),  .dout_high (dout_high),  .selmux2 (selmux2));"
+  The following 8-bit expression is connected to 1-bit port "din_1" of module 
+  "fv_cpu", instance "fv_cpu_inst".
+  Expression: din_1
+  Instantiated module defined at: "fpv_properties_tb.sv", 6
+  Use +lint=PCWM for more details.
+
+Warning-[PCWM-W] Port connection width mismatch
+fpv_properties_tb.sv, 255
+"fv_cpu fv_cpu_inst( .clk (clk),  .rst (rst),  .cpu_rdy (cpu_rdy),  .zero (zero),  .error (error),  .memoryRead (memoryRead),  .memoryWrite (memoryWrite),  .opcode (opcode),  .out_error_reg_en (out_error_reg_en),  .aluin_reg_en (aluin_reg_en),  .alu_result (alu_result),  .operand_a (operand_a),  .operand_b (operand_b),  .output_reg_q (output_reg_q),  .din_1 (din_1),  .dout_low (dout_low),  .dout_high (dout_high),  .selmux2 (selmux2));"
+  The following 8-bit expression is connected to 1-bit port "dout_low" of 
+  module "fv_cpu", instance "fv_cpu_inst".
+  Expression: dout_low
+  Instantiated module defined at: "fpv_properties_tb.sv", 6
+  Use +lint=PCWM for more details.
+
+Warning-[PCWM-W] Port connection width mismatch
+fpv_properties_tb.sv, 255
+"fv_cpu fv_cpu_inst( .clk (clk),  .rst (rst),  .cpu_rdy (cpu_rdy),  .zero (zero),  .error (error),  .memoryRead (memoryRead),  .memoryWrite (memoryWrite),  .opcode (opcode),  .out_error_reg_en (out_error_reg_en),  .aluin_reg_en (aluin_reg_en),  .alu_result (alu_result),  .operand_a (operand_a),  .operand_b (operand_b),  .output_reg_q (output_reg_q),  .din_1 (din_1),  .dout_low (dout_low),  .dout_high (dout_high),  .selmux2 (selmux2));"
+  The following 8-bit expression is connected to 1-bit port "dout_high" of 
+  module "fv_cpu", instance "fv_cpu_inst".
+  Expression: dout_high
+  Instantiated module defined at: "fpv_properties_tb.sv", 6
+  Use +lint=PCWM for more details.
+
+Warning-[SIOB] Select index out of bounds
+fpv_properties_tb.sv, 6
+"output_reg_q[((2 * 8) - 1):8]"
+  The select index is out of declared bounds : [7:0].
+  In module instance : fv_cpu_inst 
+  In module : fv_cpu.
+
+Warning-[SIOB] Select index out of bounds
+fpv_properties_tb.sv, 232
+"output_reg_q[((2 * 8) - 1):8]"
+  The select index is out of declared bounds : [7:0].
+  In module instance : fv_cpu_inst 
+  In module : fv_cpu.
+
+Warning-[SIOB] Select index out of bounds
+fpv_properties_tb.sv, 232
+"output_reg_q[((2 * 8) - 1):8]"
+  The select index is out of declared bounds : [7:0].
+  In module instance : fv_cpu_inst 
+  In module : fv_cpu.
+
+Info: Invoking New SVA Compiler Instrument...
+Info: SVAC-NC Start
+Info: SVAC-NC Finished
+Info: Invoking Simon...
+Info: Simon VCS Start
+=======================================================
+VCS CPU Time(s)     :0.20
+SIMON CPU Time(s)   :0.35
+SIMON Total Time(s) :0.11
+Peak Memory(MB)     :346
+=======================================================
+Info: Simon VCS Finished
+Info: Simon call complete 
+Info: Exiting after Simon Analysis 
+Verdi KDB elaboration done and the database successfully generated: 0 error(s), 0 warning(s)
+[Info] PROP_I_COLLECT: Collecting Source Properties from the view:cpu.
+# Gate Counts 
+Number of Flat Instances = 5090
+Number of Operator = 5090
+Number of Libcells = 0
+Number of Black-Box Instances = 0
+Number of FlipFlop BitWise = 2212
+Number of Latch Bitwise = 0
+Number of Nand BitWise = 1
+Number of Comb logic = 720
+
+create_clock -name clk {clk} -period 10
+create_reset rst -async -sense low
+#----------------------------------------------------------------
+# Run Verification
+#----------------------------------------------------------------
+check_fv
+[Info] CLOCK_PERIOD_ADJUSTMENT: The clock period for formal clock generation is multiplied by 10 to prevent round-off and preserve the relative frequencies of the clocks.
+	Users can adjust the time unit in the Verdi waveform to display the original periods. Use adjustment: 1ns/100ps.
+[Info] AUTO_SIM_RUN: Running the reset simulation.
+	Either the command 'sim_run' has not been run or the reset simulation needs to be rerun to keep the consistency of the signal reset values.
+[Info] SIM_I_CREATE: Create Simulation Model.
+[Info] AUTO_SIM_SAVE_RESET: Saving the reset states.
+	Either the command 'sim_save_reset' has not been run or the reset states need to be saved again.
+[Info] AUTO_SIM_NEW_RESET_GENERATED: The Auto Reset has resulted in a new initial state being generated for the current task: 'FPV'.
+	Any subsequent simulation commands applied to this task will not affect the already generated initial state of the other tasks.
+[Info] FORMAL_I_CREATE: Create Formal Model:cpu.
+[Info] FORMAL_I_RUN: Starting formal verification for check_fv
+	  Id: 0  Goals: 62  Constraints: 0  Block Mode: false
+[Info] LIC_UNUSED_WORKERS: 8 unused worker(s) based 1 licenses needed to support 4 workers requested.
+	Use 'set_grid_usage' to maximize worker usage and improve performance, if there are sufficient compute resources to support more workers.
+	Each runtime license supports 12 workers.
+[Info] LIC_RT_CHECKOUT: VC Formal run time license checkout. Base:1  FPV:1.
+[Warning] LEARNED_DATA_NOT_FOUND: No existing learned data found in 'cpu_learn_dir'
+[Info] PERF_DIAGNOSTICS_ALERTS_START
+Run configuration:
+[Info] FV_RUN_CONFIG_INFO:  Task : FPV, cmd : check_fv
+[Info] Configuration Details
+[Info] Orchestration/Effort : default
+[Info] Run time limit : 12H
+[Info] Memory limit : 8GB
+[Info] Number of workers requested : 4
+[Info] FPV flow ver : v7 
+[Info] PERF_DIAGNOSTICS_ALERTS_END
+start_gui
+
+[Info] BITLEVEL_MODEL_STATS: Generated model with 19883 gates, 73 inputs, 2183 registers, 0 initial constraints, 0 constraints.
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_fpv_cpu_execute_to_fetch  t1  proven  property  00:00:01
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_fpv_cpu_fetch_to_load  t1  proven  property  00:00:01
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_fpv_cpu_load_to_execute  t1  proven  property  00:00:01
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_fpv_cpu_mem_exclusive  t1  proven  property  00:00:01
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_fpv_cpu_read_execute  t1  proven  property  00:00:01
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_fpv_cpu_ready_fetch  t1  proven  property  00:00:01
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_fpv_cpu_valid_state  t1  proven  property  00:00:01
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_fpv_cpu_write_fetch  t1  proven  property  00:00:01
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_load_selects_memory  t1  proven  property  00:00:01
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_mem_rw_exclusive  t1  proven  property  00:00:01
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.cov_last_address  t1  uncoverable  property  00:00:01
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.cov_read_last_address  t1  uncoverable  property  00:00:01
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.cov_write_last_address  t1  uncoverable  property  00:00:01
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.unnamed$$_2  t1  proven  property  00:00:01
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.unnamed$$_3  t1  proven  property  00:00:01
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.unnamed$$_4  t1  proven  property  00:00:01
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.unnamed$$_5  t1  proven  property  00:00:01
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.unnamed$$_6  t1  proven  property  00:00:01
+[Info] BITLEVEL_MODEL_STATS: Generated model with 19228 gates, 66 inputs, 2085 registers, 0 initial constraints, 0 constraints.
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_div0_error  checking  vacuity  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_div0_error  checking  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_div_by_zero_error  checking  vacuity  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_div_by_zero_error  checking  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_dout_high_mapping  checking  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_dout_low_mapping  checking  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_fpv_cpu_execute_to_fetch  checking  vacuity  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_fpv_cpu_fetch_to_load  checking  vacuity  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_fpv_cpu_load_to_execute  checking  vacuity  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_fpv_cpu_read_execute  checking  vacuity  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_fpv_cpu_ready_fetch  checking  vacuity  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_fpv_cpu_write_fetch  checking  vacuity  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_load_selects_memory  checking  vacuity  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_output_hold  checking  vacuity  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_output_hold  checking  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_rega_hold  checking  vacuity  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_rega_hold  checking  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_regb_hold  checking  vacuity  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_regb_hold  checking  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_store_selects_alu  checking  vacuity  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_store_selects_alu  checking  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_zero_flag  checking  vacuity  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_zero_flag  checking  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.cov_add  checking  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.cov_div  checking  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.cov_fpv_cpu_execute  checking  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.cov_fpv_cpu_fetch  checking  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.cov_fpv_cpu_full_cycle  checking  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.cov_fpv_cpu_load  checking  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.cov_fpv_cpu_reset  checking  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.cov_load  checking  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.cov_load_path  checking  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.cov_mul  checking  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.cov_store  checking  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.cov_store_path  checking  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.cov_sub  checking  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.cov_write_then_read  checking  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.unnamed$$_0  checking  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.unnamed$$_1  checking  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.unnamed$$_2  checking  vacuity  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.unnamed$$_3  checking  vacuity  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.unnamed$$_4  checking  vacuity  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.unnamed$$_5  checking  vacuity  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.unnamed$$_6  checking  vacuity  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_dout_high_mapping  b8  falsified:1  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_fpv_cpu_fetch_to_load  b8  non_vacuous:1  vacuity  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_fpv_cpu_ready_fetch  b8  non_vacuous:1  vacuity  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_output_hold  b8  non_vacuous:1  vacuity  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_rega_hold  b8  non_vacuous:1  vacuity  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_regb_hold  b8  non_vacuous:1  vacuity  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.cov_add  b8  covered:1  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.cov_fpv_cpu_fetch  b8  covered:1  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.cov_fpv_cpu_reset  b8  covered:1  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.unnamed$$_3  b8  non_vacuous:1  vacuity  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.unnamed$$_6  b8  non_vacuous:1  vacuity  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_div0_error  b8  non_vacuous:2  vacuity  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_div_by_zero_error  b8  non_vacuous:2  vacuity  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_fpv_cpu_load_to_execute  b8  non_vacuous:2  vacuity  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.cov_div  b8  covered:2  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.cov_fpv_cpu_load  b8  covered:2  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.cov_mul  b8  covered:2  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.cov_sub  b8  covered:2  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_div0_error  b8  falsified:2  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_div_by_zero_error  b8  falsified:2  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_store_selects_alu  b8  non_vacuous:2  vacuity  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.cov_store  b8  covered:2  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.cov_load  b8  covered:2  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_fpv_cpu_execute_to_fetch  b8  non_vacuous:3  vacuity  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_zero_flag  b8  non_vacuous:3  vacuity  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.cov_fpv_cpu_execute  b8  covered:3  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.cov_fpv_cpu_full_cycle  b8  covered:3  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.unnamed$$_5  b8  non_vacuous:3  vacuity  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_zero_flag  b8  falsified:3  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_fpv_cpu_read_execute  b8  non_vacuous:3  vacuity  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_load_selects_memory  b8  non_vacuous:3  vacuity  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.cov_load_path  b8  covered:3  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.unnamed$$_2  b8  non_vacuous:3  vacuity  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_fpv_cpu_write_fetch  b8  non_vacuous:4  vacuity  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.cov_store_path  b8  covered:4  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.unnamed$$_0  b8  covered:4  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.unnamed$$_1  b8  covered:4  property  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.unnamed$$_4  b8  non_vacuous:4  vacuity  00:00:02
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.cov_write_then_read  s1  covered:6  property  00:00:02
+[Info] WORKER_STAT: [12s] Worker Allocated/Requested : 1/4
+[Info] WORKER_STAT: [12s] Worker Allocated/Requested : 2/4
+[Info] WORKER_STAT: [12s] Worker Allocated/Requested : 3/4
+[Info] WORKER_STAT: [12s] Worker Allocated/Requested : 4/4
+[Info] ALL_WORKERS_ALLOCATED: Task : FPV, All requested workers have been successfully allocated.
+	4/4 workers allocated in 12s.
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_dout_low_mapping  e1  proven  property  00:00:10
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_rega_hold  e1  proven  property  00:00:13
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_regb_hold  e1  proven  property  00:00:15
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_store_selects_alu  e1  proven  property  00:00:17
+[Info] PROP_I_RESULT: FPV  cpu.fv_cpu_inst.ast_output_hold  e2  proven  property  00:00:19
+[Info] PERF_DIAGNOSTICS_ALERTS_START
+
+  Summary Results
+   Property Summary: FPV
+   -----------------
+   > Assertion
+     - # found        : 24
+     - # proven       : 20
+     - # falsified    : 4
+
+   > Vacuity
+     - # found        : 19
+     - # non_vacuous  : 19
+
+   > Cover
+     - # found        : 19
+     - # covered      : 16
+     - # uncoverable  : 3
+
+   > Constraint
+     - # found        : 1
+
+Solver jobs summary for verification task FPV (24 solver jobs)
+    #scheduled     :     0 
+    #running       :     0 
+    #completed     :    24 
+        #normal        :    21 
+        #timeout       :     0 
+        #memout        :     0 
+        #orc_killed    :     3 
+        #sig_killed    :     0 
+        #crash         :     0 
+        #start_fail    :     0 
+        #misc_error    :     0 
+[Info] PERF_DIAGNOSTICS_ALERTS_END
+exit
+=======================================================
+Total Time(S)  :217.77
+CPU Time(S)    :8.80
+Peak Memory(MB):2812
+========================Formal=========================
+Engine Wall Time(S)    :28.54
+Engine Peak Memory(MB) :715
+=======================================================

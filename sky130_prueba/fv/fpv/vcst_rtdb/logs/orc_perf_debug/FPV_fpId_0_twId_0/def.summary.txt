@@ -1,0 +1,67 @@
+*************************** Configuration Details ***************************
+max_time: 12H
+max_mem:  8GB
+effort:   default
+FPV flow ver: v7
+*************************** Summary Report at elapsed time(sec):10  ***************************
+***** report_fv *****
+
+  Summary Results
+   Property Summary: FPV
+   -----------------
+   > Assertion
+     - # found        : 9
+     - # proven       : 8
+     - # vacuous      : 1
+
+   > Vacuity
+     - # found        : 1
+     - # vacuous      : 1
+
+   > Cover
+     - # found        : 6
+     - # covered      : 5
+     - # uncoverable  : 1
+
+   > Constraint
+     - # found        : 1
+
+
+***** report_fml_jobs -profile *****
+Solver jobs summary for verification task FPV (8 solver jobs)
+    #scheduled     :     0 
+    #running       :     0 
+    #completed     :     8 
+        #normal        :     7 
+        #timeout       :     0 
+        #memout        :     0 
+        #orc_killed    :     1 
+        #sig_killed    :     0 
+        #crash         :     0 
+        #start_fail    :     0 
+        #misc_error    :     0 
+Completed jobs profile for verification problem vp0 (id=0) in verification task FPV
+
+Memory/time profile by engine
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+ Engine |   MinMem(MB) |   MaxMem(MB) |  NumJobs | NumStoppedJobs |  Time(secs) | NumSolvedGoals | NumSuccessGoals |  NumFailedGoals | NumBestDepthGoals | 
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+   INIT |           66 |           66 |        1 |              0 |           0 |              0 |               0 |               0 |                 0 | 
+     b8 |          110 |          110 |        1 |              0 |           1 |              3 |               3 |               0 |                 0 | 
+     cc |           66 |           66 |        1 |              0 |           0 |              0 |               0 |               0 |                 0 | 
+     e1 |           84 |           84 |        2 |              0 |           2 |              2 |               2 |               0 |                 0 | 
+     s1 |          100 |          100 |        1 |              0 |           1 |              0 |               0 |               0 |                 0 | 
+     t0 |           65 |           65 |        1 |              0 |           0 |              0 |               0 |               0 |                 0 | 
+     t1 |           75 |           75 |        1 |              0 |           0 |             11 |               9 |               2 |                 0 | 
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Memory distribution
+---------------------------------
+           Range |      NumJobs | 
+---------------------------------
+       0GB - 8GB |            8 | 
+---------------------------------
+Avg. Memory among completed jobs : 81 MB 
+Max. Memory among completed jobs : 110 MB 
+
+

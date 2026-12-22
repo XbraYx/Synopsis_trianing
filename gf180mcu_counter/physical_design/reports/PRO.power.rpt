@@ -1,0 +1,60 @@
+****************************************
+Report : power
+        -significant_digits 2
+Design : counter_DATA_WIDTH16
+Version: X-2025.06-SP2
+Date   : Wed Jun 10 13:13:40 2026
+****************************************
+Information: Activity propagation will be performed for scenario functional_typical.
+Information: Doing activity propagation for mode 'functional' and corner 'typical' with effort level 'medium'. (POW-024)
+Information: Timer-derived activity data is cached on scenario functional_typical (POW-052)
+Infomation: Fast mode activity propagation power.rtl_activity_annotation setup is ignored. Always use accurate mode.
+Information: Running switching activity propagation with 16 threads!
+
+ **** Information : No. of simulation cycles = 6 ****
+Mode: functional
+Corner: typical
+Scenario: functional_typical
+Voltage: 3.30
+Temperature: 25.00
+
+Voltage Unit         : 1V
+Capacitance Unit     : 1pF
+Time Unit            : 1ns
+Temperature Unit     : 1C
+Dynamic Power Unit   : 1uW
+Leakage Power Unit   : 1uW
+
+Switched supply net power scaling:
+scaling for leakage power
+
+Supply nets:
+VDD (power) probability 1.00 (default)
+VSS (ground) probability 1.00 (default)
+Warning: Power table extrapolation (extrapolation mode) for port Z on cell ropt_mt_inst_1634 for parameter Tinp. Lowest table value = 0.020000, highest table value = 8.600000, value = 9.997349 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port Z on cell ctosc_drc_inst_1408 for parameter Tinp. Lowest table value = 0.020000, highest table value = 8.600000, value = 9.998245 (POW-046)
+
+  Cell Internal Power    = 5.51e+01 uW ( 78.7%)
+  Net Switching Power    = 1.49e+01 uW ( 21.3%)
+Total Dynamic Power      = 7.00e+01 uW (100.0%)
+
+Cell Leakage Power       = 7.65e-03 uW
+
+
+  Attributes
+  ----------
+      u  -  User defined power group
+      i  -  Includes clock pin internal power
+
+Power Group         Internal Power        Switching Power          Leakage Power            Total Power    (   %  )    Attrs
+-----------------------------------------------------------------------------------------------------------------------------
+io_pad                    0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+memory                    0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+black_box                 0.00e+00               0.00e+00               1.57e-03               1.57e-03    (  0.0%)         
+clock_network             4.87e+01               8.15e+00               5.57e-05               5.68e+01    ( 81.1%)        i
+register                  2.16e+00               4.52e+00               3.14e-03               6.69e+00    (  9.6%)         
+sequential                0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+combinational             4.26e+00               2.25e+00               2.88e-03               6.52e+00    (  9.3%)         
+-----------------------------------------------------------------------------------------------------------------------------
+Total                     5.51e+01 uW            1.49e+01 uW            7.65e-03 uW            7.00e+01 uW
+1

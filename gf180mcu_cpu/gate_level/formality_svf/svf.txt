@@ -1,0 +1,89 @@
+
+
+##################################################################################
+# Copyright 2002-2026 Synopsys, Inc.  All rights reserved.
+# This Synopsys product and all associated documentation and files are
+# proprietary to Synopsys, Inc. and may only be used pursuant to the terms
+# and conditions of a written license agreement with Synopsys, Inc. All other
+# use, reproduction, modification, or distribution of the Synopsys product or
+# the associated documentation or files is strictly prohibited.
+##################################################################################
+
+
+## SVF file read: /home/temporal11/digitalDesign/gf180mcu_cpu/gate_level/default.svf
+
+guide \
+  -tool { Design Compiler } \
+  -version { X-2025.06-SP3 built Oct 16, 2025 } \
+  -SVF { 21.230 } \
+  -timestamp { Fri Jun 12 01:06:35 2026 } 
+
+## Operation Id: 1
+guide_environment \
+  { { hdlin_fmsvf_enable_div_by_pow2 true } \
+    { cwd /home/temporal11/digitalDesign/gf180mcu_cpu/gate_level } \
+    { compile_seqmap_propagate_high_effort true } } 
+
+## Operation Id: 2
+guide_mark \
+  -type { svfMarkTypeBegin } \
+  -phase { svfMarkPhasePresto } 
+
+## Operation Id: 3
+guide_file_info \
+  -file { /home/temporal11/digitalDesign/gf180mcu_cpu/rtl/control.sv } \
+  -cksum_file { Svf1/checksums/41917_875f0b48fe456811a8ad9267ff70f0f7.cksum } \
+  -language { svfFileInfoLangVerilog } \
+  -nameID { 41917 } \
+  -cksum { 875f0b48fe456811a8ad9267ff70f0f7 } \
+  -version { 21.230 } 
+
+## Operation Id: 4
+guide_file_info \
+  -file { /home/temporal11/digitalDesign/gf180mcu_cpu/rtl/ALU.sv } \
+  -cksum_file { Svf1/checksums/62059_acd7b9ed82b65faeac58ad1aceaa53b4.cksum } \
+  -language { svfFileInfoLangVerilog } \
+  -nameID { 62059 } \
+  -cksum { acd7b9ed82b65faeac58ad1aceaa53b4 } \
+  -version { 21.230 } 
+
+## Operation Id: 5
+guide_file_info \
+  -file { /home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv } \
+  -cksum_file { Svf1/checksums/52293_a8b938262420c4c6480ec6f39ca4f22c.cksum } \
+  -language { svfFileInfoLangVerilog } \
+  -nameID { 52293 } \
+  -cksum { a8b938262420c4c6480ec6f39ca4f22c } \
+  -version { 21.230 } 
+
+## Operation Id: 6
+guide_file_info \
+  -file { /home/temporal11/digitalDesign/gf180mcu_cpu/rtl/memory.sv } \
+  -cksum_file { Svf1/checksums/70037_a83ed4487430712652e6f53dc70f687d.cksum } \
+  -language { svfFileInfoLangVerilog } \
+  -nameID { 70037 } \
+  -cksum { a83ed4487430712652e6f53dc70f687d } \
+  -version { 21.230 } 
+
+## Operation Id: 7
+guide_file_info \
+  -file { /home/temporal11/digitalDesign/gf180mcu_cpu/rtl/reg_en.sv } \
+  -cksum_file { Svf1/checksums/46724_5e8fbab1ef6c578986f3f6f857ee957d.cksum } \
+  -language { svfFileInfoLangVerilog } \
+  -nameID { 46724 } \
+  -cksum { 5e8fbab1ef6c578986f3f6f857ee957d } \
+  -version { 21.230 } 
+
+## Operation Id: 8
+guide_mark \
+  -type { svfMarkTypeEnd } \
+  -phase { svfMarkPhasePresto } 
+
+## Operation Id: 9
+guide_environment \
+  { { read_sverilog { \{ /home/temporal11/digitalDesign/gf180mcu_cpu/rtl/ALU.sv /home/temporal11/digitalDesign/gf180mcu_cpu/rtl/control.sv /home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv /home/temporal11/digitalDesign/gf180mcu_cpu/rtl/memory.sv /home/temporal11/digitalDesign/gf180mcu_cpu/rtl/reg_en.sv \} } } \
+    { current_design reg_en } \
+    { compile_seqmap_propagate_high_effort true } } 
+
+setup
+

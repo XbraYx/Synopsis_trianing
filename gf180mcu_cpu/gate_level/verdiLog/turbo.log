@@ -1,0 +1,9 @@
+Command Line: /opt/Synopsys/verdi/X-2025.06-SP1-1/platform/LINUXAMD64/bin/Novas -ssf ./waveform.fsdb -sswr cpu.rc
+uname(Linux pc-064-243.cic.ipn.mx 5.14.0-687.12.1.el9_8.x86_64 #1 SMP PREEMPT_DYNAMIC Mon May 25 06:29:57 EDT 2026 x86_64)
+KdbImportParallelMixAllLib time 0.015688 0.012297 0.020655 delta 8790016 8790016 total 1074208768 1074208768
+type= DS_SCOPE element= 1 field= 1
+VERILOG cpu_tb
+VERILOG DUT
+-----
+second field= DebussyLib
+third field= cpu_WIDTH8_MEM_DEPTH256

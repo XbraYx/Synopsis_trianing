@@ -1,0 +1,4 @@
+Command Line: /opt/Synopsys/verdi/X-2025.06-SP1-1/platform/LINUXAMD64/bin/Novas -ssf ./waveform.fsdb -sswr counter.rc
+uname(Linux pc-064-243.cic.ipn.mx 5.14.0-687.12.1.el9_8.x86_64 #1 SMP PREEMPT_DYNAMIC Mon May 25 06:29:57 EDT 2026 x86_64)
+KdbImportParallelMixAllLib time 0.017787 0.015731 0.016777 delta 11218944 11218944 total 1076924416 1076924416
+au time 4108.363806 22.564201 10.206424 delta 273694720 273694720 total 1167339520 1167339520

@@ -1,0 +1,41 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : prueba
+Version: X-2025.06-SP3
+Date   : Mon Jun  8 11:55:13 2026
+****************************************
+
+Operating Conditions: tt_025C_1v80   Library: sky130_fd_sc_hd__tt_025C_1v80
+Wire Load Model Mode: top
+
+  Startpoint: S1_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: S1[0] (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.80       0.80
+  S1_reg[0]/clocked_on (**SEQGEN**)        0.00       0.80 r
+  S1_reg[0]/Q (**SEQGEN**)                 0.00       0.80 r
+  S1[0] (out)                              0.00       0.80 r
+  data arrival time                                   0.80
+
+  clock clk (rise edge)                   10.00      10.00
+  clock network delay (ideal)              0.80      10.80
+  clock uncertainty                       -1.00       9.80
+  output external delay                   -0.50       9.30
+  data required time                                  9.30
+  -----------------------------------------------------------
+  data required time                                  9.30
+  data arrival time                                  -0.80
+  -----------------------------------------------------------
+  slack (MET)                                         8.50
+
+
+1

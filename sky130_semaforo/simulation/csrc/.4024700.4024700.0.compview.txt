@@ -1,0 +1,11 @@
+{"vcs1":{"timestamp_begin":1780528601.899696218, "rt":0.59, "ut":0.26, "st":0.28}}
+{"vcselab":{"timestamp_begin":1780528602.683286115, "rt":0.49, "ut":0.25, "st":0.14}}
+{"link":{"timestamp_begin":1780528603.310989073, "rt":0.32, "ut":0.20, "st":0.15}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1780528601.001524033}
+{"VCS_COMP_START_TIME": 1780528601.001524033}
+{"VCS_COMP_END_TIME": 1780528603.957388330}
+{"elabcom":{"timestamp_begin":1780528602.296868070,"rt":0.08, "ut":0.02, "st":0.04}}
+{"VCS_USER_OPTIONS": "-full64 -debug_access+all -kdb -sverilog -cm fsm+line+tgl+branch -sverilog counter_tb.sv -f rtl_files.txt -l comp.log"}
+{"kdb": {"elabcom_name":"<Kdbresolver>", "log_dir":"simv.daidir/kdbresolverLog"}}
+{"vcs1": {"peak_mem": 405772}}
+{"vcselab": {"peak_mem": 177244}}

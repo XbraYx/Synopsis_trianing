@@ -1,0 +1,135 @@
+#@ # 
+#@ # Running fc_shell Version X-2025.06-SP2 for linux64 -- Oct 15, 2025
+#@ # Date:   Fri Jun 12 16:28:38 2026
+#@ # Run by: temporal11@pc-064-243.cic.ipn.mx
+#@ 
+
+source -echo -verbose scripts/top.tcl
+start_gui
+gui_set_pref_value -category {SelectByNamePalette} -key {ObjectType} -value {Logical Cells}
+win_set_filter -visible -class cell -filter {alignment_marker_margin assembly_die_margin bridge clock_margin filler_allowed_margin hard_macro_margin hard_margin route_blockage_margin seal_ring_margin soft_margin substrate} -layer {}
+win_set_filter -visible -class pseudo_bump -filter {deleted} -layer {}
+win_set_filter -visible -class pseudo_tsv -filter {deleted} -layer {}
+win_set_filter -visible -class placement_blockage -filter {wiring} -layer {0-11}
+win_set_filter -expand_cell_types {soft_macro  }
+win_set_select_class -visible {cell port bound routing_blockage shaping_blockage pg_region bump_region pseudo_bump pseudo_tsv pin_blockage block_shielding topology_node topology_edge topology_repeater annotation_shape core_area die_area edit_group shape via terminal fill_cell metal_area metal_area_hole placement_blockage }
+win_set_filter -class cell -filter {alignment_marker_margin array assembly_die_margin bridge clock_margin filler_allowed_margin hard_macro_margin hard_margin route_blockage_margin seal_ring_margin soft_margin substrate} -layer {}
+win_set_filter -class pseudo_bump -filter {deleted} -layer {}
+win_set_filter -class pseudo_tsv -filter {deleted} -layer {}
+win_set_filter -class placement_blockage -filter {wiring} -layer {0-11}
+win_set_select_class {cell port bound routing_blockage shaping_blockage pg_region bump_region pseudo_bump pseudo_tsv pin_blockage topology_node topology_edge topology_repeater annotation_shape edit_group shape via metal_area metal_area_hole placement_blockage }
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {1097.555 1272.885}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {1210.580 1246.605}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {1212.365 1242.150}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {1219.495 1239.475}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {727.420 674.300}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {702.460 656.470}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {739.900 722.435}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {665.015 679.645}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {665.015 679.645}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {665.015 679.645}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {663.010 714.190}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {663.585 713.845}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {664.605 713.095}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {664.630 713.120}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {664.570 713.075}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {664.570 713.075}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {664.125 712.630}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {663.235 711.740}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {663.235 713.520}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {663.235 709.955}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {2342.715 1180.640}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {2645.805 1045.140}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {695.325 381.905}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {695.325 381.905}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {676.605 733.135}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {675.715 729.570}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {685.075 717.980}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {689.085 715.750}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {691.760 714.415}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {691.760 713.520}
+gui_scroll -window [gui_get_current_window -view] -vrel -.2
+gui_scroll -window [gui_get_current_window -view] -vrel -.2
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {534.865 667.165}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {650.755 702.825}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {650.755 702.825}
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showCellTSV -value false
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showCellHardMacro -value false
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showCellSoftMacro -value false
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showCellBlackBox -value false
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showCellIO -value false
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showCellDie -value false
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showPin -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showPASiteArray -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showPACore -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showPlacementAttraction -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showVoltageArea -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showWiringGrid -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showRPGroup -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showRPKeepout -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showRouteCorridorShape -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showRouteChannel -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showManufacturingShape -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showContactRegion -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showRailAnalysisTap -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showTextObject -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showCell3DIC -value false
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showCellInterposer -value false
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showCellThermal -value false
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showCellPackage -value false
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showCellPcb -value false
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showCellRdlFanout -value false
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showCellFTV -value false
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showCellFlipChip -value false
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showCellNormalHier -value false
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showCellPhysOnly -value false
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showCellSpare -value false
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showCellCover -value false
+win_set_filter -visible -class cell -filter {3dic alignment_marker_margin assembly_die_margin blackbox bridge clock_margin cover die filler_allowed_margin flip_chip_back_side_bump flip_chip_front_side_bump ftv hard_macro_margin hard_margin hardmacro hier interposer io package pcb physical_only rdl_fanout route_blockage_margin seal_ring_margin soft_margin softmacro spare substrate thermal tsv} -layer {}
+win_set_filter -visible -class pin -filter {black_box hard_macro io others soft_macro} -layer {}
+win_set_filter -visible -class voltage_area -filter {guardband}
+win_set_filter -visible -class site_row -filter {io}
+win_set_filter -visible -class track -filter {non_preferred} -layer {}
+win_set_select_class -visible {cell pin port bound rp_group rp_blockage tap routing_blockage shaping_blockage pg_region manufacturing_shape bump_region pseudo_bump pseudo_tsv pin_blockage routing_corridor_shape block_shielding placement_attraction voltage_area topology_node topology_edge topology_repeater annotation_shape core_area die_area site_row site_array text edit_group shape via via_region terminal fill_cell track metal_area metal_area_hole routing_channel placement_blockage }
+win_set_filter -class cell -filter {3dic alignment_marker_margin array assembly_die_margin blackbox bridge clock_margin cover die filler_allowed_margin flip_chip_back_side_bump flip_chip_front_side_bump ftv hard_macro_margin hard_margin hardmacro hier interposer io package pcb physical_only rdl_fanout route_blockage_margin seal_ring_margin soft_margin softmacro spare substrate thermal tsv} -layer {}
+win_set_filter -class pin -filter {black_box hard_macro io others soft_macro} -layer {}
+win_set_filter -class voltage_area -filter {guardband}
+win_set_select_class {cell pin port bound rp_blockage tap routing_blockage shaping_blockage pg_region manufacturing_shape bump_region pseudo_bump pseudo_tsv pin_blockage routing_corridor_shape placement_attraction voltage_area topology_node topology_edge topology_repeater annotation_shape edit_group shape via via_region metal_area metal_area_hole routing_channel placement_blockage }
+win_select_objects -slct_targets global -at {874.060 869.525} -radius 0.4457
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {677.050 798.210}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {677.495 792.860}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {812.995 818.710}
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showPort -value false
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting selectCellCore -value false
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showFillInst -value false
+win_set_select_class -visible {cell pin bound rp_group rp_blockage tap routing_blockage shaping_blockage pg_region manufacturing_shape bump_region pseudo_bump pseudo_tsv pin_blockage routing_corridor_shape block_shielding placement_attraction voltage_area topology_node topology_edge topology_repeater annotation_shape core_area die_area site_row site_array text edit_group shape via via_region terminal track metal_area metal_area_hole routing_channel placement_blockage }
+win_set_filter -class cell -filter {3dic alignment_marker_margin array assembly_die_margin blackbox bridge clock_margin core cover die filler_allowed_margin flip_chip_back_side_bump flip_chip_front_side_bump ftv hard_macro_margin hard_margin hardmacro hier interposer io package pcb physical_only rdl_fanout route_blockage_margin seal_ring_margin soft_margin softmacro spare substrate thermal tsv} -layer {}
+win_set_select_class {cell pin bound rp_blockage tap routing_blockage shaping_blockage pg_region manufacturing_shape bump_region pseudo_bump pseudo_tsv pin_blockage routing_corridor_shape placement_attraction voltage_area topology_node topology_edge topology_repeater annotation_shape edit_group shape via via_region metal_area metal_area_hole routing_channel placement_blockage }
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {655.210 772.355}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {670.365 753.635}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {671.035 742.715}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {671.045 741.910}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {673.935 733.470}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {668.660 730.860}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {668.030 727.730}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {671.865 727.925}
+gui_scroll -window [gui_get_current_window -view] -hrel .2
+gui_scroll -window [gui_get_current_window -view] -vrel .2
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {684.290 727.240}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {684.315 727.195}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {684.315 727.195}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {684.315 727.195}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {684.350 727.295}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {684.355 727.295}
+win_select_objects -slct_targets global -at {683.790 729.030} -radius 0.0139
+win_select_objects -slct_targets global -at {682.860 730.625} -radius 0.0139
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {684.605 728.005}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {684.605 728.005}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {683.530 728.465}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {683.530 728.465}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {683.530 728.465}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {677.820 730.450}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {677.820 730.445}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {677.870 730.405}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {677.945 730.460}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {677.945 730.460}

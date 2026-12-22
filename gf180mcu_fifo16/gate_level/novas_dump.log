@@ -1,0 +1,474 @@
+#######################################################################################
+# log primitive debug message of FSDB dumping                                         #
+# This is for R&D to analyze when there are issues happening when FSDB dump           #
+#######################################################################################
+ANF: vcsd_get_serial_mode_status('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vcsd_get_serial_mode_status')
+ANF: vcsd_enable_sva_success_callback('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vcsd_enable_sva_success_callback')
+ANF: vcsd_disable_sva_success_callback('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vcsd_disable_sva_success_callback')
+ANF: vcsd_get_power_scope_name('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vcsd_get_power_scope_name')
+ANF: vcsd_dump_var_vpdg('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vcsd_dump_var_vpdg')
+ANF: vcsd_begin_no_value_var_info('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vcsd_begin_no_value_var_info')
+ANF: vcsd_end_no_value_var_info('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vcsd_end_no_value_var_info')
+ANF: vcsd_remove_xprop_merge_mode_callback('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vcsd_remove_xprop_merge_mode_callback')
+ANF: vhpi_get_cb_info('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhpi_get_cb_info')
+ANF: vhpi_free_handle('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhpi_free_handle')
+ANF: vhpi_fetch_vcsd_handle('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhpi_fetch_vcsd_handle')
+ANF: vhpi_fetch_vpi_handle('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhpi_fetch_vpi_handle')
+ANF: vhpi_has_verilog_parent('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhpi_has_verilog_parent')
+ANF: vhpi_is_verilog_scope('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhpi_is_verilog_scope')
+ANF: scsd_xprop_is_enabled('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: scsd_xprop_is_enabled')
+ANF: scsd_xprop_sig_is_promoted('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: scsd_xprop_sig_is_promoted')
+ANF: scsd_xprop_int_xvalue('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: scsd_xprop_int_xvalue')
+ANF: scsd_xprop_bool_xvalue('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: scsd_xprop_bool_xvalue')
+ANF: scsd_xprop_enum_xvalue('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: scsd_xprop_enum_xvalue')
+ANF: scsd_xprop_register_merge_mode_cb('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: scsd_xprop_register_merge_mode_cb')
+ANF: scsd_xprop_delete_merge_mode_cb('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: scsd_xprop_delete_merge_mode_cb')
+ANF: scsd_xprop_get_merge_mode('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: scsd_xprop_get_merge_mode')
+ANF: scsd_thread_get_info('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: scsd_thread_get_info')
+ANF: scsd_thread_vc_init('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: scsd_thread_vc_init')
+ANF: scsd_master_set_delta_sync_cbk('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: scsd_master_set_delta_sync_cbk')
+ANF: scsd_fgp_get_fsdb_cores('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: scsd_fgp_get_fsdb_cores')
+ANF: scsd_fgp_get_is_cpu_affinity_disabled('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: scsd_fgp_get_is_cpu_affinity_disabled')
+ANF: vdi_dbg_set_client_control('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vdi_dbg_set_client_control')
+ANF: vhdi_dt_get_type('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_dt_get_type')
+ANF: vhdi_dt_get_key('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_dt_get_key')
+ANF: vhdi_dt_get_vhdl_enum_info('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_dt_get_vhdl_enum_info')
+ANF: vhdi_dt_get_vhdl_physical_info('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_dt_get_vhdl_physical_info')
+ANF: vhdi_dt_get_vhdl_array_info('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_dt_get_vhdl_array_info')
+ANF: vhdi_dt_get_vhdl_record_info('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_dt_get_vhdl_record_info')
+ANF: vhdi_dt_get_vhdl_integer_range_info('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_dt_get_vhdl_integer_range_info')
+ANF: vhdi_def_traverse_module('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_def_traverse_module')
+ANF: vhdi_def_traverse_scope('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_def_traverse_scope')
+ANF: vhdi_def_traverse_variable('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_def_traverse_variable')
+ANF: vhdi_def_get_module_id_by_vhpi('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_def_get_module_id_by_vhpi')
+ANF: vhdi_def_get_handle_by_module_id('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_def_get_handle_by_module_id')
+ANF: vhdi_def_get_variable_info_by_vhpi('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_def_get_variable_info_by_vhpi')
+ANF: vhdi_def_free('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_def_free')
+ANF: vhdi_ist_traverse_scope('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_ist_traverse_scope')
+ANF: vhdi_ist_traverse_variable('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_ist_traverse_variable')
+ANF: vhdi_ist_convert_by_vhpi('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_ist_convert_by_vhpi')
+ANF: vhdi_ist_clone('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_ist_clone')
+ANF: vhdi_ist_free('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_ist_free')
+ANF: vhdi_ist_hash_key('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_ist_hash_key')
+ANF: vhdi_ist_compare('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_ist_compare')
+ANF: vhdi_ist_get_value_addr('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_ist_get_value_addr')
+ANF: vhdi_set_scsd_callback('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_set_scsd_callback')
+ANF: vhdi_cbk_set_force_callback('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_cbk_set_force_callback')
+ANF: vhdi_trigger_init_force('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_trigger_init_force')
+ANF: vhdi_ist_check_scsd_callback('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_ist_check_scsd_callback')
+ANF: vhdi_ist_add_scsd_callback('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_ist_add_scsd_callback')
+ANF: vhdi_ist_remove_scsd_callback('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_ist_remove_scsd_callback')
+ANF: vhdi_ist_get_scsd_user_data('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_ist_get_scsd_user_data')
+ANF: vhdi_add_time_change_callback('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_add_time_change_callback')
+ANF: vhdi_get_real_value_by_value_addr('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_get_real_value_by_value_addr')
+ANF: vhdi_get_64_value_by_value_addr('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_get_64_value_by_value_addr')
+ANF: vhdi_xprop_inst_is_promoted('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_xprop_inst_is_promoted')
+ANF: vdi_ist_convert_by_vhdi('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vdi_ist_convert_by_vhdi')
+ANF: vhdi_ist_get_module_id('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_ist_get_module_id')
+ANF: vhdi_refine_foreign_scope_type('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_refine_foreign_scope_type')
+ANF: vhdi_flush_callback('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_flush_callback')
+ANF: vhdi_set_orig_name('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_set_orig_name')
+ANF: vhdi_set_dump_pt('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_set_dump_pt')
+ANF: vhdi_set_int_subtype('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_set_int_subtype')
+ANF: vhdi_set_fixed_point('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_set_fixed_point')
+ANF: vhdi_get_fsdb_option('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_get_fsdb_option')
+ANF: vhdi_fgp_get_mode('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_fgp_get_mode')
+ANF: vhdi_node_register_composite_var('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_node_register_composite_var')
+ANF: vhdi_node_analysis('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_node_analysis')
+ANF: vhdi_node_id('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_node_id')
+ANF: vhdi_node_ist_check_scsd_callback('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_node_ist_check_scsd_callback')
+ANF: vhdi_node_ist_add_scsd_callback('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_node_ist_add_scsd_callback')
+ANF: vhdi_node_ist_get_value_addr('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_node_ist_get_value_addr')
+ANF: vhdi_enc_def_traverse_module('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_enc_def_traverse_module')
+ANF: vhdi_enc_def_traverse_scope('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_enc_def_traverse_scope')
+ANF: vhdi_enc_def_traverse_variable('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_enc_def_traverse_variable')
+ANF: vhdi_enc_ist_traverse_scope('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_enc_ist_traverse_scope')
+ANF: vhdi_enc_ist_traverse_variable('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_enc_ist_traverse_variable')
+ANF: vhdi_enc_ist_get_module_id('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_enc_ist_get_module_id')
+ANF: vhdi_enc_def_get_handle_by_module_id('/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv: undefined symbol: vhdi_enc_def_get_handle_by_module_id')
+VCS compile option:
+ option[0]: /home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv
+ option[1]: -sml=verdi
+ option[2]: +UVM_VERDI_TRACE=UVM_AWARE
+ option[3]: +fsdb+gate=off
+ option[4]: -ucli2Proc
+ option[5]: -ucli
+ option[6]: -l
+ option[7]: /home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/verdiLog/sim.log
+ option[8]: /opt/Synopsys/vcs/X-2025.06-SP1-1/linux64/bin/vcs1fe
+ option[9]: -Mcc=gcc
+ option[10]: -Mcplusplus=g++
+ option[11]: -Masflags=
+ option[12]: -Mcfl= -pipe -fPIC -O -I/opt/Synopsys/vcs/X-2025.06-SP1-1/include 
+ option[13]: -Mxllcflags=
+ option[14]: -Mxcflags= -pipe -fPIC -I/opt/Synopsys/vcs/X-2025.06-SP1-1/include
+ option[15]: -Mldflags= -rdynamic 
+ option[16]: -Mout=simv
+ option[17]: -Mamsrun=
+ option[18]: -Mvcsaceobjs=
+ option[19]: -Mobjects= /opt/Synopsys/vcs/X-2025.06-SP1-1/linux64/lib/libvirsim.so /opt/Synopsys/vcs/X-2025.06-SP1-1/linux64/lib/liberrorinf.so /opt/Synopsys/vcs/X-2025.06-SP1-1/linux64/lib/libsnpsmalloc.so /opt/Synopsys/vcs/X-2025.06-SP1-1/linux64/lib/libvfs.so 
+ option[20]: -Mexternalobj=
+ option[21]: -Msaverestoreobj=/opt/Synopsys/vcs/X-2025.06-SP1-1/linux64/lib/vcs_save_restore_new.o
+ option[22]: -Mcrt0=
+ option[23]: -Mcrtn=
+ option[24]: -Mcsrc=
+ option[25]: -Msyslibs=/opt/Synopsys/verdi/X-2025.06-SP1-1/share/PLI/VCS/LINUX64/pli.a -ldl 
+ option[26]: -Xvcs_run_simv=1
+ option[27]: -full64
+ option[28]: -debug_access+all
+ option[29]: +vpi
+ option[30]: +vcsd1
+ option[31]: +itf+/opt/Synopsys/vcs/X-2025.06-SP1-1/linux64/lib/vcsdp_lite.tab
+ option[32]: -kdb
+ option[33]: -Xufe=2steps
+ option[34]: -Xhdlxmropt
+ option[35]: -picarchive
+ option[36]: -P
+ option[37]: /opt/Synopsys/verdi/X-2025.06-SP1-1/share/PLI/VCS/LINUX64/verdi.tab
+ option[38]: -fsdb
+ option[39]: -sverilog
+ option[40]: -gen_obj
+ option[41]: gls_fifo16_tb.sv
+ option[42]: -load
+ option[43]: /opt/Synopsys/verdi/X-2025.06-SP1-1/share/PLI/VCS/LINUX64/libnovas.so:FSDBDumpCmd
+ option[44]: nusym_mode
+Chronologic Simulation VCS Release X-2025.06-SP1-1_Full64
+Linux 5.14.0-687.12.1.el9_8.x86_64 #1 SMP PREEMPT_DYNAMIC Mon May 25 06:29:57 EDT 2026 x86_64
+CPU cores: 80
+Limit information:
+======================================
+cputime		unlimited
+filesize		unlimited
+datasize		unlimited
+stacksize		8192 kbytes
+coredumpsize		unlimited
+memoryuse		unlimited
+vmemoryuse		unlimited
+descriptors		1024
+memorylocked		8192 kbytes
+maxproc		765081
+======================================
+(Special)Runtime environment variables:
+
+Runtime environment variables:
+SHELL=/bin/bash
+NCF_GLOBAL=/opt/TSMC/pdk/mgc_icstd_lib/global.ncf
+MGC_IC_GENERIC_LIB=/opt/TSMC/pdk/mgc_icstd_lib/generic_lib
+COLORTERM=truecolor
+MGC_IC_SOURCES_LIB=/opt/TSMC/pdk/mgc_icstd_lib/sources_lib
+HISTCONTROL=ignoredups
+XDG_MENU_PREFIX=gnome-
+MGC_IC_VERILOG_LIB=/opt/TSMC/pdk/mgc_icstd_lib/mgc_ic_verilog
+HISTSIZE=1000
+HOSTNAME=pc-064-243.cic.ipn.mx
+VCS_HOME=/opt/Synopsys/vcs/X-2025.06-SP1-1
+MAKE_TERMOUT=/dev/pts/5
+SPS_RGB_PATH=/opt/Synopsys/verdi/X-2025.06-SP1-1/etc/rgb
+GUESTFISH_OUTPUT=\e[0m
+SSH_AUTH_SOCK=/run/user/1038/keyring/ssh
+MALLOC_ARENA_MAX=1
+XMODIFIERS=@im=none
+VERDI_HOME=/opt/Synopsys/verdi/X-2025.06-SP1-1
+SSH_AGENT_PID=416973
+MW_GALAXY=1
+MGC_LOCATION_MAP=/opt/TSMC/pdk/mgc_location_map
+VERDI_QT5=1
+PWD=/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level
+LOGNAME=temporal11
+XDG_SESSION_TYPE=x11
+MODULESHOME=/usr/share/Modules
+MANPATH=/usr/share/man:
+SYSTEMD_EXEC_PID=417171
+SPS_FONT_PATH=/opt/Synopsys/verdi/X-2025.06-SP1-1/font
+GUESTFISH_RESTORE=\e[0m
+PULSE_SCRIPT=/etc/xrdp/pulse/default.pa
+XNLSPATH=/opt/Synopsys/verdi/X-2025.06-SP1-1/etc/access/nls
+__MODULES_SHARE_MANPATH=:1
+HOME=/home/temporal11
+LD_NOVERSION=1
+MGC_IC_DEVICE_LIB=/opt/TSMC/pdk/mgc_icstd_lib/device_lib
+LANG=C
+LS_COLORS=rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=01;37;41:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=01;36:*.au=01;36:*.flac=01;36:*.m4a=01;36:*.mid=01;36:*.midi=01;36:*.mka=01;36:*.mp3=01;36:*.mpc=01;36:*.ogg=01;36:*.ra=01;36:*.wav=01;36:*.oga=01;36:*.opus=01;36:*.spx=01;36:*.xspf=01;36:
+XDG_CURRENT_DESKTOP=GNOME
+MGC_IC_COMMLIB_RF=/opt/TSMC/pdk/mgc_icstd_lib/mgc_ic_comm_rf
+MGC_ICSTD_LIB=/opt/TSMC/pdk/mgc_icstd_lib
+VTE_VERSION=6402
+XRDP_SOCKET_PATH=/run/xrdp/1038
+XRDP_PULSE_SOURCE_SOCKET=xrdp_chansrv_audio_in_socket_18
+GUESTFISH_PS1=\[\e[1;32m\]><fs>\[\e[0;31m\] 
+GNOME_TERMINAL_SCREEN=/org/gnome/Terminal/screen/92bc1805_b71a_4a86_84b8_5018ddc66648
+PDK_ROOT=/opt/share/pdk
+VERDI_ORIGNAL_LD_LIBRARY_PATH=
+MGC_IC_SPE_PARAMETER_HANDLING=1
+MGC_IC_COMMLIB=/opt/TSMC/pdk/mgc_icstd_lib/mgc_ic_commlib
+MFLAGS=
+VCS_EXEC_DONE=1
+SPS_XFONT_PATH=/opt/Synopsys/verdi/X-2025.06-SP1-1/XFont
+NOVASHLPPATH=/opt/Synopsys/verdi/X-2025.06-SP1-1/doc
+XDG_SESSION_CLASS=user
+MAKEFLAGS=
+SNPSLMD_LICENSE_FILE=27020@pc-064-243.cic.ipn.mx
+TERM=xterm-256color
+LESSOPEN=||/usr/bin/lesspipe.sh %s
+USER=temporal11
+MAKE_TERMERR=/dev/pts/5
+GNOME_TERMINAL_SERVICE=:1.303
+XRDP_SESSION=416735
+CONDA_SHLVL=0
+MODULES_RUN_QUARANTINE=LD_LIBRARY_PATH LD_PRELOAD
+LOADEDMODULES=
+DISPLAY=:18.0
+VCS_PATHMAP_PRELOAD_DONE=1
+XRDP_PULSE_SINK_SOCKET=xrdp_chansrv_audio_out_socket_18
+MGC_IC_COMMLIB_QS=/opt/TSMC/pdk/mgc_icstd_lib/mgc_ic_comm_qs
+SHLVL=1
+MAKELEVEL=1
+GUESTFISH_INIT=\e[1;34m
+QT_IM_MODULE=ibus
+NOVAS_SYNC_MOTIF_DISP=
+QT_VERDI_ENABLE_ICON_MEM_FIX=1
+LD_LIBRARY_PATH=
+VCS_STACK_EXEC=true
+XDG_RUNTIME_DIR=/run/user/1038
+S_COLORS=auto
+__MODULES_LMINIT=module use --append /usr/share/Modules/modulefiles:module use --append /etc/modulefiles:module use --append /usr/share/modulefiles
+DEBUGINFOD_IMA_CERT_PATH=/etc/keys/ima:
+VC_STATIC_HOME=/opt/Synopsys/vc_formal/X-2025.06-SP1-1
+SYS_PROG_NAME=verdi
+which_declare=declare -f
+LC_ALL=C
+MGC_DESIGN_KIT=/opt/TSMC/pdk
+GTK3_MODULES=xapp-gtk3-module
+XDG_DATA_DIRS=/home/temporal11/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop
+MGC_HOME=/opt/TSMC/pdk
+PATH=/opt/Synopsys/vc_formal/X-2025.06-SP1-1/bin:/opt/Synopsys/icv_workbench/X-2025.06-SP1/bin:/opt/Synopsys/icc/X-2025.06/bin:/opt/Synopsys/icc2/X-2025.06-SP2/bin:/opt/Synopsys/fusioncompiler/X-2025.06-SP2/bin:/opt/Synopsys/fm/X-2025.06-SP3/bin:/opt/Synopsys/customcompiler/X-2025.06-SP1-2/bin:/opt/Synopsys/lc/X-2025.06-SP2/bin:/opt/Synopsys/mw/X-2025.06/bin/linux64:/opt/Synopsys/syn/X-2025.06-SP3/bin:/opt/Synopsys/vcs/X-2025.06-SP1-1/bin:/opt/Synopsys/verdi/X-2025.06-SP1-1/bin:/opt/Synopsys/vc_formal/X-2025.06-SP1-1/bin:/opt/Synopsys/icv_workbench/X-2025.06-SP1/bin:/opt/Synopsys/icc/X-2025.06/bin:/opt/Synopsys/icc2/X-2025.06-SP2/bin:/opt/Synopsys/fusioncompiler/X-2025.06-SP2/bin:/opt/Synopsys/fm/X-2025.06-SP3/bin:/opt/Synopsys/customcompiler/X-2025.06-SP1-2/bin:/opt/Synopsys/lc/X-2025.06-SP2/bin:/opt/Synopsys/mw/X-2025.06/bin/linux64:/opt/Synopsys/syn/X-2025.06-SP3/bin:/opt/Synopsys/vcs/X-2025.06-SP1-1/bin:/opt/Synopsys/verdi/X-2025.06-SP1-1/bin:/opt/Synopsys/vc_formal/X-2025.06-SP1-1/bin:/opt/Synopsys/icv_workbench/X-2025.06-SP1/bin:/opt/Synopsys/icc/X-2025.06/bin:/opt/Synopsys/icc2/X-2025.06-SP2/bin:/opt/Synopsys/fusioncompiler/X-2025.06-SP2/bin:/opt/Synopsys/fm/X-2025.06-SP3/bin:/opt/Synopsys/customcompiler/X-2025.06-SP1-2/bin:/opt/Synopsys/lc/X-2025.06-SP2/bin:/opt/Synopsys/mw/X-2025.06/bin/linux64:/opt/Synopsys/syn/X-2025.06-SP3/bin:/opt/Synopsys/vcs/X-2025.06-SP1-1/bin:/opt/Synopsys/verdi/X-2025.06-SP1-1/bin:/home/temporal11/.local/bin:/home/temporal11/bin:/opt/Synopsys/vc_formal/X-2025.06-SP1-1/bin:/opt/Synopsys/icv_workbench/X-2025.06-SP1/bin:/opt/Synopsys/icc/X-2025.06/bin:/opt/Synopsys/icc2/X-2025.06-SP2/bin:/opt/Synopsys/fusioncompiler/X-2025.06-SP2/bin:/opt/Synopsys/fm/X-2025.06-SP3/bin:/opt/Synopsys/customcompiler/X-2025.06-SP1-2/bin:/opt/Synopsys/lc/X-2025.06-SP2/bin:/opt/Synopsys/mw/X-2025.06/bin/linux64:/opt/Synopsys/syn/X-2025.06-SP3/bin:/opt/Synopsys/vcs/X-2025.06-SP1-1/bin:/opt/Synopsys/verdi/X-2025.06-SP1-1/bin:/usr/share/Modules/bin:/usr/condabin:/sbin:/bin:/usr/bin:/usr/local/bin:/usr/local/sbin:/usr/sbin:/var/lib/snapd/snap/bin:/opt/Synopsys/starrc/X-2025.06-SP2/bin:/opt/Synopsys/starrc/X-2025.06-SP2/bin:/opt/Synopsys/starrc/X-2025.06-SP2/bin:/opt/Synopsys/starrc/X-2025.06-SP2/bin
+MODULEPATH=/etc/scl/modulefiles:/etc/scl/modulefiles:/etc/scl/modulefiles:/etc/scl/modulefiles:/usr/share/Modules/modulefiles:/etc/modulefiles:/usr/share/modulefiles
+DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1038/bus
+MAIL=/var/spool/mail/temporal11
+QT_PLUGIN_PATH=/opt/Synopsys/verdi/X-2025.06-SP1-1/platform/LINUXAMD64/lib/Qt5/plugins
+AMPLE_PATH=/opt/TSMC/pdk/userware
+SYS_INST_DIR=/opt/Synopsys/verdi/X-2025.06-SP1-1
+MGC_MACROLIB=/opt/TSMC/pdk/mgc_icstd_lib/mgc_ic_macrolib
+UID=1038
+OLDPWD=/home/temporal11/digitalDesign/gf180mcu_fifo16
+MODULES_CMD=/usr/share/Modules/libexec/modulecmd.tcl
+BASH_FUNC_ml%%=() {  module ml "$@"
+}
+BASH_FUNC_which%%=() {  ( alias;
+ eval ${which_declare} ) | /usr/bin/which --tty-only --read-alias --read-functions --show-tilde --show-dot $@
+}
+BASH_FUNC_module%%=() {  local _mlredir=1;
+ if [ -n "${MODULES_REDIRECT_OUTPUT+x}" ]; then
+ if [ "$MODULES_REDIRECT_OUTPUT" = '0' ]; then
+ _mlredir=0;
+ else
+ if [ "$MODULES_REDIRECT_OUTPUT" = '1' ]; then
+ _mlredir=1;
+ fi;
+ fi;
+ fi;
+ case " $@ " in 
+ *' --no-redirect '*)
+ _mlredir=0
+ ;;
+ *' --redirect '*)
+ _mlredir=1
+ ;;
+ esac;
+ if [ $_mlredir -eq 0 ]; then
+ _module_raw "$@";
+ else
+ _module_raw "$@" 2>&1;
+ fi
+}
+BASH_FUNC_scl%%=() {  if [ "$1" = "load" -o "$1" = "unload" ]; then
+ eval "module $@";
+ else
+ /usr/bin/scl "$@";
+ fi
+}
+BASH_FUNC__module_raw%%=() {  eval "$(/usr/bin/tclsh '/usr/share/Modules/libexec/modulecmd.tcl' bash "$@")";
+ _mlstatus=$?;
+ return $_mlstatus
+}
+NOVAS_LC_ALL=C
+SIMV_DAIDIR_PATH=/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/./simv.daidir
+NOVAS_SIGNAL_BASE_EXTRACTION=1
+SIGNAL_BASE_EXTRACTION=1
+NOVAS_VERDI_SVTB_BETA=1
+VERDI_SVTB_BETA=1
+NOVAS_VERDI_SVTB_ALPHA=1
+VERDI_SVTB_ALPHA=1
+NOVAS_VERDI_TB_HT=1
+VERDI_TB_HT=1
+NOVAS_WAVE_REDRAW_ALLVC=1
+WAVE_REDRAW_ALLVC=1
+NOVAS_TCL_LIBRARY=/opt/Synopsys/verdi/X-2025.06-SP1-1/etc/access/tcl86_library
+TCL_LIBRARY=/opt/Synopsys/verdi/X-2025.06-SP1-1/etc/access/tcl86_library
+XKEYSYMDB=/opt/Synopsys/verdi/X-2025.06-SP1-1/etc/access/XKeysymDB2.1
+XLOCALEDIR=/opt/Synopsys/verdi/X-2025.06-SP1-1/etc/access/locale
+QTWEBENGINE_CHROMIUM_FLAGS=--log-level=3
+QT_XCB_NO_XI2=1
+NOVAS_SIGNAL_BASED_BA=0
+SIGNAL_BASED_BA=0
+SNPS_SIM_DEFAULT_GUI=verdi
+FSDB_FILE=/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/inter.fsdb
+VCS_UCLI_STDIN_BLOCKING=1
+FSDB_VHDL_PROTECTED=1
+FSDB_RD_IR_ENABLE=1
+FSDB_SVA_STATUS=1
+VCS_STOP_SAFE=1
+DVE_SIM_SELECT_LOOP=on
+FLEXLM_BORROWFILE=/home/temporal11/.pc-064-243.cic.ipn.mx-borrow.txt
+Runtime command line arguments:
+argv[0]=/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv
+argv[1]=-sml=verdi
+argv[2]=+UVM_VERDI_TRACE=UVM_AWARE
+argv[3]=+fsdb+gate=off
+argv[4]=-ucli2Proc
+argv[5]=-ucli
+argv[6]=-l
+argv[7]=/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/verdiLog/sim.log
+**********Message Rewind**************
+297 profile - 100
+          CPU/Mem usage: 0.020 sys,  0.080 user,  246.30M mem
+298 Elapsed time:    0:00:00    Mon Jun  8 16:41:04 2026
+299 User CPU time used: 0 seconds
+300 System CPU time used: 0 seconds
+301 pliAppInit
+302 ndpGetenv(FSDB_FILE): /home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/inter.fsdb
+303 ndpGetenv(FSDB_SVA_STATUS): 1
+304 ndpGetenv(FSDB_VHDL_PROTECTED): 1
+305 FSDB_GATE & FSDB_RTL is disabled.
+306 FSDB_DYNAMIC_ALIAS is enabled.
+307 libnuma.so open fail. libnuma.so: cannot open shared object file: No such file or directory
+308 FSDB NUMA optimize not available.
+309 FSDB_PACKED_MODE is enabled.
+310 FSDB_GATE_PACKED is enabled.
+311 [SC]Init: MemoryConsumed=0.00MB ElapsedTime=0hour 0min. 0sec.
+312 FSDB_REDUCE_VC_MEM is enabled.
+313 Enable Parallel Dumping.
+314 pliAppMiscSet: New Sim Round
+315 pliEntryInit
+316 LIBSSCORE=found /opt/Synopsys/verdi/X-2025.06-SP1-1/share/PLI/lib/LINUXAMD64/libsscore_vcs202506.so through $NOVAS_HOME setting.
+317 FSDB Dumper for VCS, Release Verdi_X-2025.06-SP1-1, Linux x86_64/64bit, 10/09/2025
+318 (C) 1996 - 2025 by Synopsys, Inc.
+319 sps_tcl_fsdbDumpfile_main at 0
+320 argv[0]: /home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/inter.fsdb
+321 *Verdi* : Create FSDB file '/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/inter.fsdb'
+322 [spi_vcs_vd_ppi_create_root]: no upf option
+323 DUMPER_MEMORY_REDUCTION is enabled.
+324 compile option from '/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/simv.daidir/vcs_rebuild'.
+325   "vcs '-full64' '-debug_access+all' '-kdb' '-sverilog' 'gls_fifo16_tb.sv' '/home/share/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/verilog/gf180mcu_fd_sc_mcu7t5v0.v' '/home/share/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/verilog/primitives.v' '../synthesis/outputs/mapped_fifo16_gf180mcu.v' '-R' 2>&1"
+326 sps_tcl_fsdbDumpflush_vd_main at 0 : N/A(0)
+327 *Verdi* : Flush all FSDB Files at 0 ps.
+328 sps_tcl_fsdbDumpflush_vd_main at 0 : N/A(0)
+329 *Verdi* : Flush all FSDB Files at 0 ps.
+330 DVDI_is_vir_unload_enabled is enable
+331 FSDB_VCS_ENABLE_NATIVE_VC is enable
+332 FSDB_VCS_ENABLE_MEMORY_NATIVE_VC is enabled
+333 sps_tcl_fsdbDumpvars_vd_main
+334 argv[0]: 1
+335 argv[1]: fifo16_tb.DUT
+336 argv[2]: +all
+337 argv[3]: +trace_process
+338 *Verdi* : Begin traversing the scope (fifo16_tb.DUT), layer (1).
+339 *Verdi* : Enable +trace_process and +all dumping.
+340 *Verdi* : End of traversing.
+341 pliAppHDL_DumpVarComplete traverse var: profile - 
+          CPU/Mem usage: 0.040 sys,  0.130 user,  350.11M mem
+                   incr: 0.000 sys,  0.000 user,  7.63M mem
+                   accu: 0.000 sys,  0.000 user,  7.63M mem
+              accu incr: 0.000 sys,  0.000 user,  7.63M mem
+
+          Count usage: 103 var,  197 idcode,  103 callback
+                 incr: 103 var,  197 idcode,  103 callback
+                 accu: 103 var,  197 idcode,  103 callback
+            accu incr: 103 var,  197 idcode,  103 callback
+342 Idcode  0 - bc1:0  mda:0
+343 Elapsed time:    0:00:11    Mon Jun  8 16:41:15 2026
+344 User CPU time used: 0 seconds
+345 System CPU time used: 0 seconds
+346 pliAppHDL_DumpVarComplete: profile - 
+          CPU/Mem usage: 0.050 sys,  0.130 user,  350.11M mem
+                   incr: 0.010 sys,  0.000 user,  0.00M mem
+                   accu: 0.010 sys,  0.000 user,  7.63M mem
+              accu incr: 0.010 sys,  0.000 user,  0.00M mem
+
+          Count usage: 103 var,  197 idcode,  103 callback
+                 incr: 0 var,  0 idcode,  0 callback
+                 accu: 103 var,  197 idcode,  103 callback
+            accu incr: 0 var,  0 idcode,  0 callback
+347 Idcode  0 - bc1:0  mda:0
+348 Elapsed time:    0:00:11    Mon Jun  8 16:41:15 2026
+349 User CPU time used: 0 seconds
+350 System CPU time used: 0 seconds
+351 sps_tcl_fsdbDumpflush_vd_main at 0 : N/A(0)
+352 *Verdi* : Flush all FSDB Files at 0 ps.
+353 sps_call_fsdbDumpfile_main at 0 : gls_fifo16_tb.sv(104)
+354 argv[0]: (waveform.fsdb)
+355 *Verdi* WARNING: Env/runtime option has specified fsdbfile name as "/home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/inter.fsdb". Fsdbfile name in task "waveform.fsdb" is ignored.
+356 sps_call_fsdbDumpvars_vd_main at 0 : gls_fifo16_tb.sv(105)
+357 argv[0]: (0)
+358 argv[1]: (handle) fifo16_tb.DUT
+359 argv[2]: (+all)
+360 *Verdi* : Begin traversing the scope (fifo16_tb.DUT), layer (0).
+361 *Verdi* : Enable +all dumping.
+362 *Verdi* : End of traversing.
+363 pliAppHDL_DumpVarComplete traverse var: profile - 
+          CPU/Mem usage: 0.060 sys,  0.200 user,  352.40M mem
+                   incr: 0.010 sys,  0.070 user,  0.58M mem
+                   accu: 0.010 sys,  0.070 user,  0.58M mem
+              accu incr: 0.010 sys,  0.070 user,  0.58M mem
+
+          Count usage: 21514 var,  11263 idcode,  9698 callback
+                 incr: 21411 var,  11066 idcode,  9595 callback
+                 accu: 21411 var,  11066 idcode,  9595 callback
+            accu incr: 21411 var,  11066 idcode,  9595 callback
+364 Idcode  0 - bc1:0  mda:0
+365 Elapsed time:    0:00:13    Mon Jun  8 16:41:17 2026
+366 User CPU time used: 0 seconds
+367 System CPU time used: 0 seconds
+368 pliAppHDL_DumpVarComplete: profile - 
+          CPU/Mem usage: 0.060 sys,  0.200 user,  352.40M mem
+                   incr: 0.000 sys,  0.000 user,  0.00M mem
+                   accu: 0.010 sys,  0.070 user,  0.58M mem
+              accu incr: 0.000 sys,  0.000 user,  0.00M mem
+
+          Count usage: 21514 var,  11263 idcode,  9698 callback
+                 incr: 0 var,  0 idcode,  0 callback
+                 accu: 21411 var,  11066 idcode,  9595 callback
+            accu incr: 0 var,  0 idcode,  0 callback
+369 Idcode  0 - bc1:0  mda:0
+370 Elapsed time:    0:00:13    Mon Jun  8 16:41:17 2026
+371 User CPU time used: 0 seconds
+372 System CPU time used: 0 seconds
+373 sps_tcl_fsdbDumpflush_vd_main at 1030000 : N/A(0)
+374 *Verdi* : Flush all FSDB Files at 1,030,000 ps.
+375 End of simulation at 1030000
+376 Memory usage: 352.731 M
+377 Maximum resident set size: 132 MB
+378 Hard page faults: 2
+379 Soft page faults: 6411
+380 Elapsed time:    0:00:37    Mon Jun  8 16:41:41 2026
+381 User CPU time used: 0 seconds
+382 System CPU time used: 0 seconds
+383 Begin FSDB profile info:
+384 FSDB Writer : bc1(97828) bcn(201) mtf/stf(0/4)
+FSDB Writer elapsed time : flush(0.021093) io wait(0.000000) theadpool wait(0.000000)
+FSDB Writer cpu time : MT Compression : 0
+385 End FSDB profile info
+386 FSDB closed. Name: /home/temporal11/digitalDesign/gf180mcu_fifo16/gate_level/inter.fsdb Size: 135281
+387 Parallel profile     - ProducerThread:1 ConsumerThread:1 Buffer:64MB
+388                      - BlockUsed:1 Acquire:0 BufferUsed:992460
+389                      - Flush:9 Expand:0 ProducerWait:0 ConsumerWait:0
+390                      - MainProducerTime:0.325105659 TotalConsumerTime:0.000000000
+391                      - ElapsedTime:36.129242000
+392 Producer   0 profile - BlockUsed:4 Acquire:0 BufferUsed:992460
+393 Consumer   0 profile - Affinity:-1 CPUTime:0.000000000 LifeTime:0.000000000 (-nan%)
+394                      - BlockUsed:4 Acquire:0 BufferUsed:992460
+395 SimExit
+396 Elapsed time:    0:00:37    Mon Jun  8 16:41:41 2026
+397 User CPU time used: 0 seconds
+398 System CPU time used: 0 seconds
+399 Sim process exit

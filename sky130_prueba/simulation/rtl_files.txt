@@ -1,0 +1,1 @@
+ ../rtl/prueba.sv

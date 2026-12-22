@@ -1,0 +1,103 @@
+****************************************
+Report : qor
+Design : cpu_WIDTH8_MEM_DEPTH256
+Version: X-2025.06-SP2
+Date   : Fri Jun 12 02:01:38 2026
+****************************************
+
+
+Scenario           'functional_typical'
+Timing Path Group  '**in2reg_default**'
+----------------------------------------
+Levels of Logic:                     13
+Critical Path Length:             29.24
+Critical Path Slack:              52.13
+Critical Path Clk Period:        100.00
+Total Negative Slack:              0.00
+No. of Violating Paths:               0
+Worst Hold Violation:              0.00
+Total Hold Violation:              0.00
+No. of Hold Violations:               0
+----------------------------------------
+
+Scenario           'functional_typical'
+Timing Path Group  '**reg2out_default**'
+----------------------------------------
+Levels of Logic:                      3
+Critical Path Length:             13.58
+Critical Path Slack:              69.56
+Critical Path Clk Period:        100.00
+Total Negative Slack:              0.00
+No. of Violating Paths:               0
+----------------------------------------
+
+Scenario           'functional_typical'
+Timing Path Group  'clk'
+----------------------------------------
+Levels of Logic:                     42
+Critical Path Length:             45.43
+Critical Path Slack:              38.78
+Critical Path Clk Period:        100.00
+Total Negative Slack:              0.00
+No. of Violating Paths:               0
+Worst Hold Violation:             -0.39
+Total Hold Violation:             -0.45
+No. of Hold Violations:               3
+----------------------------------------
+
+
+Cell Count
+----------------------------------------
+Hierarchical Cell Count:             10
+Hierarchical Port Count:            640
+Leaf Cell Count:                  10052
+Buf/Inv Cell Count:                2679
+Buf Cell Count:                    2384
+Inv Cell Count:                     295
+Combinational Cell Count:          7960
+   Single-bit Isolation Cell Count:                        0
+   Multi-bit Isolation Cell Count:                         0
+   Isolation Cell Banking Ratio:                           0.00%
+   Single-bit Level Shifter Cell Count:                    0
+   Multi-bit Level Shifter Cell Count:                     0
+   Level Shifter Cell Banking Ratio:                       0.00%
+   Single-bit ELS Cell Count:                              0
+   Multi-bit ELS Cell Count:                               0
+   ELS Cell Banking Ratio:                                 0.00%
+Sequential Cell Count:             2092
+   Integrated Clock-Gating Cell Count:                     0
+   Sequential Macro Cell Count:                            0
+   Single-bit Sequential Cell Count:                       2092
+   Multi-bit Sequential Cell Count:                        0
+   Sequential Cell Banking Ratio:                          0.00%
+   BitsPerflop:                                            1.00
+Macro Count:                          0
+----------------------------------------
+
+
+Area
+----------------------------------------
+Combinational Area:           290025.43
+Noncombinational Area:        159845.68
+Buf/Inv Area:                 164462.19
+Total Buffer Area:            161274.76
+Total Inverter Area:            3187.43
+Macro/Black Box Area:              0.00
+Net Area:                             0
+Net XLength:                  427517.23
+Net YLength:                  404025.27
+----------------------------------------
+Cell Area (netlist):                         449871.12
+Cell Area (netlist and physical only):       472718.76
+Net Length:                   831542.51
+
+
+Design Rules
+----------------------------------------
+Total Number of Nets:             10236
+Nets with Violations:                33
+Max Trans Violations:                33
+Max Cap Violations:                   0
+----------------------------------------
+
+1

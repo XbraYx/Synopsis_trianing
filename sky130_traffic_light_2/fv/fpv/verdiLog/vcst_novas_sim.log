@@ -1,0 +1,139 @@
+                                   VC Static 
+              Version X-2025.06-SP1-1 for linux64 - Oct 16, 2025
+                    Copyright (c) 2010 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+PROGRESS_UPDATE: Running: (2026-06-08 16:55:42)   3.54s (Session active)
+#································································
+# Centro de Investigación en Computación - IPN
+# Project:	DESIGN_NAME
+# File: 	Formal Properties Verification Script
+# Author:	Dr. Benito Granados Rojas | Proyecto Kutsari
+#································································
+#----------------------------------------------------------------
+# Search Path and Logic Library Setup
+#----------------------------------------------------------------
+set DESIGN_NAME "prueba"
+prueba
+set INPUTS_DIR "/home/temporal11/digitalDesign/sky130_trafic_light/rtl"
+/home/temporal11/digitalDesign/sky130_trafic_light/rtl
+#----------------------------------------------------------------
+# Analyze RTL & Properties
+#------------------------------------------------------1
+analyze -format sverilog /home/temporal11/digitalDesign/sky130_trafic_light/fv/fpv/fpv_properties_tb.sv
+1
+#----------------------------------------------------------------
+# ELABORATE
+#----------------------------------------------------------------
+elaborate $DESIGN_NAME -sva
+[Warning] COM_OPT009: 'search_path' has not been set.
+[Warning] COM_OPT010: 'link_library' has not been set.
+Doing common elaboration 
+Info: Invoking New SVA Compiler Instrument...
+Info: SVAC-NC Start
+Info: SVAC-NC Finished
+Info: Invoking Simon...
+Info: Simon VCS Start
+=======================================================
+VCS CPU Time(s)     :0.18
+SIMON CPU Time(s)   :0.23
+SIMON Total Time(s) :0.08
+Peak Memory(MB)     :341
+=======================================================
+Info: Simon VCS Finished
+Info: Simon call complete 
+Info: Exiting after Simon Analysis 
+Verdi KDB elaboration done and the database successfully generated: 0 error(s), 0 warning(s)
+[Info] PROP_I_COLLECT: Collecting Source Properties from the view:prueba.
+# Gate Counts 
+Number of Flat Instances = 598
+Number of Operator = 598
+Number of Libcells = 0
+Number of Black-Box Instances = 0
+Number of FlipFlop BitWise = 93
+Number of Latch Bitwise = 0
+Number of Nand BitWise = 3
+Number of Comb logic = 552
+1
+create_clock -name clk {clk} -period 10
+1
+create_reset rst -sense high
+1
+#----------------------------------------------------------------
+# Run Verification
+#----------------------------------------------------------------
+check_fv
+[Info] CLOCK_PERIOD_ADJUSTMENT: The clock period for formal clock generation is multiplied by 10 to prevent round-off and preserve the relative frequencies of the clocks.
+	Users can adjust the time unit in the Verdi waveform to display the original periods. Use adjustment: 1ns/100ps.
+[Info] AUTO_SIM_RUN: Running the reset simulation.
+	Either the command 'sim_run' has not been run or the reset simulation needs to be rerun to keep the consistency of the signal reset values.
+[Info] SIM_I_CREATE: Create Simulation Model.
+[Info] AUTO_SIM_SAVE_RESET: Saving the reset states.
+	Either the command 'sim_save_reset' has not been run or the reset states need to be saved again.
+[Info] AUTO_SIM_NEW_RESET_GENERATED: The Auto Reset has resulted in a new initial state being generated for the current task: 'FPV'.
+	Any subsequent simulation commands applied to this task will not affect the already generated initial state of the other tasks.
+[Info] FORMAL_I_CREATE: Create Formal Model:prueba.
+[Info] FORMAL_I_RUN: Starting formal verification for check_fv
+	  Id: 0  Goals: 36  Constraints: 0  Block Mode: false
+[Info] LIC_UNUSED_WORKERS: 8 unused worker(s) based 1 licenses needed to support 4 workers requested.
+	Use 'set_grid_usage' to maximize worker usage and improve performance, if there are sufficient compute resources to support more workers.
+	Each runtime license supports 12 workers.
+[Info] LIC_RT_CHECKOUT: VC Formal run time license checkout. Base:1  FPV:1.
+[Warning] LEARNED_DATA_NOT_FOUND: No existing learned data found in 'prueba_learn_dir'
+[Info] PERF_DIAGNOSTICS_ALERTS_START
+Run configuration:
+[Info] FV_RUN_CONFIG_INFO:  Task : FPV, cmd : check_fv
+[Info] Configuration Details
+[Info] Orchestration/Effort : default
+[Info] Run time limit : 12H
+[Info] Memory limit : 8GB
+[Info] Number of workers requested : 4
+[Info] FPV flow ver : v7 
+[Info] PERF_DIAGNOSTICS_ALERTS_END
+1
+1
+1
+[Info] BITLEVEL_MODEL_STATS: Generated model with 354 gates, 0 inputs, 70 registers, 0 initial constraints, 0 constraints.
+[Info] BITLEVEL_MODEL_STATS: Generated model with 155 gates, 0 inputs, 38 registers, 0 initial constraints, 0 constraints.
+[Info] PERF_DIAGNOSTICS_ALERTS_START
+  Summary Results
+   Property Summary: FPV
+   -----------------
+   > Assertion
+     - # found        : 17
+     - # proven       : 17
+   > Vacuity
+     - # found        : 9
+     - # non_vacuous  : 9
+   > Cover
+     - # found        : 10
+     - # covered      : 10
+   > Constraint
+     - # found        : 1
+Solver jobs summary for verification task FPV (8 solver jobs)
+    #scheduled     :     0 
+    #running       :     0 
+    #completed     :     8 
+        #normal        :     7 
+        #timeout       :     0 
+        #memout        :     0 
+        #orc_killed    :     1 
+        #sig_killed    :     0 
+        #crash         :     0 
+        #start_fail    :     0 
+        #misc_error    :     0 
+[Info] PERF_DIAGNOSTICS_ALERTS_END
+PROGRESS_UPDATE: Running: (2026-06-08 17:10:42)   17.5s (Session active)
+PROGRESS_UPDATE: Running: (2026-06-08 17:25:42)  19.53s (Session active)
+PROGRESS_UPDATE: Running: (2026-06-08 17:40:42)  21.04s (Session active)

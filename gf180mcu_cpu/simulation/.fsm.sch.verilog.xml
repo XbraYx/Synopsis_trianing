@@ -1,0 +1,8 @@
+<Command name="schRTLInfo"  delimiter="."  >
+<RTLBlock >
+<RTLInfo   name="current_state_0"  type="2"  fileName="../rtl/control.sv"  >
+    <Seg beginLine="53"  endLine="90"  />
+  </RTLInfo>
+ <Instance name="cpu_tb.DUT.control"  />
+</RTLBlock>
+ </Command>

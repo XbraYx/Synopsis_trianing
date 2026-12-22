@@ -1,0 +1,17 @@
+
+VLOGAN	= vlogan
+VLOGAN_OPT	= -kdb=common_elab -kdb=common_elab -kdb=common_elab -kdb=incopt -sverilog -skip_translate_body +define+SYNTHESIS -q -timescale=1ns/1ns -full64 -full64
+
+all :		_VCSgd_JJ0r6c_1.db \
+	_VCSgd_KKSlce_1.db \
+
+
+
+_VCSgd_JJ0r6c_1.db :	/home/temporal11/digitalDesign/gf180mcu_cpu/fv/fpv/vcst_rtdb/.internal/design/undef_vcs.v 
+		${VLOGAN}  ${VLOGAN_OPT} /home/temporal11/digitalDesign/gf180mcu_cpu/fv/fpv/vcst_rtdb/.internal/design/undef_vcs.v
+
+
+_VCSgd_KKSlce_1.db :	fpv_properties_tb.sv 
+		${VLOGAN}  ${VLOGAN_OPT} fpv_properties_tb.sv
+
+

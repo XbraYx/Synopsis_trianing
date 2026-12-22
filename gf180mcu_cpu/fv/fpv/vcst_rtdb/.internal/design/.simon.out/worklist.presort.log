@@ -1,0 +1,8 @@
+0::cpu::0
+1::reg_en::0
+2::control::0
+3::reg_en_0000::0
+4::ALU::0
+5::memory::0
+6::reg_en_0001::0
+7::fv_cpu::0

@@ -1,0 +1,85 @@
+2026_06_08_12:08:40 : Configuration
+FV_RUN_CONFIG_INFO :  Task : FPV, cmd : check_fv
+[Info] Configuration Details
+[Info] Orchestration/Effort : default
+[Info] Run time limit : 12H
+[Info] Memory limit : 8GB
+[Info] Number of workers requested : 4
+[Info] FPV flow ver : v7 
+2026_06_08_12:08:40 : Verification Problem Current Stats
+
+  Summary Results
+   Property Summary: FPV
+   -----------------
+   > Assertion
+     - # found        : 17
+     - # not_run      : 17
+
+   > Vacuity
+     - # found        : 9
+     - # not_run      : 9
+
+   > Cover
+     - # found        : 10
+     - # not_run      : 10
+
+   > Constraint
+     - # found        : 1
+
+2026_06_08_12:08:56 : Verification Problem Current Stats
+
+  Summary Results
+   Property Summary: FPV
+   -----------------
+   > Assertion
+     - # found        : 17
+     - # proven       : 17
+
+   > Vacuity
+     - # found        : 9
+     - # non_vacuous  : 9
+
+   > Cover
+     - # found        : 10
+     - # covered      : 10
+
+   > Constraint
+     - # found        : 1
+
+Solver jobs summary for verification task FPV (8 solver jobs)
+    #scheduled     :     0 
+    #running       :     0 
+    #completed     :     8 
+        #normal        :     7 
+        #timeout       :     0 
+        #memout        :     0 
+        #orc_killed    :     1 
+        #sig_killed    :     0 
+        #crash         :     0 
+        #start_fail    :     0 
+        #misc_error    :     0 
+Completed jobs profile for verification problem vp0 (id=0) in verification task FPV
+
+Memory/time profile by engine
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+ Engine |   MinMem(MB) |   MaxMem(MB) |  NumJobs | NumStoppedJobs |  Time(secs) | NumSolvedGoals | NumSuccessGoals |  NumFailedGoals | NumBestDepthGoals | 
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+   INIT |           66 |           66 |        1 |              0 |           1 |              0 |               0 |               0 |                 0 | 
+     b8 |          112 |          112 |        1 |              0 |           1 |             19 |              19 |               0 |                 0 | 
+     cc |           66 |           66 |        1 |              0 |           1 |              0 |               0 |               0 |                 0 | 
+     s1 |           79 |          100 |        2 |              0 |           2 |              0 |               0 |               0 |                 0 | 
+     t0 |           66 |           66 |        1 |              0 |           1 |              0 |               0 |               0 |                 0 | 
+     t1 |           76 |           76 |        1 |              0 |           1 |             17 |              17 |               0 |                 0 | 
+     t3 |           67 |           67 |        1 |              0 |           1 |              0 |               0 |               0 |                 0 | 
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Memory distribution
+---------------------------------
+           Range |      NumJobs | 
+---------------------------------
+       0GB - 8GB |            8 | 
+---------------------------------
+Avg. Memory among completed jobs : 79 MB 
+Max. Memory among completed jobs : 112 MB 
+
+

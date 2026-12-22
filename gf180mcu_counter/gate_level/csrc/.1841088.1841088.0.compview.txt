@@ -1,0 +1,11 @@
+{"vcs1":{"timestamp_begin":1780962283.527847241, "rt":3.83, "ut":3.42, "st":0.72}}
+{"vcselab":{"timestamp_begin":1780962287.547484282, "rt":0.63, "ut":0.39, "st":0.16}}
+{"link":{"timestamp_begin":1780962288.317052778, "rt":0.45, "ut":0.26, "st":0.20}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1780962282.659659384}
+{"VCS_COMP_START_TIME": 1780962282.659659384}
+{"VCS_COMP_END_TIME": 1780962289.605995298}
+{"elabcom":{"timestamp_begin":1780962284.185068430,"rt":0.18, "ut":0.22, "st":0.09}}
+{"VCS_USER_OPTIONS": "-full64 -debug_access+all -kdb -sverilog gls_counter_tb.sv /home/share/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/verilog/gf180mcu_fd_sc_mcu7t5v0.v /home/share/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/verilog/primitives.v ../synthesis/outputs/mapped_counter_gf180mcu.v -R"}
+{"kdb": {"elabcom_name":"<Kdbresolver>", "log_dir":"simv.daidir/kdbresolverLog"}}
+{"vcs1": {"peak_mem": 432392}}
+{"vcselab": {"peak_mem": 186404}}

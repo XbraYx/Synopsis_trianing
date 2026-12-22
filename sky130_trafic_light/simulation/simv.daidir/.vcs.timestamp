@@ -1,0 +1,153 @@
+0
+41
++itf+/opt/Synopsys/vcs/X-2025.06-SP1-1/linux64/lib/vcsdp_lite.tab
++vcsd1
++vpi
+-Mamsrun=
+-Masflags=
+-Mcc=gcc
+-Mcfl= -pipe -fPIC -O -I/opt/Synopsys/vcs/X-2025.06-SP1-1/include
+-Mcplusplus=g++
+-Mcrt0=
+-Mcrtn=
+-Mcsrc=
+-Mexternalobj=
+-Mldflags= -rdynamic
+-Mobjects= /opt/Synopsys/vcs/X-2025.06-SP1-1/linux64/lib/libvirsim.so /opt/Synopsys/vcs/X-2025.06-SP1-1/linux64/lib/liberrorinf.so /opt/Synopsys/vcs/X-2025.06-SP1-1/linux64/lib/libsnpsmalloc.so /opt/Synopsys/vcs/X-2025.06-SP1-1/linux64/lib/libvfs.so
+-Mout=simv
+-Msaverestoreobj=/opt/Synopsys/vcs/X-2025.06-SP1-1/linux64/lib/vcs_save_restore_new.o
+-Msyslibs=/opt/Synopsys/verdi/X-2025.06-SP1-1/share/PLI/VCS/LINUX64/pli.a -ldl
+-Mvcsaceobjs=
+-Mxcflags= -pipe -fPIC -I/opt/Synopsys/vcs/X-2025.06-SP1-1/include
+-Mxllcflags=
+-P
+-Xfile_begin_f=rtl_files.txt
+-Xfile_end
+-Xhdlxmropt
+-Xufe=2steps
+-cm
+-debug_access+all
+-fsdb
+-full64
+-gen_obj
+-kdb
+-l
+-picarchive
+-sverilog
+-sverilog
+/opt/Synopsys/vcs/X-2025.06-SP1-1/linux64/bin/vcs1fe
+comp.log
+fsm+line+tgl+branch
+/opt/Synopsys/verdi/X-2025.06-SP1-1/share/PLI/VCS/LINUX64/verdi.tab
+prueba_tb.sv
+../rtl/prueba.sv
+92
+which_declare=declare -f
+__MODULES_SHARE_MANPATH=:1
+__MODULES_LMINIT=module use --append /usr/share/Modules/modulefiles:module use --append /etc/modulefiles:module use --append /usr/share/modulefiles
+XRDP_SOCKET_PATH=/run/xrdp/1038
+XRDP_SESSION=416735
+XRDP_PULSE_SOURCE_SOCKET=xrdp_chansrv_audio_in_socket_18
+XRDP_PULSE_SINK_SOCKET=xrdp_chansrv_audio_out_socket_18
+XMODIFIERS=@im=ibus
+XDG_SESSION_TYPE=x11
+XDG_SESSION_CLASS=user
+XDG_RUNTIME_DIR=/run/user/1038
+XDG_MENU_PREFIX=gnome-
+XDG_DATA_DIRS=/home/temporal11/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop
+XDG_CURRENT_DESKTOP=GNOME
+VTE_VERSION=6402
+VMR_MODE_FLAG=64
+VERDI_HOME=/opt/Synopsys/verdi/X-2025.06-SP1-1
+VC_STATIC_HOME=/opt/Synopsys/vc_formal/X-2025.06-SP1-1
+VCS_PYTHON3=/opt/Synopsys/vcs/X-2025.06-SP1-1/linux64/bin/Python3/bin/python3
+VCS_PATHMAP_PRELOAD_DONE=1
+VCS_MX_HOME_INTERNAL=1
+VCS_MODE_FLAG=64
+VCS_LOG_FILE=comp.log
+VCS_INTERNAL_CONVERTEDLIBS=
+VCS_HOME=/opt/Synopsys/vcs/X-2025.06-SP1-1
+VCS_EXEC_DONE=1
+VCS_DEPTH=0
+VCS_ARG_ADDED_FOR_TMP=1
+VCS_ARCH=linux64
+UNAME=/bin/uname
+TOOL_HOME=/opt/Synopsys/vcs/X-2025.06-SP1-1/linux64
+S_COLORS=auto
+SYSTEMD_EXEC_PID=417171
+SSH_AUTH_SOCK=/run/user/1038/keyring/ssh
+SSH_AGENT_PID=416973
+SNPS_VERDI_INTERNAL_LP_XML_NEW_FLOW=1
+SNPS_VCS_VHDL_WRAPPER_KDB=1
+SNPS_VCS_PYTHON3=/opt/Synopsys/vcs/X-2025.06-SP1-1/linux64/bin/Python3/bin/python3
+SNPS_VCS_CLANG_PATH=/opt/Synopsys/vcs/X-2025.06-SP1-1/linux64/clang
+SNPS_INTERNAL_VCS_LINUX_OS=linux
+SESSION_MANAGER=local/unix:@/tmp/.ICE-unix/417143,unix/unix:/tmp/.ICE-unix/417143
+SCRNAME=vcs
+SCRIPT_NAME=vcs
+QT_IM_MODULE=ibus
+PULSE_SCRIPT=/etc/xrdp/pulse/default.pa
+PDK_ROOT=/opt/share/pdk
+OVA_UUM=0
+NCF_GLOBAL=/opt/TSMC/pdk/mgc_icstd_lib/global.ncf
+MW_GALAXY=1
+MODULES_RUN_QUARANTINE=LD_LIBRARY_PATH LD_PRELOAD
+MODULES_CMD=/usr/share/Modules/libexec/modulecmd.tcl
+MODULESHOME=/usr/share/Modules
+MODULEPATH=/etc/scl/modulefiles:/etc/scl/modulefiles:/etc/scl/modulefiles:/etc/scl/modulefiles:/usr/share/Modules/modulefiles:/etc/modulefiles:/usr/share/modulefiles
+MGC_MACROLIB=/opt/TSMC/pdk/mgc_icstd_lib/mgc_ic_macrolib
+MGC_LOCATION_MAP=/opt/TSMC/pdk/mgc_location_map
+MGC_IC_VERILOG_LIB=/opt/TSMC/pdk/mgc_icstd_lib/mgc_ic_verilog
+MGC_IC_SPE_PARAMETER_HANDLING=1
+MGC_IC_SOURCES_LIB=/opt/TSMC/pdk/mgc_icstd_lib/sources_lib
+MGC_IC_GENERIC_LIB=/opt/TSMC/pdk/mgc_icstd_lib/generic_lib
+MGC_IC_DEVICE_LIB=/opt/TSMC/pdk/mgc_icstd_lib/device_lib
+MGC_IC_COMMLIB_RF=/opt/TSMC/pdk/mgc_icstd_lib/mgc_ic_comm_rf
+MGC_IC_COMMLIB_QS=/opt/TSMC/pdk/mgc_icstd_lib/mgc_ic_comm_qs
+MGC_IC_COMMLIB=/opt/TSMC/pdk/mgc_icstd_lib/mgc_ic_commlib
+MGC_ICSTD_LIB=/opt/TSMC/pdk/mgc_icstd_lib
+MGC_HOME=/opt/TSMC/pdk
+MGC_DESIGN_KIT=/opt/TSMC/pdk
+MFLAGS=
+MAKE_TERMOUT=/dev/pts/1
+MAKE_TERMERR=/dev/pts/1
+MAKELEVEL=1
+MAKEFLAGS=
+LOADEDMODULES=
+LESSOPEN=||/usr/bin/lesspipe.sh %s
+LC_ALL=C
+HISTCONTROL=ignoredups
+GUESTFISH_RESTORE=\e[0m
+GUESTFISH_PS1=\[\e[1;32m\]><fs>\[\e[0;31m\] 
+GUESTFISH_OUTPUT=\e[0m
+GUESTFISH_INIT=\e[1;34m
+GTK3_MODULES=xapp-gtk3-module
+GNOME_TERMINAL_SERVICE=:1.258
+GNOME_TERMINAL_SCREEN=/org/gnome/Terminal/screen/4455f5d4_6ffb_482a_81b5_90bded0da750
+DEBUGINFOD_IMA_CERT_PATH=/etc/keys/ima:
+DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1038/bus
+CONDA_SHLVL=0
+COLORTERM=truecolor
+BASH_FUNC_which%%=() {  ( alias;_ eval ${which_declare} ) | /usr/bin/which --tty-only --read-alias --read-functions --show-tilde --show-dot $@_}
+BASH_FUNC_scl%%=() {  if [ "$1" = "load" -o "$1" = "unload" ]; then_ eval "module $@";_ else_ /usr/bin/scl "$@";_ fi_}
+BASH_FUNC_module%%=() {  local _mlredir=1;_ if [ -n "${MODULES_REDIRECT_OUTPUT+x}" ]; then_ if [ "$MODULES_REDIRECT_OUTPUT" = '0' ]; then_ _mlredir=0;_ else_ if [ "$MODULES_REDIRECT_OUTPUT" = '1' ]; then_ _mlredir=1;_ fi;_ fi;_ fi;_ case " $@ " in _ *' --no-redirect '*)_ _mlredir=0_ ;;_ *' --redirect '*)_ _mlredir=1_ ;;_ esac;_ if [ $_mlredir -eq 0 ]; then_ _module_raw "$@";_ else_ _module_raw "$@" 2>&1;_ fi_}
+BASH_FUNC_ml%%=() {  module ml "$@"_}
+BASH_FUNC__module_raw%%=() {  eval "$(/usr/bin/tclsh '/usr/share/Modules/libexec/modulecmd.tcl' bash "$@")";_ _mlstatus=$?;_ return $_mlstatus_}
+AMPLE_PATH=/opt/TSMC/pdk/userware
+0
+0
+7
+1760778420 /opt/Synopsys/vcs/X-2025.06-SP1-1/linux64/packages/snps_msv_nettype_pkg/AN.DB
+1780898553 ../rtl/prueba.sv
+1780898660 prueba_tb.sv
+1760761165 /opt/Synopsys/vcs/X-2025.06-SP1-1/include/cm_vcsd.tab
+1780780993 rtl_files.txt
+1760069319 /opt/Synopsys/verdi/X-2025.06-SP1-1/share/PLI/VCS/LINUX64/verdi.tab
+1760761190 /opt/Synopsys/vcs/X-2025.06-SP1-1/linux64/lib/vcsdp_lite.tab
+4
+1760766089 /opt/Synopsys/vcs/X-2025.06-SP1-1/linux64/lib/libvirsim.so
+1760762549 /opt/Synopsys/vcs/X-2025.06-SP1-1/linux64/lib/liberrorinf.so
+1760762547 /opt/Synopsys/vcs/X-2025.06-SP1-1/linux64/lib/libsnpsmalloc.so
+1760762504 /opt/Synopsys/vcs/X-2025.06-SP1-1/linux64/lib/libvfs.so
+1780898666 simv.daidir
+-1 partitionlib

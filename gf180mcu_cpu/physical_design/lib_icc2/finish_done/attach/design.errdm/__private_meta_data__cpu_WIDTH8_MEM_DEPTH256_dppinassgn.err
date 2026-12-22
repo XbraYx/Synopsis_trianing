@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<errorData typeCount="0" majorVersion="1" minorVersion="8" name="__private_meta_data_:cpu_WIDTH8_MEM_DEPTH256_dppinassgn.err" designName="cpu_WIDTH8_MEM_DEPTH256" info="" checker="Pin Placement Check" checkerVersion="" created="1781254591" createdDate="06:12:2026:01:56:31:PDT" modified="1781254956" modifiedDate="06:12:2026:02:02:36:PDT" interactive="false" internal="false" metaData="true" numTypes="0" numInsts="0"/>

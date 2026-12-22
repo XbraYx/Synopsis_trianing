@@ -1,0 +1,67 @@
+<?xml version="1.0"?>
+<File version="1">
+	<State>
+		<Pair vector="1'b0" name="fv_prueba_inst._SVAC_9_ended_reg_0" />
+		<Pair vector="1'b0" name="fv_prueba_inst._SVAC_9_ended_reg" />
+		<Pair vector="1'b0" name="fv_prueba_inst._SVAC_8_ended_reg_0" />
+		<Pair vector="1'b0" name="fv_prueba_inst._SVAC_7_ended_reg_0" />
+		<Pair vector="1'b0" name="fv_prueba_inst._SVAC_7_ended_reg_1" />
+		<Pair vector="1'b0" name="fv_prueba_inst._SVAC_7_states_0" />
+		<Pair vector="1'b0" name="fv_prueba_inst._SVAC_7_states" />
+		<Pair vector="4'bx" name="fv_prueba_inst.past_value_5" />
+		<Pair vector="1'b0" name="fv_prueba_inst._SVAC_7_ended_reg" />
+		<Pair vector="1'b0" name="fv_prueba_inst._SVAC_6_ended_reg" />
+		<Pair vector="1'b0" name="fv_prueba_inst._SVAC_5_ended_reg" />
+		<Pair vector="1'b0" name="fv_prueba_inst._SVAC_4_ended_reg" />
+		<Pair vector="1'b0" name="fv_prueba_inst._SVAC_3_ended_reg" />
+		<Pair vector="1'b0" name="fv_prueba_inst._SVAC_2_ended_reg" />
+		<Pair vector="1'b0" name="fv_prueba_inst._SVAC_1_ended_reg" />
+		<Pair vector="1'b0" name="fv_prueba_inst._SVAC_15_ended_reg_0" />
+		<Pair vector="1'b0" name="fv_prueba_inst._SVAC_15_ended_reg" />
+		<Pair vector="1'b0" name="fv_prueba_inst._SVAC_14_ended_reg_0" />
+		<Pair vector="1'b0" name="fv_prueba_inst._SVAC_14_ended_reg" />
+		<Pair vector="1'b0" name="fv_prueba_inst._SVAC_8_ended_reg" />
+		<Pair vector="1'b0" name="fv_prueba_inst._SVAC_13_ended_reg" />
+		<Pair vector="1'b0" name="fv_prueba_inst._SVAC_10_ended_reg_0" />
+		<Pair vector="1'b0" name="fv_prueba_inst._SVAC_11_ended_reg_0" />
+		<Pair vector="1'b0" name="fv_prueba_inst._SVAC_12_ended_reg_0" />
+		<Pair vector="1'b0" name="fv_prueba_inst._SVAC_10_ended_reg" />
+		<Pair vector="1'b0" name="fv_prueba_inst._SVAC_13_ended_reg_0" />
+		<Pair vector="1'b0" name="fv_prueba_inst._SVAC_12_ended_reg" />
+		<Pair vector="1'b0" name="fv_prueba_inst._SVAC_11_ended_reg" />
+		<Pair vector="1'b1" name="_BM_CLKGEN_.CSR0_2" />
+		<Pair vector="3'bx" name="S2" />
+		<Pair vector="3'bx" name="S1" />
+		<Pair vector="2'bx" name="state" />
+		<Pair vector="4'bx" name="time_counter" />
+	</State>
+	<Input>
+		<Pair vector="1'bx" name="clk" />
+		<Pair vector="1'b0" name="rst" />
+		<Pair vector="1'bx" name="fv_prueba_inst._SVAC_9_states_0" />
+		<Pair vector="1'bx" name="fv_prueba_inst._SVAC_9_states" />
+		<Pair vector="4'bx" name="fv_prueba_inst.past_value_7" />
+		<Pair vector="1'bx" name="fv_prueba_inst._SVAC_7_states_1" />
+		<Pair vector="1'bx" name="fv_prueba_inst._SVAC_6_states" />
+		<Pair vector="1'bx" name="fv_prueba_inst._SVAC_4_states" />
+		<Pair vector="1'bx" name="fv_prueba_inst._SVAC_3_states" />
+		<Pair vector="1'bx" name="fv_prueba_inst._SVAC_2_states" />
+		<Pair vector="1'b1" name="_atZero" />
+		<Pair vector="1'bx" name="fv_prueba_inst._SVAC_1_states" />
+		<Pair vector="1'bx" name="fv_prueba_inst._SVAC_10_states" />
+		<Pair vector="1'bx" name="fv_prueba_inst._SVAC_13_states" />
+		<Pair vector="1'bx" name="fv_prueba_inst._SVAC_10_states_0" />
+		<Pair vector="1'bx" name="fv_prueba_inst._SVAC_8_states" />
+		<Pair vector="1'bx" name="fv_prueba_inst._SVAC_11_states" />
+		<Pair vector="1'bx" name="fv_prueba_inst._SVAC_15_states_0" />
+		<Pair vector="1'bx" name="fv_prueba_inst._SVAC_8_states_0" />
+		<Pair vector="1'bx" name="fv_prueba_inst._SVAC_11_states_0" />
+		<Pair vector="1'bx" name="fv_prueba_inst._SVAC_12_states" />
+		<Pair vector="1'bx" name="fv_prueba_inst._SVAC_12_states_0" />
+		<Pair vector="1'bx" name="fv_prueba_inst._SVAC_14_states" />
+		<Pair vector="1'bx" name="fv_prueba_inst._SVAC_5_states" />
+		<Pair vector="1'bx" name="fv_prueba_inst._SVAC_14_states_0" />
+		<Pair vector="1'bx" name="fv_prueba_inst._SVAC_13_states_0" />
+		<Pair vector="1'bx" name="fv_prueba_inst._SVAC_15_states" />
+	</Input>
+</File>

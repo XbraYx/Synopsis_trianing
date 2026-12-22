@@ -1,0 +1,163 @@
+#@ # 
+#@ # Running icc2_shell Version X-2025.06-SP2 for linux64 -- Oct 15, 2025
+#@ # Date:   Fri Jun 12 13:34:40 2026
+#@ # Run by: temporal11@pc-064-243.cic.ipn.mx
+#@ 
+
+gui_set_pref_value -category {SelectByNamePalette} -key {ObjectType} -value {Logical Cells}
+open_lib /home/temporal11/digitalDesign/gf180mcu_cpu/physical_design/lib_icc2 -edit
+open_block {/home/temporal11/digitalDesign/gf180mcu_cpu/physical_design/lib_icc2:route_done.design}
+open_block {/home/temporal11/digitalDesign/gf180mcu_cpu/physical_design/lib_icc2:route_done.design}
+open_block {/home/temporal11/digitalDesign/gf180mcu_cpu/physical_design/lib_icc2:placement_done.design}
+win_set_filter -visible -class cell -filter {alignment_marker_margin assembly_die_margin bridge clock_margin filler_allowed_margin hard_macro_margin hard_margin route_blockage_margin seal_ring_margin soft_margin substrate} -layer {}
+win_set_filter -visible -class pseudo_bump -filter {deleted} -layer {}
+win_set_filter -visible -class pseudo_tsv -filter {deleted} -layer {}
+win_set_filter -visible -class placement_blockage -filter {wiring} -layer {0-11}
+win_set_filter -expand_cell_types {soft_macro  }
+win_set_select_class -visible {cell port bound routing_blockage shaping_blockage pg_region bump_region pseudo_bump pseudo_tsv pin_blockage block_shielding topology_node topology_edge topology_repeater annotation_shape core_area die_area edit_group shape via terminal fill_cell metal_area metal_area_hole placement_blockage }
+win_set_filter -class cell -filter {alignment_marker_margin array assembly_die_margin bridge clock_margin filler_allowed_margin hard_macro_margin hard_margin route_blockage_margin seal_ring_margin soft_margin substrate} -layer {}
+win_set_filter -class pseudo_bump -filter {deleted} -layer {}
+win_set_filter -class pseudo_tsv -filter {deleted} -layer {}
+win_set_filter -class placement_blockage -filter {wiring} -layer {0-11}
+win_set_select_class {cell port bound routing_blockage shaping_blockage pg_region bump_region pseudo_bump pseudo_tsv pin_blockage topology_node topology_edge topology_repeater annotation_shape edit_group shape via metal_area metal_area_hole placement_blockage }
+link_block
+gui_scroll -window [gui_get_current_window -types Layout -mru] -hrel -0.25
+gui_scroll -window [gui_get_current_window -types Layout -mru] -hrel -0.25
+gui_scroll -window [gui_get_current_window -types Layout -mru] -hrel -0.25
+gui_scroll -window [gui_get_current_window -types Layout -mru] -hrel -0.25
+gui_scroll -window [gui_get_current_window -types Layout -mru] -hrel -0.25
+gui_scroll -window [gui_get_current_window -types Layout -mru] -hrel -0.25
+gui_scroll -window [gui_get_current_window -types Layout -mru] -hrel -0.25
+gui_scroll -window [gui_get_current_window -types Layout -mru] -hrel -0.25
+gui_scroll -window [gui_get_current_window -types Layout -mru] -hrel -0.25
+gui_scroll -window [gui_get_current_window -types Layout -mru] -hrel -0.25
+gui_scroll -window [gui_get_current_window -types Layout -mru] -hrel -0.25
+gui_scroll -window [gui_get_current_window -types Layout -mru] -hrel -0.25
+gui_scroll -window [gui_get_current_window -types Layout -mru] -hrel -0.25
+gui_scroll -window [gui_get_current_window -types Layout -mru] -hrel -0.25
+gui_scroll -window [gui_get_current_window -types Layout -mru] -hrel -0.25
+gui_scroll -window [gui_get_current_window -types Layout -mru] -hrel -0.25
+gui_scroll -window [gui_get_current_window -types Layout -mru] -hrel -0.25
+gui_scroll -window [gui_get_current_window -types Layout -mru] -hrel -0.25
+gui_scroll -window [gui_get_current_window -types Layout -mru] -hrel -0.25
+gui_scroll -window [gui_get_current_window -types Layout -mru] -hrel -0.25
+gui_scroll -window [gui_get_current_window -types Layout -mru] -hrel -0.25
+gui_scroll -window [gui_get_current_window -types Layout -mru] -hrel -0.25
+gui_scroll -window [gui_get_current_window -types Layout -mru] -hrel -0.25
+gui_scroll -window [gui_get_current_window -types Layout -mru] -hrel -0.25
+gui_scroll -window [gui_get_current_window -types Layout -mru] -hrel -0.25
+gui_scroll -window [gui_get_current_window -types Layout -mru] -hrel -0.25
+gui_scroll -window [gui_get_current_window -types Layout -mru] -hrel -0.25
+win_select_objects -slct_targets global -at {857.100 979.545} -radius 1.8552
+open_block {/home/temporal11/digitalDesign/gf180mcu_cpu/physical_design/lib_icc2:finish_done.design}
+open_block {/home/temporal11/digitalDesign/gf180mcu_cpu/physical_design/lib_icc2:auto__DRt.design}
+link_block
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {1320.900 669.725}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {1324.220 669.985}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {1324.700 669.510}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {1325.890 669.030}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {1326.240 668.760}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {1326.410 668.190}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {1326.360 667.965}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {1326.370 668.075}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {1326.130 668.075}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {1326.130 668.075}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {1322.310 664.255}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {1292.690 648.010}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {1255.905 646.580}
+win_select_objects -slct_targets global -at {736.635 707.250} -radius 0.9554
+win_select_objects -slct_targets global -at {755.740 893.555} -radius 0.9554
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {957.335 667.120}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {957.335 667.120}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {957.335 667.120}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {957.310 667.100}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {958.715 667.080}
+win_select_objects -slct_targets global -at {957.995 673.355} -radius 0.0298
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {943.635 672.465}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {943.780 672.450}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {943.800 672.455}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {943.720 672.375}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {959.725 674.285}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {852.240 396.735}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {852.240 396.735}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {833.130 505.655}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {833.130 505.655}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {833.130 505.655}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {889.025 553.900}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {898.100 562.025}
+gui_scroll -window [gui_get_current_window -view] -hrel -.2
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {865.615 841.965}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {1068.165 1026.360}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {1080.110 1029.225}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {1083.215 1017.045}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {1083.345 1010.350}
+gui_scroll -window [gui_get_current_window -view] -vrel -.2
+gui_scroll -window [gui_get_current_window -view] -vrel -.2
+gui_scroll -window [gui_get_current_window -view] -hrel -.2
+gui_scroll -window [gui_get_current_window -view] -vrel -.2
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {1089.185 1081.775}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {1090.385 1078.260}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {1090.395 1078.215}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {1090.400 1078.165}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {1090.380 1078.190}
+gui_scroll -window [gui_get_current_window -view] -vrel .2
+gui_scroll -window [gui_get_current_window -view] -vrel .2
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {1090.620 915.530}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {1091.095 915.530}
+gui_scroll -window [gui_get_current_window -view] -hrel -.2
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {1091.095 811.390}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {1091.095 811.390}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {848.420 490.365}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {1180.905 366.160}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {1180.905 366.160}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {1180.905 366.160}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {1158.775 398.920}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {1158.770 398.920}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {1163.140 396.275}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {1152.420 399.960}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {1152.375 399.950}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {1152.480 399.840}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {1152.245 399.600}
+gui_scroll -window [gui_get_current_window -view] -hrel -.2
+gui_scroll -window [gui_get_current_window -view] -vrel -.2
+gui_scroll -window [gui_get_current_window -view] -hrel .2
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {1154.155 562.980}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {1154.155 562.980}
+set_working_design_stack lib_icc2:placement_done.design
+set_working_design_stack lib_icc2:auto__DRt.design
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {526.440 882.090}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {526.440 877.315}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {525.005 877.555}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {458.605 804.225}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {478.430 801.120}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {478.475 801.130}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {478.475 801.120}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {478.475 801.110}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {665.930 797.535}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {665.930 797.535}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {665.930 797.060}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {1087.275 721.580}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {1142.690 1048.335}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {1142.690 1048.335}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {1142.450 1048.335}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {1142.210 1045.945}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {1142.210 1044.990}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {1141.705 1044.130}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {1141.735 1044.035}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {1141.255 1040.215}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {1140.780 1040.690}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {1287.915 969.990}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {842.685 879.225}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {875.170 886.390}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {884.725 855.340}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {894.280 853.430}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {1115.935 1038.780}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {1115.935 1038.780}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {1066.255 1026.360}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {1066.395 1026.105}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {1045.635 1023.870}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {1045.760 1023.780}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {1048.340 1022.540}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {1050.490 1012.505}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {797.780 975.725}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {869.435 937.505}

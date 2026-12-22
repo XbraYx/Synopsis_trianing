@@ -1,0 +1,31 @@
+ 
+****************************************
+Report : area
+Design : fifo16_DATA_WIDTH32_DEPTH16
+Version: X-2025.06-SP3
+Date   : Mon Jun  8 16:10:43 2026
+****************************************
+
+Information: Updating design information... (UID-85)
+Library(s) Used:
+
+    gf180mcu_fd_sc_mcu7t5v0__tt_025C_1v80 (File: /home/share/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/db/gf180mcu_fd_sc_mcu7t5v0__tt_025C_1v80.db)
+
+Number of ports:                          145
+Number of nets:                          1681
+Number of cells:                         1564
+Number of combinational cells:           1038
+Number of sequential cells:               525
+Number of macros/black boxes:               0
+Number of buf/inv:                         58
+Number of references:                      17
+
+Combinational area:              24397.452427
+Buf/Inv area:                      509.286392
+Noncombinational area:           33564.608513
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                 57962.060940
+Total area:                 undefined
+1

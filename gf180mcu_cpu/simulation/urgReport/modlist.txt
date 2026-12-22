@@ -1,0 +1,24 @@
+Design Module List
+
+Total Module Definition Coverage Summary 
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 77.07  97.19  46.10  75.00  90.00 
+
+
+Total modules in report: 6
+-------------------------------------------------------------------------------
+SCORE              LINE     TOGGLE   FSM      BRANCH   NAME                             
+ 63.78             100.00    27.56   --       --       cpu_tb                           
+ 71.56              89.47    35.21   --        90.00   ALU                              
+ 78.81              95.24    47.87   --        93.33   cpu                              
+ 81.27              94.74    72.97    75.00    82.35   control                          
+ 83.93             100.00    51.79   --       100.00   memory                           
+ 88.14             100.00    64.43   --       100.00   reg_en                           
+                   
+  ---------------- 
+  SCORE              LINE     TOGGLE   FSM      BRANCH   NAME                           
+  100.00             100.00   --       --       100.00   reg_en                         
+   35.71             --        35.71   --       --       reg_en ( parameter WIDTH=16 )  
+   97.06             --        97.06   --       --       reg_en ( parameter WIDTH=7 )   
+   60.53             --        60.53   --       --       reg_en ( parameter WIDTH=8 )   
+

@@ -1,0 +1,11 @@
+Design Hierarchy
+
+
+----------------
+SCORE  LINE   TOGGLE FSM    BRANCH           
+ 97.45  96.03 100.00 100.00  93.75 prueba_tb 
+  
+  ----------------
+  SCORE  LINE   TOGGLE FSM    BRANCH     
+   96.28  91.38 100.00 100.00  93.75 DUT 
+

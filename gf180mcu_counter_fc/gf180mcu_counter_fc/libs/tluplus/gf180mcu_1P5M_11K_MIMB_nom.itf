@@ -1,0 +1,43 @@
+
+$$ Interconnect Technology File for GF180MCU
+$$ Structure: 1P5M (TM 11KA with MIM Type B)
+$$
+
+$$ Thickness is taken from 2.2 General Dielectric Layer for simulation as well as the cross graph image
+$$ Dielectric Constants are take from 4_General_Dielectric.csv
+$$ Poly Sheet Resistance is taken from "4.0 Sheet Rho table"
+$$ Via resistance is taken from "5.2 Contact Resistance"
+
+TECHNOLOGY = gf180mcu_1P5M_11K_MIMB_nom
+
+DIELECTRIC  Nit_pasvn       { THICKNESS=0.3     ER=7 }
+DIELECTRIC  Oxd_pasvn_11KA  { THICKNESS=2.3925  ER=4 }
+CONDUCTOR   TM_11KA         { THICKNESS=1.1925  WMIN=0.44   SMIN=0.46   RPSQ=0.04 }
+
+DIELECTRIC  IMD4            { THICKNESS=1.45    ER=4        MEASURED_FROM=IMD3 }
+
+$$ MiM layers
+DIELECTRIC  Nit_mim         { IS_CONFORMAL      ER=7        BW_T=0.042  ASSOCIATED_CONDUCTOR=MIMTOP TW_T=0 SW_T=0 }   $ Nit_mim is a conformal layer only below MIMTOP (no sidewalls)
+CONDUCTOR   MIMTOP          { THICKNESS=0.295   WMIN=1.06   SMIN=0.6    RPSQ=0.18 }
+DIELECTRIC  IMD4BOT         { THICKNESS=0.592   ER=4 }                                  $ IMD4BOT is just a placeholder for the Nit_mim below
+CONDUCTOR   M4              { THICKNESS=0.55    WMIN=0.28   SMIN=0.28   RPSQ=0.09 }
+DIELECTRIC  IMD3            { THICKNESS=1.15    ER=4 }
+CONDUCTOR   M3              { THICKNESS=0.55    WMIN=0.28   SMIN=0.28   RPSQ=0.09 }
+DIELECTRIC  IMD2            { THICKNESS=1.15    ER=4 }
+CONDUCTOR   M2              { THICKNESS=0.55    WMIN=0.28   SMIN=0.28   RPSQ=0.09 }
+DIELECTRIC  IMD1            { THICKNESS=1.15    ER=4 }
+CONDUCTOR   M1              { THICKNESS=0.55    WMIN=0.28   SMIN=0.28   RPSQ=0.09 }
+DIELECTRIC  ILD             { THICKNESS=0.86    ER=4        MEASURED_FROM=STI }         $ ILD is planarized by measuring from STI
+DIELECTRIC  Nitr            { MEASURED_FROM=TOP_OF_CHIP THICKNESS=0.05 SW_T=0.05  ER=7 }                  $ Nitr is a conformal dielectric
+CONDUCTOR   POLY            { THICKNESS=0.2     WMIN=0.18   SMIN=0.25   RPSQ=7.1 }
+DIELECTRIC  STI             { THICKNESS=0.32    ER=4 }
+
+$ Normal routing vias
+VIA         Via0            { FROM=POLY         TO=M1       AREA=0.0484 RPV=5.9 }
+VIA         Via1            { FROM=M1           TO=M2       AREA=0.0676 RPV=4.5 }
+VIA         Via2            { FROM=M2           TO=M3       AREA=0.0676 RPV=4.5 }
+VIA         Via3            { FROM=M3           TO=M4       AREA=0.0676 RPV=4.5 }
+VIA         Via5            { FROM=M4           TO=TM_11KA  AREA=0.0676 RPV=4.5 }
+
+$ MiM vias
+VIA         Via_MIMTOP      { FROM=MIMTOP       TO=TM_11KA  AREA=0.0676 RPV=4.5 }

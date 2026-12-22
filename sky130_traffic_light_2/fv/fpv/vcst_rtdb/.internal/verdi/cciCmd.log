@@ -1,0 +1,18 @@
+16:55:41 : gui:pc-064-243.cic.ipn.mx:34159
+16:55:41 : ___vcstRenameMan
+16:55:42 : ___vcDumpDefMsgColor
+16:55:42 : ___vcChangeMsgColor msg_color_warn magenta
+16:55:42 : ___vcChangeMsgColor msg_color_info black
+16:55:42 : ___vcChangeMsgColor msg_color_warn magenta
+16:55:42 : ___vcChangeMsgColor msg_color_info black
+16:55:42 : MasterSourceFile scripts/fpv_script.tcl
+16:55:50 : ___fvSavePropDBToStream
+16:55:51 : ___vcDisplayAbstractSrcFromAutoBBox
+16:55:51 : get_blackbox -designs -verdi
+16:55:51 : get_glassbox -verdi
+16:55:51 : get_snips -verdi
+16:55:51 : ___fvWaitAnnotation
+16:55:51 : ___fvSetReuseWave
+16:55:51 : action aaVerdiRestoreClipboard -trigger
+16:55:51 : ___fvSyncSignoffCovParam {action aaMonetSyncSignoffCovParam -effortIndex 0 -trigger}
+16:55:51 : ___fvReportGridUsage /home/temporal11/digitalDesign/sky130_traffic_light_2/fv/fpv/vcst_rtdb/.internal/verdi/gridUsage.xml0

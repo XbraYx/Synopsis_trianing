@@ -1,0 +1,19 @@
+ 
+****************************************
+Report : constraint
+        -all_violators
+Design : cpu_WIDTH8_MEM_DEPTH256
+Version: X-2025.06-SP3
+Date   : Fri Jun 12 01:28:30 2026
+****************************************
+
+
+   max_leakage_power
+
+                             Required        Actual
+   Design                   Leakage Power  Leakage Power     Slack
+   -----------------------------------------------------------------
+   cpu_WIDTH8_MEM_DEPTH256      0.00           0.24          -0.24  (VIOLATED)
+
+
+1

@@ -1,0 +1,41 @@
+//-------------------------------------------------------------------
+// ASSUMPTIONS
+//-------------------------------------------------------------------
+	
+    asm_fpv_entries_max_16:	assume property (@(posedge clk) (entries <= DEPTH));
+    //asm_fpv_no_reads:       assume property (@(posedge clk) (rd_en == 0));
+
+//-------------------------------------------------------------------
+// COVERS
+//-------------------------------------------------------------------
+    cov_fpv_cpu_generic_reset_high:				cover property (@(posedge clk) rst);
+	//cov_fpv_fifo_generic_reset_low: 				cover property (@(posedge clk) ~rst);
+	cov_fpv_cpu_generic_FETCH:			cover property (@(posedge clk) current_state == FETCH);
+	cov_fpv_cpu_generic_LOAD:			cover property (@(posedge clk) current_state == LOAD);
+	cov_fpv_cpu_generic_EXECUTE:			cover property (@(posedge clk) current_state == EXECUTE);
+	cov_fpv_cpu_generic_zero_flag:		cover property (@(posedge clk) zero);
+	cov_fpv_cpu_generic_error_flag:		cover property (@(posedge clk) error);
+	cov_fpv_cpu_generic_memory_write:	cover property (@(posedge clk) memoryWrite);
+	cov_fpv_cpu_generic_memory_read:	cover property (@(posedge clk) memoryRead);
+	cov_fpv_cpu_generic_invalid_data:	cover property (@(posedge clk) invalid_data);
+	cov_fpv_cpu_generic_dout_high:		cover property (@(posedge clk) dout_high == output_reg_q[2*WIDTH-1:WIDTH]);
+
+
+
+//-------------------------------------------------------------------
+// ASSERTIONS 
+//-------------------------------------------------------------------
+
+	ast_fpv_cpu_generic_read_write_exclusive: assert property (@(posedge clk) memoryWrite |-> !memoryRead);
+	ast_fpv_cpu_generic_write_read_exclusive: assert property (@(posedge clk) memoryRead |-> !memoryWrite);
+	ast_fpv_cpu_generic_wrong_address: assert property (@(posedge clk) (memoryRead || memoryWrite) |-> (address < DEPTH));
+	ast_fpv_cpu_generic_wrong_state_read: assert property (@(posedge clk) (memoryRead) |-> (current_state == FETCH));		
+	ast_fpv_cpu_generic_wrong_state_write: assert property (@(posedge clk) (memoryWrite) |-> (current_state == EXECUTE));
+	ast_fpv_cpu_generic_ready_before_read: assert property (@(posedge clk) (memoryRead) |-> cpu_rdy);	
+
+
+
+//-------------------------------------------------------------------
+endmodule
+
+bind cpu fv_cpu fv_cpu_inst(.*);

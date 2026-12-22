@@ -1,0 +1,4 @@
+../synthesis/outputs/mapped_cpu_gf180mcu.v
+/home/share/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/verilog/gf180mcu_fd_sc_mcu7t5v0.v
+/home/share/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/verilog/primitives.v
+gls_cpu_tb.sv

@@ -1,0 +1,231 @@
+Command: /home/temporal11/digitalDesign/sky130_trafic_light/simulation/./simv -cm fsm+line+tgl+branch -l run.log
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06-SP1-1_Full64; Runtime version X-2025.06-SP1-1_Full64;  Jun  7 23:04 2026
+=== Iniciando Simulación de Semáforos ===
+Código de colores: 001=Rojo | 010=Verde | 100=Amarillo
+*Verdi* Loading libsscore_vcs202506.so
+FSDB Dumper for VCS, Release Verdi_X-2025.06-SP1-1, Linux x86_64/64bit, 10/09/2025
+(C) 1996 - 2025 by Synopsys, Inc.
+*Verdi* FSDB WARNING: The FSDB file already exists. Overwriting the FSDB file may crash the programs that are using this file.
+*Verdi* : Create FSDB file 'waveform.fsdb'
+*Verdi* : Begin traversing the scope (prueba_tb.DUT), layer (0).
+*Verdi* : Enable +all dumping.
+*Verdi* : End of traversing.
+0 ns | rst=1 | state=x | time_counter=x | S1=xxx | S2=xxx
+10000 ns | rst=1 | state=0 | time_counter=0 | S1=010 | S2=001
+
+--- Reset desactivado, comienza simulación ---
+20000 ns | rst=0 | state=0 | time_counter=0 | S1=010 | S2=001
+30000 ns | rst=0 | state=0 | time_counter=1 | S1=010 | S2=001
+50000 ns | rst=0 | state=0 | time_counter=2 | S1=010 | S2=001
+70000 ns | rst=0 | state=0 | time_counter=3 | S1=010 | S2=001
+90000 ns | rst=0 | state=0 | time_counter=4 | S1=010 | S2=001
+110000 ns | rst=0 | state=1 | time_counter=0 | S1=010 | S2=001
+130000 ns | rst=0 | state=1 | time_counter=1 | S1=100 | S2=001
+150000 ns | rst=0 | state=1 | time_counter=2 | S1=100 | S2=001
+170000 ns | rst=0 | state=2 | time_counter=0 | S1=100 | S2=001
+190000 ns | rst=0 | state=2 | time_counter=1 | S1=000 | S2=001
+210000 ns | rst=0 | state=2 | time_counter=2 | S1=100 | S2=001
+230000 ns | rst=0 | state=2 | time_counter=3 | S1=000 | S2=001
+250000 ns | rst=0 | state=2 | time_counter=4 | S1=100 | S2=001
+270000 ns | rst=0 | state=3 | time_counter=0 | S1=000 | S2=001
+290000 ns | rst=0 | state=3 | time_counter=1 | S1=001 | S2=010
+310000 ns | rst=0 | state=3 | time_counter=2 | S1=001 | S2=010
+330000 ns | rst=0 | state=3 | time_counter=3 | S1=001 | S2=010
+350000 ns | rst=0 | state=3 | time_counter=4 | S1=001 | S2=010
+370000 ns | rst=0 | state=4 | time_counter=0 | S1=001 | S2=010
+390000 ns | rst=0 | state=4 | time_counter=1 | S1=001 | S2=100
+410000 ns | rst=0 | state=4 | time_counter=2 | S1=001 | S2=100
+430000 ns | rst=0 | state=5 | time_counter=0 | S1=001 | S2=100
+450000 ns | rst=0 | state=5 | time_counter=1 | S1=001 | S2=000
+470000 ns | rst=0 | state=5 | time_counter=2 | S1=001 | S2=100
+490000 ns | rst=0 | state=5 | time_counter=3 | S1=001 | S2=000
+510000 ns | rst=0 | state=5 | time_counter=4 | S1=001 | S2=100
+530000 ns | rst=0 | state=0 | time_counter=0 | S1=001 | S2=000
+550000 ns | rst=0 | state=0 | time_counter=1 | S1=010 | S2=001
+570000 ns | rst=0 | state=0 | time_counter=2 | S1=010 | S2=001
+590000 ns | rst=0 | state=0 | time_counter=3 | S1=010 | S2=001
+610000 ns | rst=0 | state=0 | time_counter=4 | S1=010 | S2=001
+630000 ns | rst=0 | state=1 | time_counter=0 | S1=010 | S2=001
+650000 ns | rst=0 | state=1 | time_counter=1 | S1=100 | S2=001
+670000 ns | rst=0 | state=1 | time_counter=2 | S1=100 | S2=001
+690000 ns | rst=0 | state=2 | time_counter=0 | S1=100 | S2=001
+710000 ns | rst=0 | state=2 | time_counter=1 | S1=000 | S2=001
+730000 ns | rst=0 | state=2 | time_counter=2 | S1=100 | S2=001
+750000 ns | rst=0 | state=2 | time_counter=3 | S1=000 | S2=001
+770000 ns | rst=0 | state=2 | time_counter=4 | S1=100 | S2=001
+790000 ns | rst=0 | state=3 | time_counter=0 | S1=000 | S2=001
+810000 ns | rst=0 | state=3 | time_counter=1 | S1=001 | S2=010
+830000 ns | rst=0 | state=3 | time_counter=2 | S1=001 | S2=010
+850000 ns | rst=0 | state=3 | time_counter=3 | S1=001 | S2=010
+870000 ns | rst=0 | state=3 | time_counter=4 | S1=001 | S2=010
+890000 ns | rst=0 | state=4 | time_counter=0 | S1=001 | S2=010
+910000 ns | rst=0 | state=4 | time_counter=1 | S1=001 | S2=100
+930000 ns | rst=0 | state=4 | time_counter=2 | S1=001 | S2=100
+950000 ns | rst=0 | state=5 | time_counter=0 | S1=001 | S2=100
+970000 ns | rst=0 | state=5 | time_counter=1 | S1=001 | S2=000
+990000 ns | rst=0 | state=5 | time_counter=2 | S1=001 | S2=100
+1010000 ns | rst=0 | state=5 | time_counter=3 | S1=001 | S2=000
+1020000 ns | rst=1 | state=5 | time_counter=3 | S1=001 | S2=000
+1030000 ns | rst=1 | state=0 | time_counter=0 | S1=010 | S2=001
+
+--- Reset activado, finalizando simulación ---
+1050000 ns | rst=0 | state=0 | time_counter=1 | S1=010 | S2=001
+1070000 ns | rst=0 | state=0 | time_counter=2 | S1=010 | S2=001
+1090000 ns | rst=0 | state=0 | time_counter=3 | S1=010 | S2=001
+1110000 ns | rst=0 | state=0 | time_counter=4 | S1=010 | S2=001
+1130000 ns | rst=0 | state=1 | time_counter=0 | S1=010 | S2=001
+1150000 ns | rst=0 | state=1 | time_counter=1 | S1=100 | S2=001
+1170000 ns | rst=0 | state=1 | time_counter=2 | S1=100 | S2=001
+1190000 ns | rst=0 | state=2 | time_counter=0 | S1=100 | S2=001
+1210000 ns | rst=0 | state=2 | time_counter=1 | S1=000 | S2=001
+1230000 ns | rst=0 | state=2 | time_counter=2 | S1=100 | S2=001
+1250000 ns | rst=0 | state=2 | time_counter=3 | S1=000 | S2=001
+1270000 ns | rst=0 | state=2 | time_counter=4 | S1=100 | S2=001
+1290000 ns | rst=0 | state=3 | time_counter=0 | S1=000 | S2=001
+1310000 ns | rst=0 | state=3 | time_counter=1 | S1=001 | S2=010
+1330000 ns | rst=0 | state=3 | time_counter=2 | S1=001 | S2=010
+1350000 ns | rst=0 | state=3 | time_counter=3 | S1=001 | S2=010
+1370000 ns | rst=0 | state=3 | time_counter=4 | S1=001 | S2=010
+1390000 ns | rst=0 | state=4 | time_counter=0 | S1=001 | S2=010
+1410000 ns | rst=0 | state=4 | time_counter=1 | S1=001 | S2=100
+1430000 ns | rst=0 | state=4 | time_counter=2 | S1=001 | S2=100
+1450000 ns | rst=0 | state=5 | time_counter=0 | S1=001 | S2=100
+1470000 ns | rst=0 | state=5 | time_counter=1 | S1=001 | S2=000
+1490000 ns | rst=0 | state=5 | time_counter=2 | S1=001 | S2=100
+1510000 ns | rst=0 | state=5 | time_counter=3 | S1=001 | S2=000
+1530000 ns | rst=0 | state=5 | time_counter=4 | S1=001 | S2=100
+1550000 ns | rst=0 | state=0 | time_counter=0 | S1=001 | S2=000
+1570000 ns | rst=0 | state=0 | time_counter=1 | S1=010 | S2=001
+1590000 ns | rst=0 | state=0 | time_counter=2 | S1=010 | S2=001
+1610000 ns | rst=0 | state=0 | time_counter=3 | S1=010 | S2=001
+1630000 ns | rst=0 | state=0 | time_counter=4 | S1=010 | S2=001
+1650000 ns | rst=0 | state=1 | time_counter=0 | S1=010 | S2=001
+1670000 ns | rst=1 | state=0 | time_counter=0 | S1=010 | S2=001
+1690000 ns | rst=0 | state=0 | time_counter=1 | S1=010 | S2=001
+1710000 ns | rst=0 | state=0 | time_counter=2 | S1=010 | S2=001
+1730000 ns | rst=0 | state=0 | time_counter=3 | S1=010 | S2=001
+1750000 ns | rst=0 | state=0 | time_counter=4 | S1=010 | S2=001
+1770000 ns | rst=0 | state=1 | time_counter=0 | S1=010 | S2=001
+1790000 ns | rst=0 | state=1 | time_counter=1 | S1=100 | S2=001
+1810000 ns | rst=0 | state=1 | time_counter=2 | S1=100 | S2=001
+1830000 ns | rst=0 | state=2 | time_counter=0 | S1=100 | S2=001
+1850000 ns | rst=1 | state=0 | time_counter=0 | S1=010 | S2=001
+1870000 ns | rst=0 | state=0 | time_counter=1 | S1=010 | S2=001
+1890000 ns | rst=0 | state=0 | time_counter=2 | S1=010 | S2=001
+1910000 ns | rst=0 | state=0 | time_counter=3 | S1=010 | S2=001
+1930000 ns | rst=0 | state=0 | time_counter=4 | S1=010 | S2=001
+1950000 ns | rst=0 | state=1 | time_counter=0 | S1=010 | S2=001
+1970000 ns | rst=0 | state=1 | time_counter=1 | S1=100 | S2=001
+1990000 ns | rst=0 | state=1 | time_counter=2 | S1=100 | S2=001
+2010000 ns | rst=0 | state=2 | time_counter=0 | S1=100 | S2=001
+2030000 ns | rst=0 | state=2 | time_counter=1 | S1=000 | S2=001
+2050000 ns | rst=0 | state=2 | time_counter=2 | S1=100 | S2=001
+2070000 ns | rst=0 | state=2 | time_counter=3 | S1=000 | S2=001
+2090000 ns | rst=0 | state=2 | time_counter=4 | S1=100 | S2=001
+2110000 ns | rst=0 | state=3 | time_counter=0 | S1=000 | S2=001
+2130000 ns | rst=1 | state=0 | time_counter=0 | S1=010 | S2=001
+2150000 ns | rst=0 | state=0 | time_counter=1 | S1=010 | S2=001
+2170000 ns | rst=0 | state=0 | time_counter=2 | S1=010 | S2=001
+2190000 ns | rst=0 | state=0 | time_counter=3 | S1=010 | S2=001
+2210000 ns | rst=0 | state=0 | time_counter=4 | S1=010 | S2=001
+2230000 ns | rst=0 | state=1 | time_counter=0 | S1=010 | S2=001
+2250000 ns | rst=0 | state=1 | time_counter=1 | S1=100 | S2=001
+2270000 ns | rst=0 | state=1 | time_counter=2 | S1=100 | S2=001
+2290000 ns | rst=0 | state=2 | time_counter=0 | S1=100 | S2=001
+2310000 ns | rst=0 | state=2 | time_counter=1 | S1=000 | S2=001
+2330000 ns | rst=0 | state=2 | time_counter=2 | S1=100 | S2=001
+2350000 ns | rst=0 | state=2 | time_counter=3 | S1=000 | S2=001
+2370000 ns | rst=0 | state=2 | time_counter=4 | S1=100 | S2=001
+2390000 ns | rst=0 | state=3 | time_counter=0 | S1=000 | S2=001
+2410000 ns | rst=0 | state=3 | time_counter=1 | S1=001 | S2=010
+2430000 ns | rst=0 | state=3 | time_counter=2 | S1=001 | S2=010
+2450000 ns | rst=0 | state=3 | time_counter=3 | S1=001 | S2=010
+2470000 ns | rst=0 | state=3 | time_counter=4 | S1=001 | S2=010
+2490000 ns | rst=0 | state=4 | time_counter=0 | S1=001 | S2=010
+2510000 ns | rst=1 | state=0 | time_counter=0 | S1=010 | S2=001
+2530000 ns | rst=0 | state=0 | time_counter=1 | S1=010 | S2=001
+2550000 ns | rst=0 | state=0 | time_counter=2 | S1=010 | S2=001
+2570000 ns | rst=0 | state=0 | time_counter=3 | S1=010 | S2=001
+2590000 ns | rst=0 | state=0 | time_counter=4 | S1=010 | S2=001
+2610000 ns | rst=0 | state=1 | time_counter=0 | S1=010 | S2=001
+2630000 ns | rst=0 | state=1 | time_counter=1 | S1=100 | S2=001
+2650000 ns | rst=0 | state=1 | time_counter=2 | S1=100 | S2=001
+2670000 ns | rst=0 | state=2 | time_counter=0 | S1=100 | S2=001
+2690000 ns | rst=0 | state=2 | time_counter=1 | S1=000 | S2=001
+2710000 ns | rst=0 | state=2 | time_counter=2 | S1=100 | S2=001
+2730000 ns | rst=0 | state=2 | time_counter=3 | S1=000 | S2=001
+2750000 ns | rst=0 | state=2 | time_counter=4 | S1=100 | S2=001
+2770000 ns | rst=0 | state=3 | time_counter=0 | S1=000 | S2=001
+2790000 ns | rst=0 | state=3 | time_counter=1 | S1=001 | S2=010
+2810000 ns | rst=0 | state=3 | time_counter=2 | S1=001 | S2=010
+2830000 ns | rst=0 | state=3 | time_counter=3 | S1=001 | S2=010
+2850000 ns | rst=0 | state=3 | time_counter=4 | S1=001 | S2=010
+2870000 ns | rst=0 | state=4 | time_counter=0 | S1=001 | S2=010
+2890000 ns | rst=0 | state=4 | time_counter=1 | S1=001 | S2=100
+2910000 ns | rst=0 | state=4 | time_counter=2 | S1=001 | S2=100
+2930000 ns | rst=0 | state=5 | time_counter=0 | S1=001 | S2=100
+2950000 ns | rst=1 | state=0 | time_counter=0 | S1=010 | S2=001
+2970000 ns | rst=0 | state=0 | time_counter=1 | S1=010 | S2=001
+2990000 ns | rst=0 | state=0 | time_counter=2 | S1=010 | S2=001
+3010000 ns | rst=0 | state=0 | time_counter=3 | S1=010 | S2=001
+3030000 ns | rst=0 | state=0 | time_counter=4 | S1=010 | S2=001
+3050000 ns | rst=0 | state=1 | time_counter=0 | S1=010 | S2=001
+3070000 ns | rst=0 | state=1 | time_counter=1 | S1=100 | S2=001
+3090000 ns | rst=0 | state=1 | time_counter=2 | S1=100 | S2=001
+3110000 ns | rst=0 | state=2 | time_counter=0 | S1=100 | S2=001
+3130000 ns | rst=0 | state=2 | time_counter=1 | S1=000 | S2=001
+3150000 ns | rst=0 | state=2 | time_counter=2 | S1=100 | S2=001
+3170000 ns | rst=0 | state=2 | time_counter=3 | S1=000 | S2=001
+3190000 ns | rst=0 | state=2 | time_counter=4 | S1=100 | S2=001
+3210000 ns | rst=0 | state=3 | time_counter=0 | S1=000 | S2=001
+3230000 ns | rst=0 | state=3 | time_counter=1 | S1=001 | S2=010
+3250000 ns | rst=0 | state=3 | time_counter=2 | S1=001 | S2=010
+3270000 ns | rst=0 | state=3 | time_counter=3 | S1=001 | S2=010
+3290000 ns | rst=0 | state=3 | time_counter=4 | S1=001 | S2=010
+3310000 ns | rst=0 | state=4 | time_counter=0 | S1=001 | S2=010
+3330000 ns | rst=0 | state=4 | time_counter=1 | S1=001 | S2=100
+3350000 ns | rst=0 | state=4 | time_counter=2 | S1=001 | S2=100
+3370000 ns | rst=0 | state=5 | time_counter=0 | S1=001 | S2=100
+3390000 ns | rst=0 | state=5 | time_counter=1 | S1=001 | S2=000
+3410000 ns | rst=0 | state=5 | time_counter=2 | S1=001 | S2=100
+3430000 ns | rst=0 | state=5 | time_counter=3 | S1=001 | S2=000
+3450000 ns | rst=0 | state=5 | time_counter=4 | S1=001 | S2=100
+3470000 ns | rst=0 | state=0 | time_counter=0 | S1=001 | S2=000
+3490000 ns | rst=0 | state=0 | time_counter=1 | S1=010 | S2=001
+3510000 ns | rst=0 | state=0 | time_counter=2 | S1=010 | S2=001
+3530000 ns | rst=0 | state=0 | time_counter=3 | S1=010 | S2=001
+3550000 ns | rst=0 | state=0 | time_counter=4 | S1=010 | S2=001
+3570000 ns | rst=0 | state=1 | time_counter=0 | S1=010 | S2=001
+3590000 ns | rst=0 | state=1 | time_counter=1 | S1=100 | S2=001
+3610000 ns | rst=0 | state=1 | time_counter=2 | S1=100 | S2=001
+3630000 ns | rst=0 | state=2 | time_counter=0 | S1=100 | S2=001
+3650000 ns | rst=0 | state=2 | time_counter=1 | S1=000 | S2=001
+3670000 ns | rst=0 | state=2 | time_counter=2 | S1=100 | S2=001
+3690000 ns | rst=0 | state=2 | time_counter=3 | S1=000 | S2=001
+3710000 ns | rst=0 | state=2 | time_counter=4 | S1=100 | S2=001
+3730000 ns | rst=0 | state=3 | time_counter=0 | S1=000 | S2=001
+3750000 ns | rst=0 | state=3 | time_counter=1 | S1=001 | S2=010
+3770000 ns | rst=0 | state=3 | time_counter=2 | S1=001 | S2=010
+3790000 ns | rst=0 | state=3 | time_counter=3 | S1=001 | S2=010
+3810000 ns | rst=0 | state=3 | time_counter=4 | S1=001 | S2=010
+3830000 ns | rst=0 | state=4 | time_counter=0 | S1=001 | S2=010
+3850000 ns | rst=0 | state=4 | time_counter=1 | S1=001 | S2=100
+3870000 ns | rst=0 | state=4 | time_counter=2 | S1=001 | S2=100
+3890000 ns | rst=0 | state=5 | time_counter=0 | S1=001 | S2=100
+3910000 ns | rst=0 | state=5 | time_counter=1 | S1=001 | S2=000
+3930000 ns | rst=0 | state=5 | time_counter=2 | S1=001 | S2=100
+3950000 ns | rst=0 | state=5 | time_counter=3 | S1=001 | S2=000
+Info: "prueba_tb.sv", 95: prueba_tb.start: at time 3970000 ps
+Simulation completed ✅ ✅ ✅
+$finish called from file "prueba_tb.sv", line 96.
+$finish at simulation time              3970000
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, FSM, branch, tgl was monitored
+---------------------------------------------------------------------------
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 3970000 ps
+CPU Time:      0.290 seconds;       Data structure size:   0.0Mb
+Sun Jun  7 23:04:27 2026

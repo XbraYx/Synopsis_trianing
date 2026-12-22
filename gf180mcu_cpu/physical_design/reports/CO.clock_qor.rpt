@@ -1,0 +1,36 @@
+ Info: Initializing timer in CLOCK_SYN_REPORT_MODE
+Information: The value of option cts.compile.enable_cell_relocation has been overridden to "leaf_only" to support latency-driven placement. (CTS-973)
+****************************************
+Report : clock qor
+        -type summary
+Design : cpu_WIDTH8_MEM_DEPTH256
+Version: X-2025.06-SP2
+Date   : Fri Jun 12 02:01:38 2026
+****************************************
+
+Attributes
+===========
+M Master Clock
+G Generated Clock
+& Internal Generated Clock
+U User Defined Skew Group
+D Default Skew Group
+* Generated Clock Balanced Separately
+
+==============================================
+==== Summary Reporting for Corner typical ====
+==============================================
+
+=========================================================== Summary Table for Corner typical ===========================================================
+Clock /                               Attrs     Sinks Levels    Clock     Clock     Clock       Max    Global  Trans DRC  Cap DRC      Wire
+Skew Group                                                   Repeater  Repeater   Stdcell   Latency      Skew     Count     Count    Length
+                                                                Count      Area      Area
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+### Mode: functional, Scenario: functional_typical
+clk                                     M,D      2092     13       45   1903.24   1903.24      5.95      2.41         1         0  31527.97
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+All Clocks                                       2092     13       45   1903.24   1903.24      5.95      2.41         1         0  31527.97
+
+
+Warning: Please use -largest / -smallest / -all switches with -show_verbose_paths / -show_paths to report the clock paths. (CTS-956)
+1

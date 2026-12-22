@@ -1,0 +1,18 @@
+action aaMonetActionReplayMode -trigger
+
+action aaMonetViewDone:0 -reset
+action aaMonetView:0 -guimode {1} -trigger
+waitfor aaMonetViewDone:0
+
+action aaMonetAvClickedDone:0 -reset
+action aaMonetAvClicked:0 -fromLicChkFin {1} -trigger
+waitfor aaMonetAvClickedDone:0
+
+action aaMonetDvClickedDone:0 -reset
+action aaMonetDvClicked:0 -col {23} -row {9} -trigger
+waitfor aaMonetDvClickedDone:0
+
+action aaHierViewSrc:0 -reset
+action aaHierViewSrc:0 -actMainWin {1} -inst {prueba.fv_prueba_inst.cov_fpv_cover_reset_low} -pline {/home/temporal11/digitalDesign/sky130_prueba/fv/fpv/fpv_properties_tb.sv:30} -trigger
+waitfor aaHierViewSrc:0
+

@@ -1,0 +1,15 @@
+****************************************
+Report : congestion
+Design : cpu_WIDTH8_MEM_DEPTH256
+Version: X-2025.06-SP2
+Date   : Fri Jun 12 02:02:23 2026
+****************************************
+
+Layer     |    overflow     |              # GRCs has
+Name      |  total  |  max  | overflow (%)      | max overflow
+---------------------------------------------------------------
+Both Dirs |     528 |     4 |     433  ( 0.14%) |       1
+H routing |     212 |     3 |     196  ( 0.12%) |       2
+V routing |     316 |     4 |     237  ( 0.15%) |       1
+
+1

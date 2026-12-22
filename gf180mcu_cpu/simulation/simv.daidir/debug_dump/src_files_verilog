@@ -1,0 +1,6 @@
+/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/ALU.sv
+/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/control.sv
+/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv
+/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/memory.sv
+/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/reg_en.sv
+/home/temporal11/digitalDesign/gf180mcu_cpu/simulation/cpu_tb.sv

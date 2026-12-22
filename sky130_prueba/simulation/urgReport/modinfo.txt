@@ -1,0 +1,347 @@
+===============================================================================
+Module : prueba_tb
+===============================================================================
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 78.57 100.00  57.14 --     --     
+
+Source File(s) : 
+
+/home/temporal11/digitalDesign/sky130_prueba/simulation/prueba_tb.sv
+
+Module self-instances :
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME      
+ 78.57 100.00  57.14 --     --     prueba_tb 
+
+
+
+-------------------------------------------------------------------------------
+Line Coverage for Module : prueba_tb
+
+             Line No.   Total   Covered  Percent
+TOTAL                       25       25   100.00
+INITIAL            37       19       19   100.00
+INITIAL            59        1        1   100.00
+INITIAL            63        3        3   100.00
+INITIAL            83        2        2   100.00
+
+36                      initial begin : start 
+37         1/1              clk = 0; 
+38         1/1              rst = 1;
+39                          
+40         1/1              $display("=== Iniciando Simulación de Semáforos ===");
+41         1/1              $display("Código de colores: 001=Rojo | 010=Verde | 100=Amarillo");
+42                          
+43         2/2              #20;
+44         1/1              rst = 0;
+45                          
+46         1/1              $display("\n--- Reset desactivado, comienza simulación ---");
+47         2/2              #400;  // Aumenta a 300ns para ver al menos 2 ciclos completos
+48         1/1              rst = 1;
+49         2/2              #30;
+50         1/1              $display("\n--- Reset activado, finalizando simulación ---");
+51         1/1              rst = 0;
+52         2/2              #200;
+53                          
+54         1/1              $info("Simulation completed ✅ ✅ ✅");
+55         1/1              $finish;
+56                      end
+57                      
+58                      initial begin
+59         1/1              $monitor("%0t ns | rst=%b | state=%0d | time_counter=%0d | S1=%b | S2=%b", $time, rst, DUT.state, DUT.time_counter, S1, S2);
+60                      end
+61                      
+62                      initial begin
+63         3/3              forever #10 clk = ~clk;
+64                      end
+65                      
+66                      //-------------------------------------------------------------------
+67                      // Stimuli
+68                      //-------------------------------------------------------------------
+69                      
+70                      
+71                      
+72                      //-------------------------------------------------------------------
+73                      // Tasks Definitions
+74                      //-------------------------------------------------------------------
+75                      
+76                      
+77                      
+78                      //-------------------------------------------------------------------
+79                      // FSDB Dump
+80                      //-------------------------------------------------------------------
+81                      
+82                      initial begin
+83         1/1          	$fsdbDumpfile("waveform.fsdb");
+84         1/1          	$fsdbDumpvars(0, DUT, "+all");	
+
+-------------------------------------------------------------------------------
+Toggle Coverage for Module : prueba_tb
+                Total Covered Percent 
+Totals          6     4       66.67   
+Total Bits      28    16      57.14   
+Total Bits 0->1 14    8       57.14   
+Total Bits 1->0 14    8       57.14   
+
+                              
+Signals          6  4  66.67  
+Signal Bits      28 16 57.14  
+Signal Bits 0->1 14 8  57.14  
+Signal Bits 1->0 14 8  57.14  
+
+Signal Details
+                  Toggle Toggle 1->0 Toggle 0->1 
+clk               Yes    Yes         Yes         
+rst               Yes    Yes         Yes         
+S1[2:0]           Yes    Yes         Yes         
+S2[2:0]           Yes    Yes         Yes         
+time_counter[3:0] No     No          No          
+state[1:0]        No     No          No          
+
+
+-------------------------------------------------------------------------------
+===============================================================================
+Module Instance : prueba_tb
+===============================================================================
+
+Instance :
+
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 78.57 100.00  57.14 --     --     
+
+
+Instance's subtree :
+
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 86.31 100.00  71.43 --      87.50 
+
+
+Module : 
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME      
+ 78.57 100.00  57.14 --     --     prueba_tb 
+
+
+Parent : 
+
+none
+----------------
+
+
+Subtrees :
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME 
+ 91.07 100.00  85.71 --      87.50 DUT  
+
+
+
+-------------------------------------------------------------------------------
+Since this is the module's only instance, the coverage report is the same as for the module.
+===============================================================================
+Module : prueba
+===============================================================================
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 91.07 100.00  85.71 --      87.50 
+
+Source File(s) : 
+
+/home/temporal11/digitalDesign/sky130_prueba/simulation/../rtl/prueba.sv
+
+Module self-instances :
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME          
+ 91.07 100.00  85.71 --      87.50 prueba_tb.DUT 
+
+
+
+-------------------------------------------------------------------------------
+Line Coverage for Module : prueba
+
+             Line No.   Total   Covered  Percent
+TOTAL                       26       26   100.00
+ALWAYS             17       26       26   100.00
+
+16                      always @(posedge clk) begin
+17         1/1              if (rst) begin
+18         1/1                  time_counter <= 0;
+19         1/1                  state <= 0;
+20         1/1                  S1 <= GREEN;
+21         1/1                  S2 <= RED;
+22                          end else begin
+23         1/1                  case (state)
+24                                  0: begin  // S1 verde (5 tiempos), S1 amarillo (1 tiempo), S2 rojo (6 tiempos)
+25         1/1                          if (time_counter < 5) begin
+26         1/1                              S1 <= GREEN;
+27         1/1                              S2 <= RED;
+28         1/1                              time_counter <= time_counter + 1;
+29         1/1                          end else if (time_counter < 6) begin
+30         1/1                              S1 <= YELLOW;
+31         1/1                              S2 <= RED;
+32         1/1                              time_counter <= time_counter + 1;
+33                                      end else begin
+34         1/1                              state <= 1;
+35         1/1                              time_counter <= 0;
+36                                      end
+37                                  end
+38                                  
+39                                  1: begin  // S2 verde (5 tiempos), S2 amarillo (1 tiempo), S1 rojo (6 tiempos)
+40         1/1                          if (time_counter < 5) begin
+41         1/1                              S1 <= RED;
+42         1/1                              S2 <= GREEN;
+43         1/1                              time_counter <= time_counter + 1;
+44         1/1                          end else if (time_counter < 6) begin
+45         1/1                              S1 <= RED;
+46         1/1                              S2 <= YELLOW;
+47         1/1                              time_counter <= time_counter + 1;
+48                                      end else begin
+49         1/1                              state <= 0;
+50         1/1                              time_counter <= 0;
+51                                      end
+52                                  end
+                   ==>  MISSING_DEFAULT
+
+-------------------------------------------------------------------------------
+Toggle Coverage for Module : prueba
+                Total Covered Percent 
+Totals          6     4       66.67   
+Total Bits      28    24      85.71   
+Total Bits 0->1 14    12      85.71   
+Total Bits 1->0 14    12      85.71   
+
+                            
+Ports          4  4  100.00 
+Port Bits      16 16 100.00 
+Port Bits 0->1 8  8  100.00 
+Port Bits 1->0 8  8  100.00 
+
+                             
+Signals          2  0 0.00   
+Signal Bits      12 8 66.67  
+Signal Bits 0->1 6  4 66.67  
+Signal Bits 1->0 6  4 66.67  
+
+Port Details
+        Toggle Toggle 1->0 Toggle 0->1 Direction 
+clk     Yes    Yes         Yes         INPUT     
+rst     Yes    Yes         Yes         INPUT     
+S1[2:0] Yes    Yes         Yes         OUTPUT    
+S2[2:0] Yes    Yes         Yes         OUTPUT    
+
+Signal Details
+                  Toggle Toggle 1->0 Toggle 0->1 
+time_counter[2:0] Yes    Yes         Yes         
+time_counter[3]   No     No          No          
+state[0]          Yes    Yes         Yes         
+state[1]          No     No          No          
+
+
+-------------------------------------------------------------------------------
+Branch Coverage for Module : prueba
+         Line No. Total Covered Percent 
+Branches          8     7       87.50   
+IF       17       8     7       87.50   
+
+
+17             if (rst) begin
+               -1-  
+18                 time_counter <= 0;
+                   ==>
+19                 state <= 0;
+20                 S1 <= GREEN;
+21                 S2 <= RED;
+22             end else begin
+23                 case (state)
+                   -2-  
+24                     0: begin  // S1 verde (5 tiempos), S1 amarillo (1 tiempo), S2 rojo (6 tiempos)
+25                         if (time_counter < 5) begin
+                           -3-  
+26                             S1 <= GREEN;
+                               ==>
+27                             S2 <= RED;
+28                             time_counter <= time_counter + 1;
+29                         end else if (time_counter < 6) begin
+                                    -4-  
+30                             S1 <= YELLOW;
+                               ==>
+31                             S2 <= RED;
+32                             time_counter <= time_counter + 1;
+33                         end else begin
+34                             state <= 1;
+                               ==>
+35                             time_counter <= 0;
+36                         end
+37                     end
+38                     
+39                     1: begin  // S2 verde (5 tiempos), S2 amarillo (1 tiempo), S1 rojo (6 tiempos)
+40                         if (time_counter < 5) begin
+                           -5-  
+41                             S1 <= RED;
+                               ==>
+42                             S2 <= GREEN;
+43                             time_counter <= time_counter + 1;
+44                         end else if (time_counter < 6) begin
+                                    -6-  
+45                             S1 <= RED;
+                               ==>
+46                             S2 <= YELLOW;
+47                             time_counter <= time_counter + 1;
+48                         end else begin
+49                             state <= 0;
+                               ==>
+50                             time_counter <= 0;
+51                         end
+52                     end
+                       MISSING_DEFAULT
+                       ==>
+
+Branches:
+
+-1- -2-             -3- -4- -5- -6- Status      
+1   -               -   -   -   -   Covered     
+0   0               1   -   -   -   Covered     
+0   0               0   1   -   -   Covered     
+0   0               0   0   -   -   Covered     
+0   1               -   -   1   -   Covered     
+0   1               -   -   0   1   Covered     
+0   1               -   -   0   0   Covered     
+0   MISSING_DEFAULT -   -   -   -   Not Covered 
+
+
+-------------------------------------------------------------------------------
+===============================================================================
+Module Instance : prueba_tb.DUT
+===============================================================================
+
+Instance :
+
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 91.07 100.00  85.71 --      87.50 
+
+
+Instance's subtree :
+
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 91.07 100.00  85.71 --      87.50 
+
+
+Module : 
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME   
+ 91.07 100.00  85.71 --      87.50 prueba 
+
+
+Parent : 
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME      
+ 78.57 100.00  57.14 --     --     prueba_tb 
+
+
+Subtrees :
+
+
+no children
+----------------
+
+
+-------------------------------------------------------------------------------
+Since this is the module's only instance, the coverage report is the same as for the module.

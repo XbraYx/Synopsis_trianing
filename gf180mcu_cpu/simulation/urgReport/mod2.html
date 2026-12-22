@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="Author" content="<username>"> <meta name="GENERATOR" content="urg/version [en] (platform name) [urg]">
+<title>Unified Coverage Report :: Module :: cpu</title>
+<link type="text/css" rel="stylesheet" href="css/.urg.css">
+<link type="text/css" rel="stylesheet" href="css/.layout.css">
+<link type="text/css" rel="stylesheet" href="css/.breadcrumb.css">
+<script type="text/javascript" src="js/.jquery.js"></script>
+<script type="text/javascript" src="js/.jquery-ui.js"></script>
+<script type="text/javascript" src="js/.sortable.js"></script>
+<script type="text/javascript" src="js/.layout.js"></script>
+<script type="text/javascript" src="js/.breadcrumb.js"></script>
+<script type="text/javascript">
+var layout, westLayout, centerLayout;
+$(document).ready(function () {
+  if ($("#north-bread-crumb")) {
+    $("#north-bread-crumb").jBreadCrumb({easing:'swing'})
+  }
+  layout = $("body").layout({ 
+    resizable: true,
+    spacing_open: 4,
+    spacing_closed: 4,
+    north: {
+      size: 76
+    },
+    south: {
+      size: 45,
+      initClosed: true
+    },
+    west: {
+      size: 500,
+      resizable: true,
+      initClosed: false
+    }
+  });
+  centerLayout = $('div.ui-layout-center').layout({
+    north__paneSelector: ".ui-layout-center-inner-north",
+    center__paneSelector: ".ui-layout-center-inner-center", 
+    north__size: 50,
+    spacing_open: 4,
+    spacing_closed: 4
+  });
+});
+</script>
+</head>
+<body onLoad="initPage();"><div class="ui-layout-north">
+<div class="logo"></div>
+<center class="pagetitle">Module Definition</center>
+<div align="center"><a href="dashboard.html" ><b>dashboard</b></a> | <a href="hierarchy.html" ><b>hierarchy</b></a> | <a href="modlist.html" ><b>modlist</b></a> | groups | <a href="tests.html" ><b>tests</b></a> | asserts</div>
+
+</div>
+<div class="ui-layout-west">
+<div name='tag_cpu'>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module : <a href="#"  onclick="showContent('tag_cpu')">cpu</a></span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s7 cl rt"> 78.81</td>
+<td class="s9 cl rt"><a href="mod2.html#Line" > 95.24</a></td>
+<td class="s4 cl rt"><a href="mod2.html#Toggle" > 47.87</a></td>
+<td class="wht cl rt"></td>
+<td class="s9 cl rt"><a href="mod2.html#Branch" > 93.33</a></td>
+</tr></table><br clear=all>
+<span class=repname>Source File(s) : </span>
+<br clear=all>
+<a href="javascript:void(0);"  onclick="openSrcFile('/home/temporal11/digitalDesign/gf180mcu_cpu/simulation/../rtl/cpu.sv')">/home/temporal11/digitalDesign/gf180mcu_cpu/simulation/../rtl/cpu.sv</a><br clear=all>
+<br clear=all>
+<span class=repname>Module self-instances :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="wht cl wordwrap"><a href="mod2.html#inst_tag_2"  onclick="showContent('inst_tag_2')">cpu_tb.DUT</a></td>
+<td class="s7 cl rt"> 78.81</td>
+<td class="s9 cl rt"><a href="mod2.html#Line" > 95.24</a></td>
+<td class="s4 cl rt"><a href="mod2.html#Toggle" > 47.87</a></td>
+<td class="wht cl rt"></td>
+<td class="s9 cl rt"><a href="mod2.html#Branch" > 93.33</a></td>
+</tr></table></div>
+</div>
+<br clear=all>
+<div name='tag_cpu'>
+<hr>
+<a name="inst_tag_2"></a>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module Instance : <a href="hierarchy.html#tag_urg_inst_2" >cpu_tb.DUT</a></span>
+<br clear=all>
+<br clear=all>
+<span class=repname>Instance :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s7 cl rt"> 78.81</td>
+<td class="s9 cl rt"><a href="mod2.html#Line" > 95.24</a></td>
+<td class="s4 cl rt"><a href="mod2.html#Toggle" > 47.87</a></td>
+<td class="wht cl rt"></td>
+<td class="s9 cl rt"><a href="mod2.html#Branch" > 93.33</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Instance's subtree :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s7 cl rt"> 77.91</td>
+<td class="s9 cl rt"> 95.10</td>
+<td class="s5 cl rt"> 50.00</td>
+<td class="s7 cl rt"> 75.00</td>
+<td class="s9 cl rt"> 91.53</td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Parent : </span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td class="alfsrt">NAME</td></tr><tr>
+<td class="s6 cl rt"> 63.78</td>
+<td class="s10 cl rt">100.00</td>
+<td class="s2 cl rt"> 27.56</td>
+<td class="wht cl rt"></td>
+<td class="wht cl rt"></td>
+<td><a href="mod0.html#inst_tag_0" >cpu_tb</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Subtrees :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="wht cl wordwrap"><a href="mod1.html#inst_tag_1" id="tag_urg_inst_1">alu_inst</a></td>
+<td class="s7 cl rt"> 71.56</td>
+<td class="s8 cl rt"> 89.47</td>
+<td class="s3 cl rt"> 35.21</td>
+<td class="wht cl rt"></td>
+<td class="s9 cl rt"> 90.00</td>
+</tr><tr>
+<td class="wht cl wordwrap"><a href="mod3.html#inst_tag_3" id="tag_urg_inst_3">cmd_reg</a></td>
+<td class="s9 cl rt"> 99.02</td>
+<td class="s10 cl rt">100.00</td>
+<td class="s9 cl rt"> 97.06</td>
+<td class="wht cl rt"></td>
+<td class="s10 cl rt">100.00</td>
+</tr><tr>
+<td class="wht cl wordwrap"><a href="mod4.html#inst_tag_7" id="tag_urg_inst_7">control</a></td>
+<td class="s8 cl rt"> 81.27</td>
+<td class="s9 cl rt"> 94.74</td>
+<td class="s7 cl rt"> 72.97</td>
+<td class="s7 cl rt"> 75.00</td>
+<td class="s8 cl rt"> 82.35</td>
+</tr><tr>
+<td class="wht cl wordwrap"><a href="mod5.html#inst_tag_8" id="tag_urg_inst_8">memory_inst</a></td>
+<td class="s8 cl rt"> 83.93</td>
+<td class="s10 cl rt">100.00</td>
+<td class="s5 cl rt"> 51.79</td>
+<td class="wht cl rt"></td>
+<td class="s10 cl rt">100.00</td>
+</tr><tr>
+<td class="wht cl wordwrap"><a href="mod3.html#inst_tag_6" id="tag_urg_inst_6">output_reg</a></td>
+<td class="s7 cl rt"> 78.57</td>
+<td class="s10 cl rt">100.00</td>
+<td class="s3 cl rt"> 35.71</td>
+<td class="wht cl rt"></td>
+<td class="s10 cl rt">100.00</td>
+</tr><tr>
+<td class="wht cl wordwrap"><a href="mod3.html#inst_tag_4" id="tag_urg_inst_4">reg_a</a></td>
+<td class="s8 cl rt"> 83.33</td>
+<td class="s10 cl rt">100.00</td>
+<td class="s5 cl rt"> 50.00</td>
+<td class="wht cl rt"></td>
+<td class="s10 cl rt">100.00</td>
+</tr><tr>
+<td class="wht cl wordwrap"><a href="mod3.html#inst_tag_5" id="tag_urg_inst_5">reg_b</a></td>
+<td class="s8 cl rt"> 86.84</td>
+<td class="s10 cl rt">100.00</td>
+<td class="s6 cl rt"> 60.53</td>
+<td class="wht cl rt"></td>
+<td class="s10 cl rt">100.00</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<hr>
+Since this is the module's only instance, the coverage report is the same as for the module.</div>
+<div class="ui-layout-center">
+<div class="ui-layout-center-inner-center">
+<div name='tag_cpu'>
+<a name="Line"></a>
+Line Coverage for Module : <a href="mod2.html" >cpu</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="4" width="82">
+<tr><th></th><th>Line No.</th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s9"><td class="lf">TOTAL</td><td></td><td>21</td><td>20</td><td>95.24</td></tr>
+<tr class="s8"><td class="lf">ALWAYS</td><td>94</td><td>6</td><td>5</td><td>83.33</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>115</td><td>6</td><td>6</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>221</td><td>3</td><td>3</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>250</td><td>6</td><td>6</td><td>100.00</td></tr>
+</table>
+<pre class="code"><br clear=all>
+93                      
+94         1/1                  case(in_select_a)
+95                      
+96         1/1                      2'b00: mux_a_out = din_1;
+97         1/1                      2'b01: mux_a_out = din_2;
+98         1/1                      2'b10: mux_a_out = din_3;
+99         <font color = "red">0/1     ==>              2'b11: mux_a_out = dout_high;       // aqui nada mas ver como es que sabe que es ese ya sea separando el bus de reg_out u otra manera</font>
+100                     
+101        1/1                      default: mux_a_out = '0;
+102                     
+103                             endcase
+104                     
+105                         end
+106                     
+107                         //--------------------------------------------------
+108                         // MUX B
+109                         //--------------------------------------------------
+110                     
+111                         logic [WIDTH-1:0] mux_b_out;
+112                     
+113                         always_comb begin
+114                     
+115        1/1                  case(in_select_b)
+116                     
+117        1/1                      2'b00: mux_b_out = din_1;
+118        1/1                      2'b01: mux_b_out = din_2;
+119        1/1                      2'b10: mux_b_out = din_3;
+120        1/1                      2'b11: mux_b_out = dout_low;
+121                     
+122        1/1                      default: mux_b_out = '0;
+123                     
+124                             endcase
+125                     
+126                         end
+127                     
+128                         //--------------------------------------------------
+129                         // REG_A
+130                         //--------------------------------------------------
+131                     
+132                         logic [WIDTH-1:0] operand_a;
+133                     
+134                         reg_en #(
+135                             .WIDTH(WIDTH)
+136                         ) reg_a (
+137                             .clk(clk),
+138                             .rst(rst),
+139                             .en(aluin_reg_en),
+140                             .d(mux_a_out),
+141                             .q(operand_a)
+142                         );
+143                     
+144                         //--------------------------------------------------
+145                         // REG_B
+146                         //--------------------------------------------------
+147                     
+148                         logic [WIDTH-1:0] operand_b;
+149                     
+150                         reg_en #(
+151                             .WIDTH(WIDTH)
+152                         ) reg_b (
+153                             .clk(clk),
+154                             .rst(rst),
+155                             .en(aluin_reg_en),
+156                             .d(mux_b_out),
+157                             .q(operand_b)
+158                         );
+159                     
+160                         //--------------------------------------------------
+161                         // ALU
+162                         //--------------------------------------------------
+163                     
+164                         logic [(2*WIDTH)-1:0] alu_result;
+165                     
+166                         logic alu_zero;
+167                         logic alu_error;
+168                         logic invalid_data;
+169                     
+170                         ALU #(
+171                             .WIDTH(WIDTH)
+172                         ) alu_inst (
+173                     
+174                             .operand_a(operand_a),
+175                             .operand_b(operand_b),
+176                     
+177                             .opcode(opcode),
+178                     
+179                             .nvalid_data(nvalid_data),
+180                     
+181                             .result(alu_result),
+182                     
+183                             .zero(alu_zero),
+184                             .error(alu_error),
+185                     
+186                             .invalid_data(invalid_data)
+187                         );
+188                     
+189                         //--------------------------------------------------
+190                         // MEMORY
+191                         //--------------------------------------------------
+192                     
+193                         logic [WIDTH-1:0] memory_data_out;
+194                     
+195                         memory #(
+196                             .WIDTH(WIDTH),
+197                             .DEPTH(MEM_DEPTH)
+198                         ) memory_inst (
+199                     
+200                             .clk(clk),
+201                             .rst(rst),
+202                     
+203                             .memoryWrite(memoryWrite),
+204                             .memoryRead(memoryRead),
+205                     
+206                             .address(din_1),
+207                     
+208                             .data_in(dout_low),
+209                     
+210                             .data_out(memory_data_out)
+211                         );
+212                     
+213                         //--------------------------------------------------
+214                         // MUX2
+215                         //--------------------------------------------------
+216                     
+217                         logic [(2*WIDTH)-1:0] mux2_out;
+218                     
+219                         always_comb begin
+220                     
+221        1/1                  if (selmux2) // NADA MAS CHECAR SI ESTA leyendo la memoria dependiendo de la intrucccion si no invertirlo
+222        1/1                      mux2_out = {{WIDTH{1'b0}}, memory_data_out};
+223                             else
+224        1/1                      mux2_out = alu_result;
+225                     
+226                         end
+227                     
+228                         //--------------------------------------------------
+229                         // OUTPUT REGISTER
+230                         //--------------------------------------------------
+231                     
+232                         logic [(2*WIDTH)-1:0] output_reg_q;
+233                     
+234                         reg_en #(
+235                             .WIDTH(2*WIDTH)
+236                         ) output_reg (
+237                             .clk(clk),
+238                             .rst(rst),
+239                             .en(out_error_reg_en),
+240                             .d(mux2_out),
+241                             .q(output_reg_q)
+242                         );
+243                     
+244                         //--------------------------------------------------
+245                         // FLAGS REGISTER
+246                         //--------------------------------------------------
+247                     
+248                         always_ff @(posedge clk or negedge rst) begin
+249                     
+250        1/1                  if(!rst) begin
+251        1/1                      zero  &lt;= 1'b0;
+252        1/1                      error &lt;= 1'b0;
+253                             end
+254        1/1                  else if(out_error_reg_en) begin
+255        1/1                      zero  &lt;= alu_zero;
+256        1/1                      error &lt;= alu_error;
+257                             end
+                        MISSING_ELSE
+</pre>
+<hr>
+<a name="Toggle"></a>
+Toggle Coverage for Module : <a href="mod2.html" >cpu</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s5">
+<td>Totals</td>
+<td class="rt">33</td>
+<td class="rt">17</td>
+<td class="rt">51.52 </td>
+</tr><tr class="s4">
+<td>Total Bits</td>
+<td class="rt">328</td>
+<td class="rt">157</td>
+<td class="rt">47.87 </td>
+</tr><tr class="s5">
+<td nowrap>Total Bits 0->1</td>
+<td class="rt">164</td>
+<td class="rt">83</td>
+<td class="rt">50.61 </td>
+</tr><tr class="s4">
+<td nowrap>Total Bits 1->0</td>
+<td class="rt">164</td>
+<td class="rt">74</td>
+<td class="rt">45.12 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s4">
+<td>Ports</td>
+<td class="rt">11</td>
+<td class="rt">5</td>
+<td class="rt">45.45 </td>
+</tr><tr class="s4">
+<td>Port Bits</td>
+<td class="rt">104</td>
+<td class="rt">43</td>
+<td class="rt">41.35 </td>
+</tr><tr class="s4">
+<td nowrap>Port Bits 0->1</td>
+<td class="rt">52</td>
+<td class="rt">25</td>
+<td class="rt">48.08 </td>
+</tr><tr class="s3">
+<td nowrap>Port Bits 1->0</td>
+<td class="rt">52</td>
+<td class="rt">18</td>
+<td class="rt">34.62 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s5">
+<td>Signals</td>
+<td class="rt">22</td>
+<td class="rt">12</td>
+<td class="rt">54.55 </td>
+</tr><tr class="s5">
+<td>Signal Bits</td>
+<td class="rt">224</td>
+<td class="rt">114</td>
+<td class="rt">50.89 </td>
+</tr><tr class="s5">
+<td nowrap>Signal Bits 0->1</td>
+<td class="rt">112</td>
+<td class="rt">58</td>
+<td class="rt">51.79 </td>
+</tr><tr class="s5">
+<td nowrap>Signal Bits 1->0</td>
+<td class="rt">112</td>
+<td class="rt">56</td>
+<td class="rt">50.00 </td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Port Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td><td class="alfsrt">Direction</td></tr><tr>
+<td>clk</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>rst</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>din_1[3:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>din_1[7:4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>din_2[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>din_2[1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>din_2[2]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>din_2[7:3]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>din_3[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>din_3[1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>din_3[7:2]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>cmd_in[6:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>dout_high[7:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>dout_low[4:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>dout_low[7:5]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>cpu_rdy</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>zero</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>error</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Signal Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td></tr><tr>
+<td>data_cmd_reg_en</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>aluin_reg_en</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>out_error_reg_en</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>memoryRead</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>memoryWrite</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>selmux2</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>nvalid_data</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>in_select_a[1:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>in_select_b[1:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>opcode[2:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>cmd_reg_q[6:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mux_a_out[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mux_a_out[3:1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mux_a_out[7:4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mux_b_out[4:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mux_b_out[7:5]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>operand_a[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>operand_a[3:1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>operand_a[7:4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>operand_b[3:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>operand_b[7:4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>alu_result[4:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>alu_result[15:5]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>alu_zero</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>alu_error</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>invalid_data</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>memory_data_out[3:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>memory_data_out[7:4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mux2_out[4:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mux2_out[15:5]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>output_reg_q[4:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>output_reg_q[15:5]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr></table><br clear=all>
+<hr>
+<a name="Branch"></a>
+Branch Coverage for Module : <a href="mod2.html" >cpu</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Line No.</th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s9">
+<td>Branches</td>
+<td></td>
+<td class="rt">15</td>
+<td class="rt">14</td>
+<td class="rt">93.33 </td>
+</tr><tr class="s8">
+<td>CASE</td>
+<td class="rt">94</td>
+<td class="rt">5</td>
+<td class="rt">4</td>
+<td class="rt">80.00 </td>
+</tr><tr class="s10">
+<td>CASE</td>
+<td class="rt">115</td>
+<td class="rt">5</td>
+<td class="rt">5</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td>IF</td>
+<td class="rt">221</td>
+<td class="rt">2</td>
+<td class="rt">2</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td>IF</td>
+<td class="rt">250</td>
+<td class="rt">3</td>
+<td class="rt">3</td>
+<td class="rt">100.00</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+94                 case(in_select_a)
+                   <font color = "red">-1-</font>  
+95         
+96                     2'b00: mux_a_out = din_1;
+           <font color = "green">            ==></font>
+97                     2'b01: mux_a_out = din_2;
+           <font color = "green">            ==></font>
+98                     2'b10: mux_a_out = din_3;
+           <font color = "green">            ==></font>
+99                     2'b11: mux_a_out = dout_high;       // aqui nada mas ver como es que sabe que es ese ya sea separando el bus de reg_out u otra manera
+           <font color = "red">            ==></font>
+100        
+101                    default: mux_a_out = '0;
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>2'b00 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>2'b01 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>2'b10 </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>2'b11 </td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>default</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+115                case(in_select_b)
+                   <font color = "green">-1-</font>  
+116        
+117                    2'b00: mux_b_out = din_1;
+           <font color = "green">            ==></font>
+118                    2'b01: mux_b_out = din_2;
+           <font color = "green">            ==></font>
+119                    2'b10: mux_b_out = din_3;
+           <font color = "green">            ==></font>
+120                    2'b11: mux_b_out = dout_low;
+           <font color = "green">            ==></font>
+121        
+122                    default: mux_b_out = '0;
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>2'b00 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>2'b01 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>2'b10 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>2'b11 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>default</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+221                if (selmux2) // NADA MAS CHECAR SI ESTA leyendo la memoria dependiendo de la intrucccion si no invertirlo
+                   <font color = "green">-1-</font>  
+222                    mux2_out = {{WIDTH{1'b0}}, memory_data_out};
+           <font color = "green">            ==></font>
+223                else
+224                    mux2_out = alu_result;
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+250                if(!rst) begin
+                   <font color = "green">-1-</font>  
+251                    zero  <= 1'b0;
+           <font color = "green">            ==></font>
+252                    error <= 1'b0;
+253                end
+254                else if(out_error_reg_en) begin
+                        <font color = "green">-2-</font>  
+255                    zero  <= alu_zero;
+           <font color = "green">            ==></font>
+256                    error <= alu_error;
+257                end
+                   MISSING_ELSE
+           <font color = "green">        ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<div class="ui-layout-center-inner-north">
+<div id="center-bread-crumb" class="breadCrumb module urg-margin-bottom">
+  <ul name="inst_tag_2">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+  <ul name="tag_cpu">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+</div>
+</div>
+</div>
+<div class="ui-layout-south">
+<table align=center><tr><td class="s0 cl">0%</td>
+<td class="s1 cl">10%</td>
+<td class="s2 cl">20%</td>
+<td class="s3 cl">30%</td>
+<td class="s4 cl">40%</td>
+<td class="s5 cl">50%</td>
+<td class="s6 cl">60%</td>
+<td class="s7 cl">70%</td>
+<td class="s8 cl">80%</td>
+<td class="s9 cl">90%</td>
+<td class="s10 cl">100%</td></tr></table></div>
+</body>
+</html>

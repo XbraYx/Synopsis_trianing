@@ -1,0 +1,276 @@
+>>>verdiVcstSetSviPid -pid 1430064
+<<< Success : 
+>>>verdiVcstResizeTopWin
+<<< Success : 
+>>>verdiVcstGetVerdiFont; verdiVcfEnableSetting
+>>>@@@Event: verdiFontEvent(DejaVu Sans,12)
+>>>@@@Event: verdiMonoFontEvent(DejaVu Sans Mono,12)
+<<< Success : 
+>>>verdiDockWidgetSetCurTab -dock windowDock_vcstConsole_2
+<<< Success : 1
+>>>::vcst::createAnalyzerAction
+<<< Success : 
+>>>::vcst::creatResetLayoutAction
+<<< Success : 
+>>>::vcst::creatAssertAnalyzerAction
+<<< Success : 
+>>>set ::vcst::EnableUDWin 1
+<<< Success : 1
+>>>qwConfig -type nWave -cmds [list {qwAddToolBarGroup -group "UDWinGroup"} {qwAddToolBarGroup -group "AssertAnalyzer"}]
+<<< Success : 
+>>>srcSetOptions -lockActView on
+<<< Success : 1
+>>>::vcst::createAddTraceToWaveAction
+<<< Success : 
+>>>source /opt/Synopsys/vc_formal/X-2025.06-SP1-1/auxx/monet/tcl/menu.tcl
+
+<<< Success : 1
+>>>verdiWindowPrependTitle -win $_nTrace1 -preTitle {}
+<<< Success : 0
+>>>vcstVerdiRegisterColors -colors #a0a0a4,#c0c0c0,#000000,#ff0000,#ffff00,#0000ff,#008000,#ffffff,#b5e61d,#ffaec9,#efe4b0,#00cd00,#ff9307,#ff4343,#000000,#646464,#00007f,#660099,#c4c400,#ff7f27,#666600,#000000,#880000,#bf6f00,#008000,#4a766e,#0000ff,#000080,#000000,#00819b,#aaaaaa,#c0c0c0,#e3f4ff,#ff0000,#808080,#000000,#000000,#ffff01,#01ff01,#ff0101,#ff9307,#01ffff,#f700ff,#999999,#ff80ff,#000000,#a8ffa8,#ce8902,#52d017,#f62817,#e6bf83,#b86500,#ff7722,#ffef00,#9afeff,#d891ef,#808080,#c7c7c7,#d6f0d6,#f1f0c8,#dbcaf0,#800000,#ffa500,#c4c4c4,#ebebeb,#be0000,#00be00,#bebe00,#0000be,#be00be,#00bebe,#bebebe
+>>>@@@Event: vcstRegisterColorMap(#a0a0a4:#808080:#a0a0a0;#c0c0c0:#808080:#c0c0c0;#000000:#000000:#ffffff;#ff0000:#ff2020:#ff7373;#ffff00:#8a8a42:#ffff01;#0000ff:#0101ff:#699eec;#008000:#008000:#42be42;#ffffff:#000000:#ffffff;#b5e61d:#8a8a42:#bebe42;#ffaec9:#800000:#ffcdcd;#efe4b0:#a5805b:#ffd2a5;#00cd00:#5b905b:#01ff01;#ff9307:#be8042:#ff8001;#ff4343:#be4242:#be4242;#000000:#000000:#ffffff;#646464:#606060:#a0a0a0;#00007f:#000080:#cce8ff;#660099:#800080:#ffa5ff;#c4c400:#8a8a42:#bebe42;#ff7f27:#be8042:#ff8001;#666600:#606000:#8a8a42;#000000:#000000:#ffffff;#880000:#800000:#ff7373;#bf6f00:#be8042:#ff8001;#008000:#008000:#42be42;#4a766e:#606060:#a0a0a0;#0000ff:#0101ff:#699eec;#000080:#000080:#cce8ff;#000000:#000000:#ffffff;#00819b:#008080:#008080;#aaaaaa:#808080:#a0a0a0;#c0c0c0:#808080:#c0c0c0;#e3f4ff:#008080:#cdffff;#ff0000:#ff2020:#ff7373;#808080:#808080:#808080;#000000:#000000:#ffffff;#000000:#000000:#ffffff;#ffff01:#8a8a42:#ffff01;#01ff01:#5b905b:#01ff01;#ff0101:#ff2020:#ff7373;#ff9307:#be8042:#ff8001;#01ffff:#428a8a:#01ffff;#f700ff:#be42be:#ff01ff;#999999:#808080:#a0a0a0;#ff80ff:#be42be:#ff73ff;#000000:#000000:#ffffff;#a8ffa8:#008000:#a5ffa5;#ce8902:#be8042:#ff8001;#52d017:#5b905b:#42be42;#f62817:#ff2020:#ff7373;#e6bf83:#be8042:#ffb973;#b86500:#be4242:#be4242;#ff7722:#be8042:#ff8001;#ffef00:#8a8a42:#ffff01;#9afeff:#008080:#a5ffff;#d891ef:#4242be:#a5a5ff;#808080:#808080:#808080;#c7c7c7:#808080:#c0c0c0;#d6f0d6:#008000:#cdffcd;#f1f0c8:#804000:#ffe6cd;#dbcaf0:#606060:#e0e0e0;#800000:#800000:#ff7373;#ffa500:#be8042:#ff8001;#c4c4c4:#808080:#c0c0c0;#ebebeb:#606060:#e0e0e0;#be0000:#800000:#ff7373;#00be00:#008000:#42be42;#bebe00:#8a8a42:#bebe42;#0000be:#000080:#cce8ff;#be00be:#be42be:#be42be;#00bebe:#428a8a:#42bebe;#bebebe:#808080:#c0c0c0;)
+<<< Success : 
+>>>verdiSetStatusMsg -win Verdi_1 {Running: (2026-06-08 12:08:32)   3.69s (Session active)}
+<<< Success : 1
+>>>set ::vcst::_compositeTrace {1}
+<<< Success : 1
+>>>verdiVcstSyncMsgColor -errorColor "default_red" -warningColor "default_none" -infoColor "default_none"
+>>>@@@Event: vcstMsgColorChange(warningColor magenta true)
+>>>@@@Event: vcstMsgColorChange(infoColor black true)
+<<< Success : 
+>>>@@@Event: vcstSyncCmd(verdiWindowResize -win $_Verdi_1 "50" "32" "1252" "802")
+>>>verdiVcstOnPropSelectionChanged -strNum 0 -propList {}
+<<< Success : 
+>>>verdiDockWidgetSetCurTab -dock widgetDock_VCF:GoalList
+llmRaiseGenFv
+<<< Success : 
+>>>verdiVcstEnableGenFV -enable true
+<<< Success : 
+>>>@@@Event: guiWarnMessage({[VCST Console] Fail to read log: /home/temporal11/digitalDesign/sky130_trafic_light/fv/fpv/verdiLog/vcst_novas_sim_pc-064-243.cic.ipn.mx_1429749.log.})
+>>>verdiVcstDesignLoaded
+<<< Success : 
+>>>verdiVcstDesignLoaded
+<<< Success : 
+>>>verdiDockWidgetSetCurTab -dock widgetDock_VCF:TaskList
+<<< Success : 1
+>>>verdiVcstSetAppmode -mode FPV -fromVcst
+<<< Success : 1
+>>>verdiVcstOrcUpdateOrchestration -effortList default,high,bug_hunting,discovery,userorc
+<<< Success : 
+>>>verdiVcstChangeGoalListTabName -tabName VCF:GoalList
+<<< Success : 
+>>>verdiVcstChangeGoalListTabName -tabName VCF:GoalList(FPV)
+<<< Success : 
+>>>verdiVcstOrcUpdateOrchestration -effortList default,high,bug_hunting,discovery,userorc
+<<< Success : 
+>>>verdiVcstChangeGoalListTabName -tabName VCF:GoalList
+<<< Success : 
+>>>verdiVcstChangeGoalListTabName -tabName VCF:GoalList(FPV)
+<<< Success : 
+>>>verdiAboutDlg -banner {
+VC Static
+
+Version X-2025.06-SP1-1 for linux64 - Oct 16, 2025
+
+Copyright (c) 2010 - 2025 Synopsys, Inc.
+}
+<<< Success : 1
+>>>verdiSetStatusMsg -win Verdi_1 -color red { Design import... cross probing not ready }
+<<< Success : 1
+>>>set ::vcst::_top "prueba"
+set ::vcst::_elab ""
+set ::vcst::_elabOpts {}
+set ::vcst::_rtdbDir {/home/temporal11/digitalDesign/sky130_trafic_light/fv/fpv/vcst_rtdb}
+set ::vcst::_hiddenDir {.internal}
+set ::vcst::_masterMode true
+set ::vcst::_workLib ""
+set ::vcst::_upfOpts " -upf "
+set ::vcst::_enableKdb "true"
+set ::vcst::_simBinPath "prueba.exe"
+set ::vcst::_goldenUpfConfig {}
+set ::vcst::_nldmNschema {false}
+set ::vcst::_kdbAlias {true}
+set ::vcst::_covDut {}
+set ::vcst::_splitbus {false}
+set ::vcst::_enableVerdiLog {1}
+set ::vcst::_fml_max_proof_depth {}
+set ::vcst::_smartLoad {true}
+set ::vcst::_compositeTrace {1}
+set ::vcst::_strategyFilePath {}
+set ::vcst::_enableVnrWriteKdb {false}
+set ::vcst::_bIsFormalFlow {true}
+set ::vcst::_bGlobalFsdbPresent {false}
+set ::vcst::_sRunModes {}
+set ::vcst::_enableVnrWriteKdbResolve {true}
+set ::vcst::_disableSymbolLibraryImportMessage {false}
+set ::vcst::_enableKdbRemoval {false}
+set ::vcst::_diucFlow {false}
+set ::vcst::_libArgs ""
+set ::vcst::_seqXmlFile ""
+schSetVCSTDelimiter -VHDLGenDelim "."
+schUnifiedNetList -skipKdb
+schSetPreference -turboLibs {} -turboLibPaths {}
+verdiSetPrefEnv -bSpecifyWindowTitleForDockContainer off
+paSetPreference -brightenPowerColor on
+schSetPreference -showPassThroughNet on
+paSetPreference -AnnotateSignal off
+paSetPreference -highlightPowerObject off
+srcAssertSetOpt -addSigToWave 0 -addSigWithExpGrp 1 -maskWave 0 -ShowCycleInfo 1
+srcBlockFilelocateDlg on
+verdiRunVcst -on
+schSetVCSTDelimiter -hierDelim .
+set ::vcst::_vcstAppHierDelim "."
+srcSetXpropOption "tmerge"
+set ::vcst::_powerDbDir ""
+set ::vcst::_bRestore ""
+verdiDockWidgetFix -dock widgetDock_VCF:GoalList
+::vcst::loadMainWin "0"
+verdiDockWidgetUnfix -dock widgetDock_VCF:GoalList
+
+srcBlockFilelocateDlg off
+
+setStyleFvProgress -css {font-family:DejaVu Sans monospace;font-size:12px}
+setStyleFvGoalProgress -css {font-family:DejaVu Sans monospace;font-size:12px}
+verdiSetFont -font "DejaVu Sans" -size "12"
+verdiSetPrefEnv -monoFontSize "12"
+verdiVcstEnableAppMode -enable FRV
+
+schResetDisplayAttr -white
+
+verdiRunVcstCmd "___fvWaitAnnotation
+" -no_wait
+verdiRunVcstCmd "___fvSetReuseWave
+" -no_wait
+>>>@@@Event: vcstSyncCmd(schSetVCSTDelimiter -VHDLGenDelim ".")
+>>>@@@Event: vcstSyncCmd(schUnifiedNetList -skipKdb)
+>>>@@@Event: vcstSyncCmd(schSetPreference -moduleFontColor ID_CYAN2 -instFontColor ID_CYAN2 -portFontColor \
+           ID_CYAN2 -instPortFontColor ID_CYAN2 -netFontColor ID_CYAN2)
+>>>@@@Event: vcstSyncCmd(verdiSetPrefEnv -bSpecifyWindowTitleForDockContainer "off")
+>>>@@@Event: vcstSyncCmd(paSetPreference -brightenPowerColor on)
+>>>@@@Event: vcstSyncCmd(paSetPreference -AnnotateSignal off -brightenPowerColor on)
+>>>@@@Event: vcstSyncCmd(paSetPreference -AnnotateSignal off -highlightPowerObject off -brightenPowerColor \
+           on)
+>>>@@@Event: vcstSyncCmd(schSetVCSTDelimiter -hierDelim ".")
+>>>@@@Event: vcstSyncCmd(srcSetXpropOption "tmerge")
+>>>@@@Event: vcstSyncCmd(wvSetPreference -overwrite off)
+>>>@@@Event: vcstSyncCmd(wvSetPreference -getAllSignal off)
+>>>@@@Event: vcstSyncCmd(simSetSimulator "-vcssv" -exec \
+           "/home/temporal11/digitalDesign/sky130_trafic_light/fv/fpv/vcst_rtdb/.internal/design/prueba.exe" \
+           -args)
+>>>@@@Event: swnTraceWindowType(-win "nTrace")
+>>>@@@Event: swnTraceWindowType(-win "nTrace")
+>>>@@@Event: vcstSyncCmd(debImport "-simflow" "-smart_load_kdb" "-dbdir" \
+          "/home/temporal11/digitalDesign/sky130_trafic_light/fv/fpv/vcst_rtdb/.internal/design/prueba.exe.daidir" \
+          -autoalias)
+>>>@@@Event: srcImportDesign(prueba)
+>>>verdiSetStatusMsg -win Verdi_1 -color black { Design import ready }
+<<< Success : 1
+>>>@@@Event: srcChangeScope(prueba)
+>>>@@@Event: srcHBTreeSelect({ 1 {prueba} false})
+>>>@@@Event: srcHBTreeSelect({ 1 {prueba} false})
+>>>@@@Event: srcGetSnipSignal(srcGetSnipSignal)
+>>>@@@Event: srcGetBlackbox(srcGetBlackbox)
+>>>@@@Event: vcstSyncCmd(schResetDisplayAttr -white)
+>>>@@@Event: verdiRunVcstCmd(___fvWaitAnnotation
+ -no_wait)
+>>>verdiGetVcstCmdResult -xmlstr {<Command name="___fvWaitAnnotation
+" received="1"></Command>}
+
+<<< Success : 1
+>>>@@@Event: verdiRunVcstCmd(___fvSetReuseWave
+ -no_wait)
+>>>verdiGetVcstCmdResult -xmlstr {<Command name="___fvSetReuseWave
+" received="1"></Command>}
+
+<<< Success : 1
+<<< Success : 1
+>>>srcSetPreference -tabNum 16
+>>>@@@Event: vcstSyncCmd(srcSetPreference -tabNum 16)
+<<< Success : 1
+>>>verdiSetPrefEnv -bDockNewWindowInContainerWhenFindSameType "off"
+<<< Success : 1
+>>>set ::vcst::_bRestore ""
+<<< Success : 
+>>>verdiLayoutFreeze -off
+<<< Success : 1
+>>>verdiToolBar -rm toolbarFusaExclMenu
+<<< Success : 1
+>>>verdiToolBar -rm toolbarHB_TOGGLE_PANEL toolbarHB_EMULATION_PANEL toolbarHB_PRODTYPE_PANEL UVM_AWARE_DEBUG AMS_CONFIG_TOOLBAR NOVAS_TBBR_INTERACTIVEVIEW_PANEL NOVAS_TBBR_DEBUG_REWIND_COMMAND NOVAS_TBBR_DEBUG_REWIND_UNDO_REDO_COMMAND NOVAS_TBBR_DEBUG_REVERSE_COMMAND NOVAS_TBBR_DEBUG_VSIM_COMMAND NOVAS_EMULATION_DEBUG_COMMAND CVG_CER_PANEL NOVAS_TBBR_DEBUG_COMMAND
+<<< Success : 1
+>>>verdiRunVcstCmd "action aaVerdiRestoreClipboard -trigger
+" -no_wait
+>>>@@@Event: verdiRunVcstCmd(action aaVerdiRestoreClipboard -trigger
+ -no_wait)
+>>>verdiGetVcstCmdResult -xmlstr {<Command name="action" received="1"></Command>}
+
+<<< Success : 1
+>>>verdiGetVcstCmdResult -xmlstr {<Command name="action" status="1"></Command>}
+
+<<< Success : 1
+<<< Success : 1
+>>>llmSetRestartCB -enable 1 -check 0
+<<< Success : 
+>>>syncSignoffCovParamFromRcFile
+>>>@@@Event: verdiRunVcstCmd(___fvSyncSignoffCovParam {action aaMonetSyncSignoffCovParam -effortIndex 0 -trigger} -no_wait)
+>>>verdiGetVcstCmdResult -xmlstr {<Command name="___fvSyncSignoffCovParam" received="1"></Command>}
+
+<<< Success : 1
+<<< Success : 1
+>>>verdiVcstDesignLoaded
+<<< Success : 
+>>>set ::vcst::_fml_max_proof_depth {-1};set ::vcst::_fml_max_time {12H};catch {verdiVcstOnFmlVarChanged -key {fml_effort} -value {default}}
+<<< Success : 0
+>>>verdiVcstCheckFv -taskName FPV
+>>>@@@Event: vcstReportFvProgress(gridUsage.xml gridUsage null)
+<<< Success : 1
+>>>vcstRunCovCmd -async gui_vcst_set_parameters -is_running true
+<<< Success : 0
+>>>verdiVcstOrcUpdateOrchestration -effortList default,high,bug_hunting,discovery,userorc
+<<< Success : 
+>>>verdiVcstChangeGoalListTabName -tabName VCF:GoalList
+<<< Success : 
+>>>verdiVcstChangeGoalListTabName -tabName VCF:GoalList(FPV)
+<<< Success : 
+>>>verdiGetVcstCmdResult -xmlstr {<Command name="check_fv" status="1" />}
+<<< Success : 1
+>>>viaLogViewerLoadVcstConsoleLogRc; set vcstMasterSourceDone 1
+<<< Success : 1
+>>>verdiVcstOrcUpdateOrchestration -effortList default,high,bug_hunting,discovery,userorc
+<<< Success : 
+>>>verdiVcstChangeGoalListTabName -tabName VCF:GoalList
+<<< Success : 
+>>>verdiVcstChangeGoalListTabName -tabName VCF:GoalList(FPV)
+<<< Success : 
+>>>verdiVcstOrcUpdateOrchestration -effortList default,high,bug_hunting,discovery,userorc
+<<< Success : 
+>>>verdiVcstChangeGoalListTabName -tabName VCF:GoalList
+<<< Success : 
+>>>verdiVcstChangeGoalListTabName -tabName VCF:GoalList(FPV)
+<<< Success : 
+>>>schSetPreference -displayAbstractSrc off 
+<<< Success : 1
+>>>verdiVcstOrcUpdateOrchestration -effortList default,high,bug_hunting,discovery,userorc
+<<< Success : 
+>>>verdiVcstChangeGoalListTabName -tabName VCF:GoalList
+<<< Success : 
+>>>verdiVcstChangeGoalListTabName -tabName VCF:GoalList(FPV)
+<<< Success : 
+>>>srcSetBlackbox   -delim {.}
+<<< Success : 0
+>>>srcSetGlassbox  -delim {.}
+<<< Success : 0
+>>>srcSetSnipSignal -reset
+>>>@@@Event: vcstSyncCmd(srcSetSnipSignal -reset)
+<<< Success : 1
+>>>report_fv_complexity -silent
+<<< Success : 1
+>>>vcstPropertyDensityShow -silent abstraction
+<<< Success : 0
+>>>verdiGetRCValue -section appSetting -key reuseWave 
+<<< Success : 
+>>>receiveFvProgress /home/temporal11/digitalDesign/sky130_trafic_light/fv/fpv/vcst_rtdb/.internal/verdi/gridUsage.xml0
+<<< Success : 1
+>>>verdiSetRCValue -section appSetting -key conSize -value {PROPERTY_CLASS,100:PROPERTY_EXPRESSION,100:PROPERTY_NAME,408:PROPERTY_TYPE,100:PROPERTY_VACUITY,100:PROPERTY_WITNESS,100:};
+<<< Success : 
+>>>verdiVcstCheckFv -taskName FPV
+<<< Success : 

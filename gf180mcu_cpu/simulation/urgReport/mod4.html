@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="Author" content="<username>"> <meta name="GENERATOR" content="urg/version [en] (platform name) [urg]">
+<title>Unified Coverage Report :: Module :: control</title>
+<link type="text/css" rel="stylesheet" href="css/.urg.css">
+<link type="text/css" rel="stylesheet" href="css/.layout.css">
+<link type="text/css" rel="stylesheet" href="css/.breadcrumb.css">
+<script type="text/javascript" src="js/.jquery.js"></script>
+<script type="text/javascript" src="js/.jquery-ui.js"></script>
+<script type="text/javascript" src="js/.sortable.js"></script>
+<script type="text/javascript" src="js/.layout.js"></script>
+<script type="text/javascript" src="js/.breadcrumb.js"></script>
+<script type="text/javascript">
+var layout, westLayout, centerLayout;
+$(document).ready(function () {
+  if ($("#north-bread-crumb")) {
+    $("#north-bread-crumb").jBreadCrumb({easing:'swing'})
+  }
+  layout = $("body").layout({ 
+    resizable: true,
+    spacing_open: 4,
+    spacing_closed: 4,
+    north: {
+      size: 76
+    },
+    south: {
+      size: 45,
+      initClosed: true
+    },
+    west: {
+      size: 500,
+      resizable: true,
+      initClosed: false
+    }
+  });
+  centerLayout = $('div.ui-layout-center').layout({
+    north__paneSelector: ".ui-layout-center-inner-north",
+    center__paneSelector: ".ui-layout-center-inner-center", 
+    north__size: 50,
+    spacing_open: 4,
+    spacing_closed: 4
+  });
+});
+</script>
+</head>
+<body onLoad="initPage();"><div class="ui-layout-north">
+<div class="logo"></div>
+<center class="pagetitle">Module Definition</center>
+<div align="center"><a href="dashboard.html" ><b>dashboard</b></a> | <a href="hierarchy.html" ><b>hierarchy</b></a> | <a href="modlist.html" ><b>modlist</b></a> | groups | <a href="tests.html" ><b>tests</b></a> | asserts</div>
+
+</div>
+<div class="ui-layout-west">
+<div name='tag_control'>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module : <a href="#"  onclick="showContent('tag_control')">control</a></span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s8 cl rt"> 81.27</td>
+<td class="s9 cl rt"><a href="mod4.html#Line" > 94.74</a></td>
+<td class="s7 cl rt"><a href="mod4.html#Toggle" > 72.97</a></td>
+<td class="s7 cl rt"><a href="mod4.html#FSM" > 75.00</a></td>
+<td class="s8 cl rt"><a href="mod4.html#Branch" > 82.35</a></td>
+</tr></table><br clear=all>
+<span class=repname>Source File(s) : </span>
+<br clear=all>
+<a href="javascript:void(0);"  onclick="openSrcFile('/home/temporal11/digitalDesign/gf180mcu_cpu/simulation/../rtl/control.sv')">/home/temporal11/digitalDesign/gf180mcu_cpu/simulation/../rtl/control.sv</a><br clear=all>
+<br clear=all>
+<span class=repname>Module self-instances :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="wht cl wordwrap"><a href="mod4.html#inst_tag_7"  onclick="showContent('inst_tag_7')">cpu_tb.DUT.control</a></td>
+<td class="s8 cl rt"> 81.27</td>
+<td class="s9 cl rt"><a href="mod4.html#Line" > 94.74</a></td>
+<td class="s7 cl rt"><a href="mod4.html#Toggle" > 72.97</a></td>
+<td class="s7 cl rt"><a href="mod4.html#FSM" > 75.00</a></td>
+<td class="s8 cl rt"><a href="mod4.html#Branch" > 82.35</a></td>
+</tr></table></div>
+</div>
+<br clear=all>
+<div name='tag_control'>
+<hr>
+<a name="inst_tag_7"></a>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module Instance : <a href="hierarchy.html#tag_urg_inst_7" >cpu_tb.DUT.control</a></span>
+<br clear=all>
+<br clear=all>
+<span class=repname>Instance :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s8 cl rt"> 81.27</td>
+<td class="s9 cl rt"><a href="mod4.html#Line" > 94.74</a></td>
+<td class="s7 cl rt"><a href="mod4.html#Toggle" > 72.97</a></td>
+<td class="s7 cl rt"><a href="mod4.html#FSM" > 75.00</a></td>
+<td class="s8 cl rt"><a href="mod4.html#Branch" > 82.35</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Instance's subtree :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s8 cl rt"> 81.27</td>
+<td class="s9 cl rt"> 94.74</td>
+<td class="s7 cl rt"> 72.97</td>
+<td class="s7 cl rt"> 75.00</td>
+<td class="s8 cl rt"> 82.35</td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Parent : </span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td class="alfsrt">NAME</td></tr><tr>
+<td class="s7 cl rt"> 78.81</td>
+<td class="s9 cl rt"> 95.24</td>
+<td class="s4 cl rt"> 47.87</td>
+<td class="wht cl rt"></td>
+<td class="s9 cl rt"> 93.33</td>
+<td><a href="mod2.html#inst_tag_2" >DUT</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Subtrees :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td colspan=6>no children</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<hr>
+Since this is the module's only instance, the coverage report is the same as for the module.</div>
+<div class="ui-layout-center">
+<div class="ui-layout-center-inner-center">
+<div name='tag_control'>
+<a name="Line"></a>
+Line Coverage for Module : <a href="mod4.html" >control</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="4" width="82">
+<tr><th></th><th>Line No.</th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s9"><td class="lf">TOTAL</td><td></td><td>38</td><td>36</td><td>94.74</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>52</td><td>3</td><td>3</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>68</td><td>4</td><td>4</td><td>100.00</td></tr>
+<tr class="s8"><td class="lf">ALWAYS</td><td>82</td><td>6</td><td>5</td><td>83.33</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>109</td><td>3</td><td>3</td><td>100.00</td></tr>
+<tr class="s6"><td class="lf">ALWAYS</td><td>123</td><td>3</td><td>2</td><td>66.67</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>146</td><td>19</td><td>19</td><td>100.00</td></tr>
+</table>
+<pre class="code"><br clear=all>
+51                          begin
+52         1/1                  if(!rst)
+53         1/1                      current_state &lt;= FETCH;
+54                              else
+55         1/1                      current_state &lt;= next_state;
+56                          end
+57                      
+58                          //-----------------------------------------
+59                          // Instruction register
+60                          //-----------------------------------------
+61                      
+62                          //-----------------------------------------
+63                          // Result valid tracking
+64                          //-----------------------------------------
+65                      
+66                          always_ff @(posedge clk or negedge rst)
+67                          begin
+68         1/1                  if(!rst)
+69         1/1                      result_valid &lt;= 1'b0;
+70                      
+71         1/1                  else if(current_state == EXECUTE)
+72         1/1                      result_valid &lt;= 1'b1;
+                        MISSING_ELSE
+73                          end
+74                      
+75                          //-----------------------------------------
+76                          // Next-state logic
+77                          //-----------------------------------------
+78                      
+79                          always_comb
+80                          begin
+81                      
+82         1/1                  next_state = current_state;
+83                      
+84         1/1                  case(current_state)
+85                      
+86                                  FETCH:
+87         1/1                          next_state = LOAD;
+88                      
+89                                  LOAD:
+90         1/1                          next_state = EXECUTE;
+91                      
+92                                  EXECUTE:
+93         1/1                          next_state = FETCH;
+94                      
+95                                  default:
+96         <font color = "red">0/1     ==>                  next_state = FETCH;</font>
+97                      
+98                              endcase
+99                      
+100                         end
+101                     
+102                         //-----------------------------------------
+103                         // Decode instruction
+104                         //-----------------------------------------
+105                     
+106                         always_comb
+107                         begin
+108                     
+109        1/1                  in_select_a = cmd_in[6:5];
+110        1/1                  in_select_b = cmd_in[4:3];
+111                     
+112        1/1                  opcode = {1'b0, cmd_in[2:0]};
+113                     
+114                         end
+115                     
+116                         //-----------------------------------------
+117                         // Invalid feedback detection
+118                         //-----------------------------------------
+119                     
+120                         always_comb
+121                         begin
+122                     
+123        1/1                  nvalid_data = 1'b0;
+124                     
+125        1/1                  if(
+126                                 ((in_select_a == 2'b11) ||
+127                                  (in_select_b == 2'b11))
+128                                  &amp;&amp;
+129                                  !result_valid
+130                               )
+131        <font color = "red">0/1     ==>              nvalid_data = 1'b1;</font>
+                        MISSING_ELSE
+132                     
+133                         end
+134                     
+135                         //-----------------------------------------
+136                         // Output logic
+137                         //-----------------------------------------
+138                     
+139                         always_comb
+140                         begin
+141                     
+142                             //---------------------------------
+143                             // Defaults
+144                             //---------------------------------
+145                     
+146        1/1                  aluin_reg_en  = 1'b0;
+147        1/1                  data_cmd_reg_en = 1'b0;
+148        1/1                  memoryWrite   = 1'b0;
+149        1/1                  memoryRead    = 1'b0;
+150        1/1                  selmux2       = 1'b0;
+151        1/1                  cpu_rdy       = 1'b0;
+152        1/1                  out_error_reg_en = 1'b0;
+153                     
+154        1/1                  case(current_state)
+155                     
+156                                 //---------------------------------
+157                                 // FETCH
+158                                 //---------------------------------
+159                     
+160                                 FETCH:
+161                                 begin
+162                     
+163        1/1                          cpu_rdy       = 1'b1;
+164                     
+165                                     // Capture next instruction
+166        1/1                          data_cmd_reg_en = 1'b1;
+167        1/1                          memoryWrite = 1'b0; // STORE writes during EXECUTE, no durante FETCH
+168                                     // STORE writes during FETCH
+169        1/1                          if(cmd_in[2:0] == 3'b110)
+170        1/1                              memoryWrite = 1'b1;
+                        MISSING_ELSE
+171                     
+172                                 end
+173                     
+174                                 //---------------------------------
+175                                 // LOAD
+176                                 //---------------------------------
+177                     
+178                                 LOAD:
+179                                 begin
+180                     
+181        1/1                          aluin_reg_en = 1'b1;
+182                     
+183                                 end
+184                     
+185                                 //---------------------------------
+186                                 // EXECUTE
+187                                 //---------------------------------
+188                     
+189                                 EXECUTE:
+190                                 begin
+191        1/1                          out_error_reg_en = 1'b1; // NADA MAS CHECAR SI ESTA leyendo la memoria dependiendo de la intrucccion si no voltearlo
+192                                    // aluout_error_reg_en = 1'b1;
+193        1/1                         memoryRead = 1'b0;
+194                     
+195                                     // LOAD instruction
+196        1/1                          if(cmd_in[2:0] == 3'b101)
+197                                     begin
+198        1/1                              memoryRead = 1'b1;
+199        1/1                              selmux2    = 1'b1;
+200                                     end
+                        MISSING_ELSE
+201                     
+202                                 end
+                   <font color = "red">==>  MISSING_DEFAULT</font>
+</pre>
+<hr>
+<a name="Toggle"></a>
+Toggle Coverage for Module : <a href="mod4.html" >control</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s7">
+<td>Totals</td>
+<td class="rt">18</td>
+<td class="rt">13</td>
+<td class="rt">72.22 </td>
+</tr><tr class="s7">
+<td>Total Bits</td>
+<td class="rt">74</td>
+<td class="rt">54</td>
+<td class="rt">72.97 </td>
+</tr><tr class="s7">
+<td nowrap>Total Bits 0->1</td>
+<td class="rt">37</td>
+<td class="rt">28</td>
+<td class="rt">75.68 </td>
+</tr><tr class="s7">
+<td nowrap>Total Bits 1->0</td>
+<td class="rt">37</td>
+<td class="rt">26</td>
+<td class="rt">70.27 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s7">
+<td>Ports</td>
+<td class="rt">14</td>
+<td class="rt">11</td>
+<td class="rt">78.57 </td>
+</tr><tr class="s9">
+<td>Port Bits</td>
+<td class="rt">50</td>
+<td class="rt">45</td>
+<td class="rt">90.00 </td>
+</tr><tr class="s9">
+<td nowrap>Port Bits 0->1</td>
+<td class="rt">25</td>
+<td class="rt">23</td>
+<td class="rt">92.00 </td>
+</tr><tr class="s8">
+<td nowrap>Port Bits 1->0</td>
+<td class="rt">25</td>
+<td class="rt">22</td>
+<td class="rt">88.00 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s5">
+<td>Signals</td>
+<td class="rt">4</td>
+<td class="rt">2</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s3">
+<td>Signal Bits</td>
+<td class="rt">24</td>
+<td class="rt">9</td>
+<td class="rt">37.50 </td>
+</tr><tr class="s4">
+<td nowrap>Signal Bits 0->1</td>
+<td class="rt">12</td>
+<td class="rt">5</td>
+<td class="rt">41.67 </td>
+</tr><tr class="s3">
+<td nowrap>Signal Bits 1->0</td>
+<td class="rt">12</td>
+<td class="rt">4</td>
+<td class="rt">33.33 </td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Port Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td><td class="alfsrt">Direction</td></tr><tr>
+<td>clk</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>rst</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>cmd_in[6:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>aluin_reg_en</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>data_cmd_reg_en</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>memoryWrite</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>memoryRead</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>selmux2</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>cpu_rdy</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>out_error_reg_en</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>nvalid_data</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>in_select_a[1:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>in_select_b[1:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>opcode[2:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>opcode[3]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Signal Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td></tr><tr>
+<td>current_state[1:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>next_state[1:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>cmd_reg[6:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>result_valid</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr></table><br clear=all>
+<hr>
+<a name="FSM"></a>
+FSM Coverage for Module : <a href="mod4.html" >control</a><br clear=all>
+<table align=left class="noborder">
+<caption><b>Summary for FSM :: current_state</b></caption>
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th><th nowrap width=200></th></tr><tr class="wht">
+<td>States</td>
+<td class="rt">3</td>
+<td class="rt">3</td>
+<td class="rt">100.00</td>
+<td>(Not included in score)</td>
+</tr><tr class="s7">
+<td>Transitions</td>
+<td class="rt">4</td>
+<td class="rt">3</td>
+<td class="rt">75.00 </td>
+<td></td>
+</tr><tr class="wht">
+<td>Sequences</td>
+<td class="rt">0</td>
+<td class="rt">0</td>
+<td></td>
+<td></td>
+</tr></table><br clear=all>
+<b>State, Transition and Sequence Details for FSM :: current_state</b><hr>
+<table align=left class="sortable noborder">
+<tr class="sortablehead">
+<td class="alfsrt">states</td><td>Line No.</td><td class="alfsrt">Covered</td></tr><tr class="uGreen">
+<td nowrap>EXECUTE</td>
+<td class="rt">90</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td nowrap>FETCH</td>
+<td class="rt">53</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td nowrap>LOAD</td>
+<td class="rt">87</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<br clear=all>
+<table align=left class="sortable noborder">
+<tr class="sortablehead">
+<td class="alfsrt">transitions</td><td>Line No.</td><td class="alfsrt">Covered</td></tr><tr class="uGreen">
+<td nowrap>EXECUTE->FETCH</td>
+<td class="rt">53</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td nowrap>FETCH->LOAD</td>
+<td class="rt">87</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td nowrap>LOAD->EXECUTE</td>
+<td class="rt">90</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td nowrap>LOAD->FETCH</td>
+<td class="rt">53</td>
+<td>Not&nbsp;Covered</td>
+</tr></table><br clear=all>
+<br clear=all>
+<hr>
+<a name="Branch"></a>
+Branch Coverage for Module : <a href="mod4.html" >control</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Line No.</th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s8">
+<td>Branches</td>
+<td></td>
+<td class="rt">17</td>
+<td class="rt">14</td>
+<td class="rt">82.35 </td>
+</tr><tr class="s10">
+<td>IF</td>
+<td class="rt">52</td>
+<td class="rt">2</td>
+<td class="rt">2</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td>IF</td>
+<td class="rt">68</td>
+<td class="rt">3</td>
+<td class="rt">3</td>
+<td class="rt">100.00</td>
+</tr><tr class="s7">
+<td>CASE</td>
+<td class="rt">84</td>
+<td class="rt">4</td>
+<td class="rt">3</td>
+<td class="rt">75.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">125</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s8">
+<td>CASE</td>
+<td class="rt">154</td>
+<td class="rt">6</td>
+<td class="rt">5</td>
+<td class="rt">83.33 </td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+52                 if(!rst)
+                   <font color = "green">-1-</font>  
+53                     current_state <= FETCH;
+           <font color = "green">            ==></font>
+54                 else
+55                     current_state <= next_state;
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+68                 if(!rst)
+                   <font color = "green">-1-</font>  
+69                     result_valid <= 1'b0;
+           <font color = "green">            ==></font>
+70         
+71                 else if(current_state == EXECUTE)
+                        <font color = "green">-2-</font>  
+72                     result_valid <= 1'b1;
+           <font color = "green">            ==></font>
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+84                 case(current_state)
+                   <font color = "red">-1-</font>  
+85         
+86                     FETCH:
+87                         next_state = LOAD;
+           <font color = "green">                ==></font>
+88         
+89                     LOAD:
+90                         next_state = EXECUTE;
+           <font color = "green">                ==></font>
+91         
+92                     EXECUTE:
+93                         next_state = FETCH;
+           <font color = "green">                ==></font>
+94         
+95                     default:
+96                         next_state = FETCH;
+           <font color = "red">                ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>FETCH </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>LOAD </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>EXECUTE </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>default</td>
+<td>Not Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+125                if(
+                   <font color = "red">-1-</font>  
+126                    ((in_select_a == 2'b11) ||
+127                     (in_select_b == 2'b11))
+128                     &&
+129                     !result_valid
+130                  )
+131                    nvalid_data = 1'b1;
+           <font color = "red">            ==></font>
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+154                case(current_state)
+                   <font color = "red">-1-</font>  
+155        
+156                    //---------------------------------
+157                    // FETCH
+158                    //---------------------------------
+159        
+160                    FETCH:
+161                    begin
+162        
+163                        cpu_rdy       = 1'b1;
+164        
+165                        // Capture next instruction
+166                        data_cmd_reg_en = 1'b1;
+167                        memoryWrite = 1'b0; // STORE writes during EXECUTE, no durante FETCH
+168                        // STORE writes during FETCH
+169                        if(cmd_in[2:0] == 3'b110)
+                           <font color = "green">-2-</font>  
+170                            memoryWrite = 1'b1;
+           <font color = "green">                    ==></font>
+                               MISSING_ELSE
+           <font color = "green">                    ==></font>
+171        
+172                    end
+173        
+174                    //---------------------------------
+175                    // LOAD
+176                    //---------------------------------
+177        
+178                    LOAD:
+179                    begin
+180        
+181                        aluin_reg_en = 1'b1;
+           <font color = "green">                ==></font>
+182        
+183                    end
+184        
+185                    //---------------------------------
+186                    // EXECUTE
+187                    //---------------------------------
+188        
+189                    EXECUTE:
+190                    begin
+191                        out_error_reg_en = 1'b1; // NADA MAS CHECAR SI ESTA leyendo la memoria dependiendo de la intrucccion si no voltearlo
+192                       // aluout_error_reg_en = 1'b1;
+193                       memoryRead = 1'b0;
+194        
+195                        // LOAD instruction
+196                        if(cmd_in[2:0] == 3'b101)
+                           <font color = "green">-3-</font>  
+197                        begin
+198                            memoryRead = 1'b1;
+           <font color = "green">                    ==></font>
+199                            selmux2    = 1'b1;
+200                        end
+                           MISSING_ELSE
+           <font color = "green">                ==></font>
+201        
+202                    end
+                       MISSING_DEFAULT
+           <font color = "red">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>-3-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>FETCH </td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>FETCH </td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>LOAD </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>EXECUTE </td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>EXECUTE </td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>MISSING_DEFAULT</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<div class="ui-layout-center-inner-north">
+<div id="center-bread-crumb" class="breadCrumb module urg-margin-bottom">
+  <ul name="inst_tag_7">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#FSM">FSM</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+  <ul name="tag_control">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#FSM">FSM</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+</div>
+</div>
+</div>
+<div class="ui-layout-south">
+<table align=center><tr><td class="s0 cl">0%</td>
+<td class="s1 cl">10%</td>
+<td class="s2 cl">20%</td>
+<td class="s3 cl">30%</td>
+<td class="s4 cl">40%</td>
+<td class="s5 cl">50%</td>
+<td class="s6 cl">60%</td>
+<td class="s7 cl">70%</td>
+<td class="s8 cl">80%</td>
+<td class="s9 cl">90%</td>
+<td class="s10 cl">100%</td></tr></table></div>
+</body>
+</html>

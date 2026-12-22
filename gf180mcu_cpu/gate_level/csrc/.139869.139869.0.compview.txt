@@ -1,0 +1,11 @@
+{"vcs1":{"timestamp_begin":1781253982.786221819, "rt":3.95, "ut":3.95, "st":0.53}}
+{"vcselab":{"timestamp_begin":1781253986.927508119, "rt":1.12, "ut":0.96, "st":0.05}}
+{"link":{"timestamp_begin":1781253988.174902383, "rt":0.59, "ut":0.37, "st":0.26}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1781253981.912967017}
+{"VCS_COMP_START_TIME": 1781253981.912967017}
+{"VCS_COMP_END_TIME": 1781253990.340549968}
+{"elabcom":{"timestamp_begin":1781253983.676221516,"rt":0.25, "ut":0.34, "st":0.09}}
+{"VCS_USER_OPTIONS": "-full64 -debug_access+all -kdb -sverilog gls_cpu_tb.sv /home/share/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/verilog/gf180mcu_fd_sc_mcu7t5v0.v /home/share/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/verilog/primitives.v ../synthesis/outputs/mapped_cpu_gf180mcu.v -R"}
+{"kdb": {"elabcom_name":"<Kdbresolver>", "log_dir":"simv.daidir/kdbresolverLog"}}
+{"vcs1": {"peak_mem": 459156}}
+{"vcselab": {"peak_mem": 205252}}

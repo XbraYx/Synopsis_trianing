@@ -1,0 +1,21 @@
+-- DesignWare map file
+dware: /opt/Synopsys/vc_formal/X-2025.06-SP1-1/packages/DW/linux64/packages/dware/lib
+gtech: /opt/Synopsys/vc_formal/X-2025.06-SP1-1/packages/DW/linux64/packages/dw/gtech/lib
+dw01: /opt/Synopsys/vc_formal/X-2025.06-SP1-1/packages/DW/linux64/packages/dw/dw01/lib
+dw02: /opt/Synopsys/vc_formal/X-2025.06-SP1-1/packages/DW/linux64/packages/dw/dw02/lib
+dw03: /opt/Synopsys/vc_formal/X-2025.06-SP1-1/packages/DW/linux64/packages/dw/dw03/lib
+dw04: /opt/Synopsys/vc_formal/X-2025.06-SP1-1/packages/DW/linux64/packages/dw/dw04/lib
+dw05: /opt/Synopsys/vc_formal/X-2025.06-SP1-1/packages/DW/linux64/packages/dw/dw05/lib
+dw06: /opt/Synopsys/vc_formal/X-2025.06-SP1-1/packages/DW/linux64/packages/dw/dw06/lib
+
+
+-- default WORK mapping
+WORK > DEFAULT
+TIMEBASE = PS
+
+DISAMBIG_CONCAT=TRUE
+
+OVERWRITE_PREDECLARATION_IN_LIB=TRUE
+
+DEFAULT : /home/temporal11/digitalDesign/sky130_prueba/fv/fpv/vcst_rtdb/.internal/design/worklib
+

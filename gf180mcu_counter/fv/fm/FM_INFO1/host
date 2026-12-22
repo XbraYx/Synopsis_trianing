@@ -1,0 +1,8 @@
+System name = Linux
+Host name   = pc-064-243.cic.ipn.mx
+Process     = 1723037
+Release     = 5.14.0-687.12.1.el9_8.x86_64
+Version     = #1 SMP PREEMPT_DYNAMIC Mon May 25 06:29:57 EDT 2026
+Machine     = x86_64
+Domain name = (none)
+Page size   = 4096 bytes

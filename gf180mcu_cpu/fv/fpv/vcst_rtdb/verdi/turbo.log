@@ -1,0 +1,4 @@
+Command Line: /opt/Synopsys/vc_formal/X-2025.06-SP1-1/verdi/platform/LINUXAMD64/bin/Novas -nologo -logdir /home/temporal11/digitalDesign/gf180mcu_cpu/fv/fpv/vcst_rtdb/verdi -serverPort 14185 -tkName VCST -play /opt/Synopsys/vc_formal/X-2025.06-SP1-1/auxx/monet/tcl/verdi_vcst.tcl  -lca
+uname(Linux pc-064-243.cic.ipn.mx 5.14.0-687.12.1.el9_8.x86_64 #1 SMP PREEMPT_DYNAMIC Mon May 25 06:29:57 EDT 2026 x86_64)
+KdbImportParallelMixAllLib time 0.020461 0.003252 0.009051 delta 42057728 42057728 total 1406644224 1406644224
+au time 197.739049 6.605133 0.961109 delta 1294135296 1294135296 total 2187001856 2187001856

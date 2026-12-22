@@ -1,0 +1,10 @@
+Directory = /home/temporal11/digitalDesign/gf180mcu_cpu/gate_level
+Total     = 2035 GB
+Available = 1768 GB
+Used      = 267 GB (14%)
+
+Directory = /tmp
+Total     = 1536 GB
+Available = 557 GB
+Used      = 979 GB (64%)
+

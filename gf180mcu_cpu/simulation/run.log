@@ -1,0 +1,91 @@
+Command: /home/temporal11/digitalDesign/gf180mcu_cpu/simulation/./simv -cm fsm+line+tgl+branch -l run.log
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06-SP1-1_Full64; Runtime version X-2025.06-SP1-1_Full64;  Jun 11 17:17 2026
+*Verdi* Loading libsscore_vcs202506.so
+FSDB Dumper for VCS, Release Verdi_X-2025.06-SP1-1, Linux x86_64/64bit, 10/09/2025
+(C) 1996 - 2025 by Synopsys, Inc.
+*Verdi* FSDB WARNING: The FSDB file already exists. Overwriting the FSDB file may crash the programs that are using this file.
+*Verdi* : Create FSDB file 'cpu.fsdb'
+*Verdi* : Begin traversing the scope (cpu_tb), layer (0).
+*Verdi* : End of traversing.
+[5000] cmd=0000000 d1=0 d2=0 d3=0 dh=0 dl=0 ready=1 zero=0 error=0
+[15000] cmd=0000000 d1=0 d2=0 d3=0 dh=0 dl=0 ready=1 zero=0 error=0
+[25000] cmd=0001000 d1=4 d2=7 d3=0 dh=0 dl=0 ready=1 zero=0 error=0
+[35000] cmd=0001000 d1=4 d2=7 d3=0 dh=0 dl=0 ready=0 zero=0 error=0
+[45000] cmd=0001000 d1=4 d2=7 d3=0 dh=0 dl=0 ready=0 zero=0 error=0
+
+ADD RESULT
+dout_high = 0
+dout_low  = 0
+[55000] cmd=1011010 d1=4 d2=7 d3=2 dh=0 dl=11 ready=1 zero=0 error=0
+[65000] cmd=1011010 d1=4 d2=7 d3=2 dh=0 dl=11 ready=0 zero=0 error=0
+[75000] cmd=1011010 d1=4 d2=7 d3=2 dh=0 dl=11 ready=0 zero=0 error=0
+
+MUL RESULT
+dout_high = 0
+dout_low  = 11
+[85000] cmd=0000100 d1=4 d2=7 d3=2 dh=0 dl=22 ready=1 zero=0 error=0
+[95000] cmd=0000100 d1=4 d2=7 d3=2 dh=0 dl=22 ready=0 zero=0 error=0
+[105000] cmd=0000100 d1=4 d2=7 d3=2 dh=0 dl=22 ready=0 zero=0 error=0
+
+NOP RESULT
+dout_high = 0
+dout_low  = 22
+[115000] cmd=0110001 d1=4 d2=7 d3=2 dh=0 dl=0 ready=1 zero=1 error=0
+[125000] cmd=0110001 d1=4 d2=7 d3=2 dh=0 dl=0 ready=0 zero=1 error=0
+[135000] cmd=0110001 d1=4 d2=7 d3=2 dh=0 dl=0 ready=0 zero=1 error=0
+
+SUB RESULT
+dout_high = 0
+dout_low  = 0
+[145000] cmd=0001011 d1=15 d2=5 d3=0 dh=0 dl=5 ready=1 zero=0 error=0
+[155000] cmd=0001011 d1=15 d2=5 d3=0 dh=0 dl=5 ready=0 zero=0 error=0
+[165000] cmd=0001011 d1=15 d2=5 d3=0 dh=0 dl=5 ready=0 zero=0 error=0
+
+DIV RESULT
+dout_high = 0
+dout_low  = 5
+[175000] cmd=0010011 d1=15 d2=5 d3=0 dh=0 dl=3 ready=1 zero=0 error=0
+[185000] cmd=0010011 d1=15 d2=5 d3=0 dh=0 dl=3 ready=0 zero=0 error=0
+[195000] cmd=0010011 d1=15 d2=5 d3=0 dh=0 dl=3 ready=0 zero=0 error=0
+
+DIV RESULT
+dout_high = 0
+dout_low  = 3
+error     = 0
+zero      = 0
+[205000] cmd=0010110 d1=15 d2=5 d3=0 dh=0 dl=0 ready=1 zero=1 error=1
+[215000] cmd=0010110 d1=15 d2=5 d3=0 dh=0 dl=0 ready=0 zero=1 error=1
+[225000] cmd=0010110 d1=15 d2=5 d3=0 dh=0 dl=0 ready=0 zero=1 error=1
+
+STORE RESULT
+dout_high = 0
+dout_low  = 0
+memory write should occur herex
+memory value at address x = x
+
+LOAD RESULT
+dout_high = 0
+dout_low  = 0
+memory read should occur herex
+memory output at address x = x
+[235000] cmd=0100101 d1=15 d2=5 d3=0 dh=0 dl=15 ready=1 zero=0 error=0
+[245000] cmd=0100101 d1=15 d2=5 d3=0 dh=0 dl=15 ready=0 zero=0 error=0
+[255000] cmd=0100101 d1=15 d2=5 d3=0 dh=0 dl=15 ready=0 zero=0 error=0
+[265000] cmd=0100101 d1=15 d2=5 d3=0 dh=0 dl=15 ready=1 zero=1 error=0
+[275000] cmd=0100101 d1=15 d2=5 d3=0 dh=0 dl=15 ready=0 zero=1 error=0
+[285000] cmd=0100101 d1=15 d2=5 d3=0 dh=0 dl=15 ready=0 zero=1 error=0
+[295000] cmd=0100101 d1=15 d2=5 d3=0 dh=0 dl=15 ready=1 zero=1 error=0
+[305000] cmd=0100101 d1=15 d2=5 d3=0 dh=0 dl=15 ready=0 zero=1 error=0
+[315000] cmd=0100101 d1=15 d2=5 d3=0 dh=0 dl=15 ready=0 zero=1 error=0
+$finish called from file "cpu_tb.sv", line 230.
+$finish at simulation time               325000
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, FSM, branch, tgl was monitored
+---------------------------------------------------------------------------
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 325000 ps
+CPU Time:      0.320 seconds;       Data structure size:   0.0Mb
+Thu Jun 11 17:17:04 2026

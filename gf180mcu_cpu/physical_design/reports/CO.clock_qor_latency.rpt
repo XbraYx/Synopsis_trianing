@@ -1,0 +1,69 @@
+Warning: Use -per_clock_root option along with -type latency option to split the reporting of a clock to per clock root, so that the clock trees associated with different root pins are reported separately
+ Info: Initializing timer in CLOCK_SYN_REPORT_MODE
+Information: The value of option cts.compile.enable_cell_relocation has been overridden to "leaf_only" to support latency-driven placement. (CTS-973)
+****************************************
+Report : clock qor
+        -type latency
+Design : cpu_WIDTH8_MEM_DEPTH256
+Version: X-2025.06-SP2
+Date   : Fri Jun 12 02:01:38 2026
+****************************************
+
+Attributes
+===========
+M Master Clock
+G Generated Clock
+& Internal Generated Clock
+U User Defined Skew Group
+D Default Skew Group
+* Generated Clock Balanced Separately
+
+==============================================
+==== Latency Reporting for Corner typical ====
+==============================================
+
+============================================== Summary Table for Corner typical ==============================================
+Clock /                               Attrs     Sinks    Target    Global    Target       Max       Min    Median   Latency
+Skew Group                                                 Skew      Skew   Latency   Latency   Latency   Latency   Std Dev
+------------------------------------------------------------------------------------------------------------------------------
+### Mode: functional, Scenario: functional_typical
+clk                                     M,D      2092     15.00      2.41        --      5.95      3.54      5.59      0.63
+------------------------------------------------------------------------------------------------------------------------------
+All Clocks                                       2092        --      2.41        --      5.95      3.54        --        --
+
+
+  & = Offset derived from max_clock_tree_path / min_clock_tree_path
+  r = latency reported is for a rising edge triggered event at the sink
+  f = latency reported is for a falling edge triggered event at the sink
+
+
+Showing 5 largest and 5 smallest datapoints per clock / skew group (L=largest, S=smallest)
+========================================== Details Table for Corner typical ==========================================
+Clock /                                Sink                             Launch     Capture        Late       Early
+Skew Group                             Name                            Latency     Latency      Offset      Offset
+----------------------------------------------------------------------------------------------------------------------
+### Mode: functional, Scenario: functional_typical
+clk
+                                   L   memory_inst/mem_reg[159][7]/CLK
+                                                                          5.95 r      5.95 r        --          --
+                                   L   memory_inst/mem_reg[143][2]/CLK
+                                                                          5.95 r      5.95 r        --          --
+                                   L   memory_inst/mem_reg[147][2]/CLK
+                                                                          5.95 r      5.95 r        --          --
+                                   L   memory_inst/mem_reg[155][2]/CLK
+                                                                          5.95 r      5.95 r        --          --
+                                   L   memory_inst/mem_reg[139][6]/CLK
+                                                                          5.95 r      5.95 r        --          --
+                                   S   memory_inst/mem_reg[183][1]/CLK
+                                                                          3.54 r      3.54 r        --          --
+                                   S   memory_inst/mem_reg[191][1]/CLK
+                                                                          3.54 r      3.54 r        --          --
+                                   S   memory_inst/mem_reg[191][7]/CLK
+                                                                          3.54 r      3.54 r        --          --
+                                   S   memory_inst/mem_reg[187][7]/CLK
+                                                                          3.54 r      3.54 r        --          --
+                                   S   memory_inst/mem_reg[183][3]/CLK
+                                                                          3.54 r      3.54 r        --          --
+
+
+1

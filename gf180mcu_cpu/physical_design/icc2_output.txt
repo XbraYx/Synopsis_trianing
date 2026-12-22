@@ -1,0 +1,49 @@
+ 
+                              IC Compiler II (TM)
+
+                Version X-2025.06-SP2 for linux64 - Oct 15, 2025
+                           Base build date 9/22/2025
+
+                    Copyright (c) 1988 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Information: Term was not able to be set up using xterm-256color . Using "xterm" by default instead. (CLE-10)
+icc2_shell> open_block {/home/temporal11/digitalDesign/gf180mcu_cpu/physical_design/lib_icc2:route_done.design}
+Error: 'open_block' failed. Block 'lib_icc2:route_done.design' is being edited by process 149049 temporal11@pc-064-243.cic.i. (NDM-029)
+icc2_shell> open_block {/home/temporal11/digitalDesign/gf180mcu_cpu/physical_design/lib_icc2:route_done.design}
+Error: 'open_block' failed. Block 'lib_icc2:route_done.design' is being edited by process 149049 temporal11@pc-064-243.cic.i. (NDM-029)
+icc2_shell> open_block {/home/temporal11/digitalDesign/gf180mcu_cpu/physical_design/lib_icc2:placement_done.design}
+Information: User units loaded from library 'gf180mcu_fd_sc_mcu7t5v0' (LNK-040)
+Opening block 'lib_icc2:placement_done.design' in edit mode
+icc2_shell> link_block
+Using libraries: lib_icc2 gf180mcu_fd_sc_mcu7t5v0 gf180mcu_fd_io_1P5M_1TM
+Warning: In library lib_icc2, no block views exist for block cpu_WIDTH8_MEM_DEPTH256. (LNK-064)
+Visiting block lib_icc2:placement_done.design
+Design 'cpu_WIDTH8_MEM_DEPTH256' was successfully linked.
+1
+icc2_shell> open_block {/home/temporal11/digitalDesign/gf180mcu_cpu/physical_design/lib_icc2:finish_done.design}
+Error: 'open_block' failed. Block 'lib_icc2:finish_done.design' is being edited by process 149049 temporal11@pc-064-243.cic.i. (NDM-029)
+icc2_shell> open_block {/home/temporal11/digitalDesign/gf180mcu_cpu/physical_design/lib_icc2:auto__DRt.design}
+Opening block 'lib_icc2:auto__DRt.design' in edit mode
+icc2_shell> link_block
+Using libraries: lib_icc2 gf180mcu_fd_sc_mcu7t5v0 gf180mcu_fd_io_1P5M_1TM
+Warning: In library lib_icc2, no block views exist for block cpu_WIDTH8_MEM_DEPTH256. (LNK-064)
+Visiting block lib_icc2:auto__DRt.design
+Design 'cpu_WIDTH8_MEM_DEPTH256' was successfully linked.
+1
+icc2_shell> set_working_design_stack lib_icc2:placement_done.design
+icc2_shell> set_working_design_stack lib_icc2:auto__DRt.design
+icc2_shell> 

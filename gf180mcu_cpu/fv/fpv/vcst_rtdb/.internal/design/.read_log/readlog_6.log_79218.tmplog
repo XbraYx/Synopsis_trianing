@@ -1,0 +1,120 @@
+BEGIN_VIOLATION
+RULE_NAME:TFIPC
+FILE_NAME:fpv_properties_tb.sv
+LINE_NUMBER:255
+VCS_SEVERITY:Warning
+MESSAGE:cpu, &quot;fv_cpu fv_cpu_inst( .clk (clk),  .rst (rst),  .cpu_rdy (cpu_rdy),  .zero (zero),  .error (error),  .memoryRead (memoryRead),  .memoryWrite (memoryWrite),  .opcode (opcode),  .out_error_reg_en (out_error_reg_en),  .aluin_reg_en (aluin_reg_en),  .alu_result (alu_result),  .operand_a (operand_a),  .operand_b (operand_b),  .output_reg_q (output_reg_q),  .din_1 (din_1),  .dout_low (dout_low),  .dout_high (dout_high),  .selmux2 (selmux2));&quot;VCST_RETThe above instance has fewer port connections than the module definition.VCST_RETPlease use &apos;+lint=TFIPC-L&apos; to print out detailed information of unconnected VCST_RETports.
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SIOB
+FILE_NAME:/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv
+LINE_NUMBER:280
+VCS_SEVERITY:Warning
+MESSAGE:&quot;output_reg_q[((2 * WIDTH) - 1):WIDTH]&quot;VCST_RETThe select index is out of declared bounds : [7:0].VCST_RETIn module : cpu.
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:PCWM-W
+FILE_NAME:/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv
+LINE_NUMBER:74
+VCS_SEVERITY:Warning
+MESSAGE:&quot;control control( .clk (clk),  .rst (rst),  .cmd_in (cmd_reg_q),  .cpu_rdy (cpu_rdy),  .data_cmd_reg_en (data_cmd_reg_en),  .aluin_reg_en (aluin_reg_en),  .out_error_reg_en (out_error_reg_en),  .memoryRead (memoryRead),  .memoryWrite (memoryWrite),  .selmux2 (selmux2),  .nvalid_data (nvalid_data),  .in_select_a (in_select_a),  .in_select_b (in_select_b),  .opcode (opcode));&quot;VCST_RETThe following 3-bit expression is connected to 4-bit port &quot;opcode&quot; of moduleVCST_RET&quot;control&quot;, instance &quot;control&quot;.VCST_RETExpression: opcodeVCST_RETInstantiated module defined at: VCST_RET&quot;/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/control.sv&quot;, 1VCST_RETUse +lint=PCWM for more details.
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:PCWM-W
+FILE_NAME:/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv
+LINE_NUMBER:149
+VCS_SEVERITY:Warning
+MESSAGE:&quot;reg_en #(WIDTH) reg_a( .clk (clk),  .rst (rst),  .en (aluin_reg_en),  .d (mux_a_out),  .q (operand_a));&quot;VCST_RETThe following 1-bit expression is connected to 8-bit port &quot;q&quot; of module VCST_RET&quot;reg_en&quot;, instance &quot;reg_a&quot;.VCST_RETExpression: operand_aVCST_RETInstantiated module defined at: VCST_RET&quot;/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/reg_en.sv&quot;, 1VCST_RETUse +lint=PCWM for more details.
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:PCWM-W
+FILE_NAME:/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv
+LINE_NUMBER:165
+VCS_SEVERITY:Warning
+MESSAGE:&quot;reg_en #(WIDTH) reg_b( .clk (clk),  .rst (rst),  .en (aluin_reg_en),  .d (mux_b_out),  .q (operand_b));&quot;VCST_RETThe following 1-bit expression is connected to 8-bit port &quot;q&quot; of module VCST_RET&quot;reg_en&quot;, instance &quot;reg_b&quot;.VCST_RETExpression: operand_bVCST_RETInstantiated module defined at: VCST_RET&quot;/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/reg_en.sv&quot;, 1VCST_RETUse +lint=PCWM for more details.
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:PCWM-W
+FILE_NAME:/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv
+LINE_NUMBER:185
+VCS_SEVERITY:Warning
+MESSAGE:&quot;ALU #(WIDTH) alu_inst( .operand_a (operand_a),  .operand_b (operand_b),  .opcode (opcode),  .nvalid_data (nvalid_data),  .result (alu_result),  .zero (alu_zero),  .error (alu_error),  .invalid_data (invalid_data));&quot;VCST_RETThe following 1-bit expression is connected to 8-bit port &quot;operand_a&quot; of VCST_RETmodule &quot;ALU&quot;, instance &quot;alu_inst&quot;.VCST_RETExpression: operand_aVCST_RETInstantiated module defined at: VCST_RET&quot;/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/ALU.sv&quot;, 1VCST_RETUse +lint=PCWM for more details.
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:PCWM-W
+FILE_NAME:/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv
+LINE_NUMBER:185
+VCS_SEVERITY:Warning
+MESSAGE:&quot;ALU #(WIDTH) alu_inst( .operand_a (operand_a),  .operand_b (operand_b),  .opcode (opcode),  .nvalid_data (nvalid_data),  .result (alu_result),  .zero (alu_zero),  .error (alu_error),  .invalid_data (invalid_data));&quot;VCST_RETThe following 1-bit expression is connected to 8-bit port &quot;operand_b&quot; of VCST_RETmodule &quot;ALU&quot;, instance &quot;alu_inst&quot;.VCST_RETExpression: operand_bVCST_RETInstantiated module defined at: VCST_RET&quot;/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/ALU.sv&quot;, 1VCST_RETUse +lint=PCWM for more details.
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:PCWM-W
+FILE_NAME:/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv
+LINE_NUMBER:185
+VCS_SEVERITY:Warning
+MESSAGE:&quot;ALU #(WIDTH) alu_inst( .operand_a (operand_a),  .operand_b (operand_b),  .opcode (opcode),  .nvalid_data (nvalid_data),  .result (alu_result),  .zero (alu_zero),  .error (alu_error),  .invalid_data (invalid_data));&quot;VCST_RETThe following 1-bit expression is connected to 16-bit port &quot;result&quot; of VCST_RETmodule &quot;ALU&quot;, instance &quot;alu_inst&quot;.VCST_RETExpression: alu_resultVCST_RETInstantiated module defined at: VCST_RET&quot;/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/ALU.sv&quot;, 1VCST_RETUse +lint=PCWM for more details.
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:PCWM-W
+FILE_NAME:/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv
+LINE_NUMBER:249
+VCS_SEVERITY:Warning
+MESSAGE:&quot;reg_en #((2 * WIDTH)) output_reg( .clk (clk),  .rst (rst),  .en (out_error_reg_en),  .d (mux2_out),  .q (output_reg_q));&quot;VCST_RETThe following 8-bit expression is connected to 16-bit port &quot;q&quot; of module VCST_RET&quot;reg_en&quot;, instance &quot;output_reg&quot;.VCST_RETExpression: output_reg_qVCST_RETInstantiated module defined at: VCST_RET&quot;/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/reg_en.sv&quot;, 1VCST_RETUse +lint=PCWM for more details.
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:PCWM-W
+FILE_NAME:fpv_properties_tb.sv
+LINE_NUMBER:255
+VCS_SEVERITY:Warning
+MESSAGE:&quot;fv_cpu fv_cpu_inst( .clk (clk),  .rst (rst),  .cpu_rdy (cpu_rdy),  .zero (zero),  .error (error),  .memoryRead (memoryRead),  .memoryWrite (memoryWrite),  .opcode (opcode),  .out_error_reg_en (out_error_reg_en),  .aluin_reg_en (aluin_reg_en),  .alu_result (alu_result),  .operand_a (operand_a),  .operand_b (operand_b),  .output_reg_q (output_reg_q),  .din_1 (din_1),  .dout_low (dout_low),  .dout_high (dout_high),  .selmux2 (selmux2));&quot;VCST_RETThe following 8-bit expression is connected to 1-bit port &quot;din_1&quot; of module VCST_RET&quot;fv_cpu&quot;, instance &quot;fv_cpu_inst&quot;.VCST_RETExpression: din_1VCST_RETInstantiated module defined at: &quot;fpv_properties_tb.sv&quot;, 6VCST_RETUse +lint=PCWM for more details.
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:PCWM-W
+FILE_NAME:fpv_properties_tb.sv
+LINE_NUMBER:255
+VCS_SEVERITY:Warning
+MESSAGE:&quot;fv_cpu fv_cpu_inst( .clk (clk),  .rst (rst),  .cpu_rdy (cpu_rdy),  .zero (zero),  .error (error),  .memoryRead (memoryRead),  .memoryWrite (memoryWrite),  .opcode (opcode),  .out_error_reg_en (out_error_reg_en),  .aluin_reg_en (aluin_reg_en),  .alu_result (alu_result),  .operand_a (operand_a),  .operand_b (operand_b),  .output_reg_q (output_reg_q),  .din_1 (din_1),  .dout_low (dout_low),  .dout_high (dout_high),  .selmux2 (selmux2));&quot;VCST_RETThe following 8-bit expression is connected to 1-bit port &quot;dout_low&quot; of VCST_RETmodule &quot;fv_cpu&quot;, instance &quot;fv_cpu_inst&quot;.VCST_RETExpression: dout_lowVCST_RETInstantiated module defined at: &quot;fpv_properties_tb.sv&quot;, 6VCST_RETUse +lint=PCWM for more details.
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:PCWM-W
+FILE_NAME:fpv_properties_tb.sv
+LINE_NUMBER:255
+VCS_SEVERITY:Warning
+MESSAGE:&quot;fv_cpu fv_cpu_inst( .clk (clk),  .rst (rst),  .cpu_rdy (cpu_rdy),  .zero (zero),  .error (error),  .memoryRead (memoryRead),  .memoryWrite (memoryWrite),  .opcode (opcode),  .out_error_reg_en (out_error_reg_en),  .aluin_reg_en (aluin_reg_en),  .alu_result (alu_result),  .operand_a (operand_a),  .operand_b (operand_b),  .output_reg_q (output_reg_q),  .din_1 (din_1),  .dout_low (dout_low),  .dout_high (dout_high),  .selmux2 (selmux2));&quot;VCST_RETThe following 8-bit expression is connected to 1-bit port &quot;dout_high&quot; of VCST_RETmodule &quot;fv_cpu&quot;, instance &quot;fv_cpu_inst&quot;.VCST_RETExpression: dout_highVCST_RETInstantiated module defined at: &quot;fpv_properties_tb.sv&quot;, 6VCST_RETUse +lint=PCWM for more details.
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SIOB
+FILE_NAME:fpv_properties_tb.sv
+LINE_NUMBER:6
+VCS_SEVERITY:Warning
+MESSAGE:&quot;output_reg_q[((2 * 8) - 1):8]&quot;VCST_RETThe select index is out of declared bounds : [7:0].VCST_RETIn module instance : fv_cpu_inst VCST_RETIn module : fv_cpu.
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SIOB
+FILE_NAME:fpv_properties_tb.sv
+LINE_NUMBER:232
+VCS_SEVERITY:Warning
+MESSAGE:&quot;output_reg_q[((2 * 8) - 1):8]&quot;VCST_RETThe select index is out of declared bounds : [7:0].VCST_RETIn module instance : fv_cpu_inst VCST_RETIn module : fv_cpu.
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SIOB
+FILE_NAME:fpv_properties_tb.sv
+LINE_NUMBER:232
+VCS_SEVERITY:Warning
+MESSAGE:&quot;output_reg_q[((2 * 8) - 1):8]&quot;VCST_RETThe select index is out of declared bounds : [7:0].VCST_RETIn module instance : fv_cpu_inst VCST_RETIn module : fv_cpu.
+END_VIOLATION
+

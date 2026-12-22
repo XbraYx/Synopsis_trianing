@@ -1,0 +1,6 @@
+DEFAULT.cpu#/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/cpu.sv
+DEFAULT.reg_en#/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/reg_en.sv
+DEFAULT.control#/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/control.sv
+DEFAULT.ALU#/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/ALU.sv
+DEFAULT.memory#/home/temporal11/digitalDesign/gf180mcu_cpu/rtl/memory.sv
+DEFAULT.fv_cpu#fpv_properties_tb.sv

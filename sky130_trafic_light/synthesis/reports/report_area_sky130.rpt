@@ -1,0 +1,33 @@
+ 
+****************************************
+Report : area
+Design : prueba
+Version: X-2025.06-SP3
+Date   : Mon Jun  8 11:55:13 2026
+****************************************
+
+Information: Updating design information... (UID-85)
+Library(s) Used:
+
+    gtech (File: /opt/Synopsys/syn/X-2025.06-SP3/libraries/syn/gtech.db)
+
+Number of ports:                          156
+Number of nets:                           324
+Number of cells:                          180
+Number of combinational cells:            127
+Number of sequential cells:                31
+Number of macros/black boxes:               0
+Number of buf/inv:                         27
+Number of references:                      14
+
+Combinational area:                  0.000000
+Buf/Inv area:                        0.000000
+Noncombinational area:               0.000000
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                     0.000000
+Total area:                 undefined
+
+Information: This design contains unmapped logic. (RPT-7)
+1

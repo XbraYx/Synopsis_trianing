@@ -1,0 +1,23 @@
+<Database>
+versionNumber:2
+Name/home/temporal11/digitalDesign/gf180mcu_counter/physical_design/check_design.ems
+Creation TimeWed Jun 10 13:12:31 2026
+Modified TimeWed Jun 10 13:12:31 2026
+Design Namecounter_DATA_WIDTH16
+Library Namelib_icc2
+</Database>
+<RuleCount>
+DFT-0111
+DMM-1046
+</RuleCount>
+<UserDefinedRules>
+</UserDefinedRules>
+<Messages>
+DMM-104Informationmmactionaccept10mmhandlerchange_lib_port_type10mmobjnamelib_port_type_gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__icgtn_1_CLKN10mmtypelib_port_type10objnameCLKN (gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__icgtn_1)10objtypelib_pin10repairedstateaccepted10
+DMM-104Informationmmactionaccept10mmhandlerchange_lib_port_type10mmobjnamelib_port_type_gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__icgtn_2_CLKN10mmtypelib_port_type10objnameCLKN (gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__icgtn_2)10objtypelib_pin10repairedstateaccepted10
+DMM-104Informationmmactionaccept10mmhandlerchange_lib_port_type10mmobjnamelib_port_type_gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__icgtn_4_CLKN10mmtypelib_port_type10objnameCLKN (gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__icgtn_4)10objtypelib_pin10repairedstateaccepted10
+DMM-104Informationmmactionaccept10mmhandlerchange_lib_port_type10mmobjnamelib_port_type_gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__icgtp_1_CLK10mmtypelib_port_type10objnameCLK (gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__icgtp_1)10objtypelib_pin10repairedstateaccepted10
+DMM-104Informationmmactionaccept10mmhandlerchange_lib_port_type10mmobjnamelib_port_type_gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__icgtp_2_CLK10mmtypelib_port_type10objnameCLK (gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__icgtp_2)10objtypelib_pin10repairedstateaccepted10
+DMM-104Informationmmactionaccept10mmhandlerchange_lib_port_type10mmobjnamelib_port_type_gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__icgtp_4_CLK10mmtypelib_port_type10objnameCLK (gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__icgtp_4)10objtypelib_pin10repairedstateaccepted10
+DFT-011Informationreason10
+</Messages>

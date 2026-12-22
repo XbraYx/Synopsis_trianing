@@ -1,0 +1,2189 @@
+===============================================================================
+Module : cpu_tb
+===============================================================================
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 63.78 100.00  27.56 --     --     
+
+Source File(s) : 
+
+/home/temporal11/digitalDesign/gf180mcu_cpu/simulation/cpu_tb.sv
+
+Module self-instances :
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME   
+ 63.78 100.00  27.56 --     --     cpu_tb 
+
+
+
+-------------------------------------------------------------------------------
+Line Coverage for Module : cpu_tb
+
+             Line No.   Total   Covered  Percent
+TOTAL                       88       88   100.00
+ALWAYS             63        2        2   100.00
+INITIAL            70        2        2   100.00
+ALWAYS             80        1        1   100.00
+INITIAL           102       83       83   100.00
+
+62                      
+63         2/2              always #5 clk = ~clk;
+64                      
+65                          //--------------------------------------------------
+66                          // Waveforms
+67                          //--------------------------------------------------
+68                      
+69                          initial begin
+70         1/1                  $fsdbDumpfile("cpu.fsdb");
+71         1/1                  $fsdbDumpvars(0,cpu_tb);
+72                          end
+73                      
+74                          //--------------------------------------------------
+75                          // Monitor
+76                          //--------------------------------------------------
+77                      
+78                          always @(posedge clk) begin
+79                      
+80         1/1                  $display(
+81                                  "[%0t] cmd=%b d1=%0d d2=%0d d3=%0d dh=%0d dl=%0d ready=%b zero=%b error=%b",
+82                                  $time,
+83                                  cmd_in,
+84                                  din_1,
+85                                  din_2,
+86                                  din_3,
+87                                  dout_high,
+88                                  dout_low,
+89                                  cpu_rdy,
+90                                  zero,
+91                                  error
+92                              );
+93                      
+94                          end
+95                      
+96                          //--------------------------------------------------
+97                          // Test
+98                          //--------------------------------------------------
+99                      
+100                         initial begin
+101                     
+102        1/1                  clk   = 0;
+103        1/1                  rst   = 0;
+104                     
+105        1/1                  din_1 = 0;
+106        1/1                  din_2 = 0;
+107        1/1                  din_3 = 0;
+108                     
+109        1/1                  cmd_in = 0;
+110                     
+111                             //--------------------------------------------------
+112                             // Reset
+113                             //--------------------------------------------------
+114                     
+115        2/2                  #20;
+116        1/1                  rst = 1;
+117                     
+118                     
+119                             //--------------------------------------------------
+120                             // Test 1
+121                             // ADD
+122                             // din_1 + din_2
+123                             //--------------------------------------------------
+124                     
+125        1/1                  din_1 = 8'd4;
+126        1/1                  din_2 = 8'd7;
+127        1/1                  din_3 = 8'd0;
+128                     
+129                             // A=din1
+130                             // B=din2
+131                             // ADD
+132                     
+133        1/1                  cmd_in = 7'b00_01_000;
+134        2/2                  #5;
+135                     
+136        3/3                  repeat(3) @(posedge clk);
+                        REPEAT_FALSE
+137                     
+138        1/1                  $display("\nADD RESULT");
+139        1/1                  $display("dout_high = %0d",dout_high);
+140        1/1                  $display("dout_low  = %0d",dout_low);
+141                     
+142                             //--------------------------------------------------
+143                             // Test 2
+144                             // MUL feedback * din_3
+145                             //--------------------------------------------------
+146                     
+147        1/1                  din_3 = 8'd2;
+148                     
+149                             // A=feedback(high)
+150                             // B=feedback(low)
+151                             // MUL
+152                     
+153        1/1                  cmd_in = 7'b10_11_010;
+154                     
+155        3/3                  repeat(3) @(posedge clk);
+                        REPEAT_FALSE
+156                     
+157        1/1                  $display("\nMUL RESULT");
+158        1/1                  $display("dout_high = %0d",dout_high);
+159        1/1                  $display("dout_low  = %0d",dout_low);
+160                     
+161        1/1                  cmd_in = 7'b00_00_100; // NOP
+162                     
+163        3/3                  repeat(3) @(posedge clk);
+                        REPEAT_FALSE
+164                     
+165                     
+166        1/1                  $display("\nNOP RESULT");
+167        1/1                  $display("dout_high = %0d",dout_high);
+168        1/1                  $display("dout_low  = %0d",dout_low);
+169                     
+170        1/1                  cmd_in = 7'b01_10_001  ; // SUB din_2 - din_3
+171                     
+172        3/3                  repeat(3) @(posedge clk);
+                        REPEAT_FALSE
+173                     
+174                     
+175        1/1                  $display("\nSUB RESULT");
+176        1/1                  $display("dout_high = %0d",dout_high);
+177        1/1                  $display("dout_low  = %0d",dout_low);
+178                     
+179        1/1                  din_1 = 8'd15;
+180        1/1                  din_2 = 8'd5;
+181        1/1                  din_3 = 8'd0;
+182                     
+183                             
+184        1/1                  cmd_in = 7'b00_01_011  ; // DIV din_1 / din_2
+185                     
+186        3/3                  repeat(3) @(posedge clk);
+                        REPEAT_FALSE
+187                     
+188        1/1                  $display("\nDIV RESULT");
+189        1/1                  $display("dout_high = %0d",dout_high);
+190        1/1                  $display("dout_low  = %0d",dout_low);
+191                     
+192                             
+193                     
+194        1/1                  cmd_in = 7'b00_10_011  ; // DIV din_1 / 0
+195                     
+196        3/3                  repeat(3) @(posedge clk);
+                        REPEAT_FALSE
+197                     
+198        1/1                  $display("\nDIV RESULT");
+199        1/1                  $display("dout_high = %0d",dout_high);
+200        1/1                  $display("dout_low  = %0d",dout_low);
+201        1/1                  $display("error     = %b",error);
+202        1/1                  $display("zero      = %b",zero);
+203                     
+204        1/1                  cmd_in = 7'b00_10_110  ; // Store feedback to dout
+205                     
+206        3/3                  repeat(3) @(posedge clk);
+                        REPEAT_FALSE
+207                     
+208        1/1                  $display("\nSTORE RESULT");
+209        1/1                  $display("dout_high = %0d",dout_high);
+210        1/1                  $display("dout_low  = %0d",dout_low);
+211        1/1                  $display("memory write should occur here", memoryWrite);
+212        1/1                  $display("memory value at address %0d = %0d", address, data_in);
+213                     
+214        1/1                  cmd_in = 7'b01_00_101  ; // Load feedback to dout
+215        1/1                  $display("\nLOAD RESULT");
+216        1/1                  $display("dout_high = %0d",dout_high);
+217        1/1                  $display("dout_low  = %0d",dout_low);
+218        1/1                  $display("memory read should occur here", memoryRead);
+219        1/1                  $display("memory output at address %0d = %0d", address, data_out);
+220                     
+221                     
+222        3/3                   repeat(3) @(posedge clk);
+                        REPEAT_FALSE
+223                             
+224                             //--------------------------------------------------
+225                             // Finish
+226                             //--------------------------------------------------
+227                     
+228        2/2                  #70;
+229                     
+230        1/1                  $finish;
+
+-------------------------------------------------------------------------------
+Toggle Coverage for Module : cpu_tb
+                Total Covered Percent 
+Totals          16    5       31.25   
+Total Bits      156   43      27.56   
+Total Bits 0->1 78    25      32.05   
+Total Bits 1->0 78    18      23.08   
+
+                               
+Signals          16  5  31.25  
+Signal Bits      156 43 27.56  
+Signal Bits 0->1 78  25 32.05  
+Signal Bits 1->0 78  18 23.08  
+
+Signal Details
+               Toggle Toggle 1->0 Toggle 0->1 
+clk            Yes    Yes         Yes         
+rst            No     No          Yes         
+din_1[3:0]     No     No          Yes         
+din_1[7:4]     No     No          No          
+din_2[0]       No     No          Yes         
+din_2[1]       Yes    Yes         Yes         
+din_2[2]       No     No          Yes         
+din_2[7:3]     No     No          No          
+din_3[0]       No     No          No          
+din_3[1]       Yes    Yes         Yes         
+din_3[7:2]     No     No          No          
+cmd_in[6:0]    Yes    Yes         Yes         
+dout_high[7:0] No     No          No          
+dout_low[4:0]  Yes    Yes         Yes         
+dout_low[7:5]  No     No          No          
+cpu_rdy        Yes    Yes         Yes         
+zero           Yes    Yes         Yes         
+error          Yes    Yes         Yes         
+memoryWrite    No     No          No          
+memoryRead     No     No          No          
+address[7:0]   No     No          No          
+data_in[7:0]   No     No          No          
+data_out[7:0]  No     No          No          
+
+
+-------------------------------------------------------------------------------
+===============================================================================
+Module Instance : cpu_tb
+===============================================================================
+
+Instance :
+
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 63.78 100.00  27.56 --     --     
+
+
+Instance's subtree :
+
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 77.54  97.37  46.26  75.00  91.53 
+
+
+Module : 
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME   
+ 63.78 100.00  27.56 --     --     cpu_tb 
+
+
+Parent : 
+
+none
+----------------
+
+
+Subtrees :
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME 
+ 77.91  95.10  50.00  75.00  91.53 DUT  
+
+
+
+-------------------------------------------------------------------------------
+Since this is the module's only instance, the coverage report is the same as for the module.
+===============================================================================
+Module : ALU
+===============================================================================
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 71.56  89.47  35.21 --      90.00 
+
+Source File(s) : 
+
+/home/temporal11/digitalDesign/gf180mcu_cpu/simulation/../rtl/ALU.sv
+
+Module self-instances :
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME                
+ 71.56  89.47  35.21 --      90.00 cpu_tb.DUT.alu_inst 
+
+
+
+-------------------------------------------------------------------------------
+Line Coverage for Module : ALU
+
+             Line No.   Total   Covered  Percent
+TOTAL                       19       17    89.47
+ALWAYS             25       19       17    89.47
+
+24                      
+25         1/1                  result       = '0;
+26         1/1                  error        = 1'b0;
+27         1/1                  invalid_data = 1'b0;
+28                      
+29         1/1                  if (nvalid_data) begin
+30                      
+31         0/1     ==>              invalid_data = 1'b1;
+32         0/1     ==>              error        = 1'b1;
+33                      
+34                              end
+35                              else begin
+36                      
+37         1/1                      case(opcode)
+38                      
+39                                      //----------------------------------
+40                                      // ADD
+41                                      //----------------------------------
+42                                      3'b000:
+43         1/1                              result = op_a_ext + op_b_ext;
+44                      
+45                                      //----------------------------------
+46                                      // SUB
+47                                      //----------------------------------
+48                                      3'b001:
+49         1/1                              result = op_a_ext - op_b_ext;
+50                      
+51                                      //----------------------------------
+52                                      // MUL
+53                                      //----------------------------------
+54                                      3'b010:
+55         1/1                              result = operand_a * operand_b;
+56                      
+57                                      //----------------------------------
+58                                      // DIV
+59                                      //----------------------------------
+60                                      3'b011:
+61                                      begin
+62                      
+63         1/1                              if(operand_b == 0)
+64                                          begin
+65         1/1                                  result = '0;
+66         1/1                                  error  = 1'b1;
+67                                          end
+68                                          else
+69                                          begin
+70         1/1                                  result = op_a_ext / op_b_ext;
+71                                          end
+72                      
+73                                      end
+74                      
+75                                      //----------------------------------
+76                                      // NOP
+77                                      //----------------------------------
+78                                      3'b100:
+79         1/1                              result = '0;
+80                      
+81                                      //----------------------------------
+82                                      // LOAD
+83                                      //----------------------------------
+84                                      3'b101:
+85         1/1                              result = '0;
+86                      
+87                                      //----------------------------------
+88                                      // STORE
+89                                      //----------------------------------
+90                                      3'b110:
+91         1/1                              result = operand_a + operand_b;
+92                      
+93                                      //----------------------------------
+94                                      // RESERVED
+95                                      //----------------------------------
+96                                      default:
+97                                      begin
+98         1/1                              result = '0;
+99         1/1                              error  = 1'b1;
+
+-------------------------------------------------------------------------------
+Toggle Coverage for Module : ALU
+                Total Covered Percent 
+Totals          10    3       30.00   
+Total Bits      142   50      35.21   
+Total Bits 0->1 71    26      36.62   
+Total Bits 1->0 71    24      33.80   
+
+                            
+Ports          8  3  37.50  
+Port Bits      78 35 44.87  
+Port Bits 0->1 39 18 46.15  
+Port Bits 1->0 39 17 43.59  
+
+                              
+Signals          2  0  0.00   
+Signal Bits      64 15 23.44  
+Signal Bits 0->1 32 8  25.00  
+Signal Bits 1->0 32 7  21.88  
+
+Port Details
+               Toggle Toggle 1->0 Toggle 0->1 Direction 
+operand_a[0]   No     No          Yes         INPUT     
+operand_a[3:1] Yes    Yes         Yes         INPUT     
+operand_a[7:4] No     No          No          INPUT     
+operand_b[3:0] Yes    Yes         Yes         INPUT     
+operand_b[7:4] No     No          No          INPUT     
+opcode[2:0]    Yes    Yes         Yes         INPUT     
+nvalid_data    No     No          No          INPUT     
+result[4:0]    Yes    Yes         Yes         OUTPUT    
+result[15:5]   No     No          No          OUTPUT    
+zero           Yes    Yes         Yes         OUTPUT    
+error          Yes    Yes         Yes         OUTPUT    
+invalid_data   No     No          No          OUTPUT    
+
+Signal Details
+               Toggle Toggle 1->0 Toggle 0->1 
+op_a_ext[0]    No     No          Yes         
+op_a_ext[3:1]  Yes    Yes         Yes         
+op_a_ext[15:4] No     No          No          
+op_b_ext[3:0]  Yes    Yes         Yes         
+op_b_ext[15:4] No     No          No          
+
+
+-------------------------------------------------------------------------------
+Branch Coverage for Module : ALU
+         Line No. Total Covered Percent 
+Branches          10    9       90.00   
+IF       29       10    9       90.00   
+
+
+29                 if (nvalid_data) begin
+                   -1-  
+30         
+31                     invalid_data = 1'b1;
+                       ==>
+32                     error        = 1'b1;
+33         
+34                 end
+35                 else begin
+36         
+37                     case(opcode)
+                       -2-  
+38         
+39                         //----------------------------------
+40                         // ADD
+41                         //----------------------------------
+42                         3'b000:
+43                             result = op_a_ext + op_b_ext;
+                               ==>
+44         
+45                         //----------------------------------
+46                         // SUB
+47                         //----------------------------------
+48                         3'b001:
+49                             result = op_a_ext - op_b_ext;
+                               ==>
+50         
+51                         //----------------------------------
+52                         // MUL
+53                         //----------------------------------
+54                         3'b010:
+55                             result = operand_a * operand_b;
+                               ==>
+56         
+57                         //----------------------------------
+58                         // DIV
+59                         //----------------------------------
+60                         3'b011:
+61                         begin
+62         
+63                             if(operand_b == 0)
+                               -3-  
+64                             begin
+65                                 result = '0;
+                                   ==>
+66                                 error  = 1'b1;
+67                             end
+68                             else
+69                             begin
+70                                 result = op_a_ext / op_b_ext;
+                                   ==>
+71                             end
+72         
+73                         end
+74         
+75                         //----------------------------------
+76                         // NOP
+77                         //----------------------------------
+78                         3'b100:
+79                             result = '0;
+                               ==>
+80         
+81                         //----------------------------------
+82                         // LOAD
+83                         //----------------------------------
+84                         3'b101:
+85                             result = '0;
+                               ==>
+86         
+87                         //----------------------------------
+88                         // STORE
+89                         //----------------------------------
+90                         3'b110:
+91                             result = operand_a + operand_b;
+                               ==>
+92         
+93                         //----------------------------------
+94                         // RESERVED
+95                         //----------------------------------
+96                         default:
+97                         begin
+98                             result = '0;
+                               ==>
+
+Branches:
+
+-1- -2-     -3- Status      
+1   -       -   Not Covered 
+0   3'b000  -   Covered     
+0   3'b001  -   Covered     
+0   3'b010  -   Covered     
+0   3'b011  1   Covered     
+0   3'b011  0   Covered     
+0   3'b100  -   Covered     
+0   3'b101  -   Covered     
+0   3'b110  -   Covered     
+0   default -   Covered     
+
+
+-------------------------------------------------------------------------------
+===============================================================================
+Module Instance : cpu_tb.DUT.alu_inst
+===============================================================================
+
+Instance :
+
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 71.56  89.47  35.21 --      90.00 
+
+
+Instance's subtree :
+
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 71.56  89.47  35.21 --      90.00 
+
+
+Module : 
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME 
+ 71.56  89.47  35.21 --      90.00 ALU  
+
+
+Parent : 
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME 
+ 78.81  95.24  47.87 --      93.33 DUT  
+
+
+Subtrees :
+
+
+no children
+----------------
+
+
+-------------------------------------------------------------------------------
+Since this is the module's only instance, the coverage report is the same as for the module.
+===============================================================================
+Module : cpu
+===============================================================================
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 78.81  95.24  47.87 --      93.33 
+
+Source File(s) : 
+
+/home/temporal11/digitalDesign/gf180mcu_cpu/simulation/../rtl/cpu.sv
+
+Module self-instances :
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME       
+ 78.81  95.24  47.87 --      93.33 cpu_tb.DUT 
+
+
+
+-------------------------------------------------------------------------------
+Line Coverage for Module : cpu
+
+             Line No.   Total   Covered  Percent
+TOTAL                       21       20    95.24
+ALWAYS             94        6        5    83.33
+ALWAYS            115        6        6   100.00
+ALWAYS            221        3        3   100.00
+ALWAYS            250        6        6   100.00
+
+93                      
+94         1/1                  case(in_select_a)
+95                      
+96         1/1                      2'b00: mux_a_out = din_1;
+97         1/1                      2'b01: mux_a_out = din_2;
+98         1/1                      2'b10: mux_a_out = din_3;
+99         0/1     ==>              2'b11: mux_a_out = dout_high;       // aqui nada mas ver como es que sabe que es ese ya sea separando el bus de reg_out u otra manera
+100                     
+101        1/1                      default: mux_a_out = '0;
+102                     
+103                             endcase
+104                     
+105                         end
+106                     
+107                         //--------------------------------------------------
+108                         // MUX B
+109                         //--------------------------------------------------
+110                     
+111                         logic [WIDTH-1:0] mux_b_out;
+112                     
+113                         always_comb begin
+114                     
+115        1/1                  case(in_select_b)
+116                     
+117        1/1                      2'b00: mux_b_out = din_1;
+118        1/1                      2'b01: mux_b_out = din_2;
+119        1/1                      2'b10: mux_b_out = din_3;
+120        1/1                      2'b11: mux_b_out = dout_low;
+121                     
+122        1/1                      default: mux_b_out = '0;
+123                     
+124                             endcase
+125                     
+126                         end
+127                     
+128                         //--------------------------------------------------
+129                         // REG_A
+130                         //--------------------------------------------------
+131                     
+132                         logic [WIDTH-1:0] operand_a;
+133                     
+134                         reg_en #(
+135                             .WIDTH(WIDTH)
+136                         ) reg_a (
+137                             .clk(clk),
+138                             .rst(rst),
+139                             .en(aluin_reg_en),
+140                             .d(mux_a_out),
+141                             .q(operand_a)
+142                         );
+143                     
+144                         //--------------------------------------------------
+145                         // REG_B
+146                         //--------------------------------------------------
+147                     
+148                         logic [WIDTH-1:0] operand_b;
+149                     
+150                         reg_en #(
+151                             .WIDTH(WIDTH)
+152                         ) reg_b (
+153                             .clk(clk),
+154                             .rst(rst),
+155                             .en(aluin_reg_en),
+156                             .d(mux_b_out),
+157                             .q(operand_b)
+158                         );
+159                     
+160                         //--------------------------------------------------
+161                         // ALU
+162                         //--------------------------------------------------
+163                     
+164                         logic [(2*WIDTH)-1:0] alu_result;
+165                     
+166                         logic alu_zero;
+167                         logic alu_error;
+168                         logic invalid_data;
+169                     
+170                         ALU #(
+171                             .WIDTH(WIDTH)
+172                         ) alu_inst (
+173                     
+174                             .operand_a(operand_a),
+175                             .operand_b(operand_b),
+176                     
+177                             .opcode(opcode),
+178                     
+179                             .nvalid_data(nvalid_data),
+180                     
+181                             .result(alu_result),
+182                     
+183                             .zero(alu_zero),
+184                             .error(alu_error),
+185                     
+186                             .invalid_data(invalid_data)
+187                         );
+188                     
+189                         //--------------------------------------------------
+190                         // MEMORY
+191                         //--------------------------------------------------
+192                     
+193                         logic [WIDTH-1:0] memory_data_out;
+194                     
+195                         memory #(
+196                             .WIDTH(WIDTH),
+197                             .DEPTH(MEM_DEPTH)
+198                         ) memory_inst (
+199                     
+200                             .clk(clk),
+201                             .rst(rst),
+202                     
+203                             .memoryWrite(memoryWrite),
+204                             .memoryRead(memoryRead),
+205                     
+206                             .address(din_1),
+207                     
+208                             .data_in(dout_low),
+209                     
+210                             .data_out(memory_data_out)
+211                         );
+212                     
+213                         //--------------------------------------------------
+214                         // MUX2
+215                         //--------------------------------------------------
+216                     
+217                         logic [(2*WIDTH)-1:0] mux2_out;
+218                     
+219                         always_comb begin
+220                     
+221        1/1                  if (selmux2) // NADA MAS CHECAR SI ESTA leyendo la memoria dependiendo de la intrucccion si no invertirlo
+222        1/1                      mux2_out = {{WIDTH{1'b0}}, memory_data_out};
+223                             else
+224        1/1                      mux2_out = alu_result;
+225                     
+226                         end
+227                     
+228                         //--------------------------------------------------
+229                         // OUTPUT REGISTER
+230                         //--------------------------------------------------
+231                     
+232                         logic [(2*WIDTH)-1:0] output_reg_q;
+233                     
+234                         reg_en #(
+235                             .WIDTH(2*WIDTH)
+236                         ) output_reg (
+237                             .clk(clk),
+238                             .rst(rst),
+239                             .en(out_error_reg_en),
+240                             .d(mux2_out),
+241                             .q(output_reg_q)
+242                         );
+243                     
+244                         //--------------------------------------------------
+245                         // FLAGS REGISTER
+246                         //--------------------------------------------------
+247                     
+248                         always_ff @(posedge clk or negedge rst) begin
+249                     
+250        1/1                  if(!rst) begin
+251        1/1                      zero  <= 1'b0;
+252        1/1                      error <= 1'b0;
+253                             end
+254        1/1                  else if(out_error_reg_en) begin
+255        1/1                      zero  <= alu_zero;
+256        1/1                      error <= alu_error;
+257                             end
+                        MISSING_ELSE
+
+-------------------------------------------------------------------------------
+Toggle Coverage for Module : cpu
+                Total Covered Percent 
+Totals          33    17      51.52   
+Total Bits      328   157     47.87   
+Total Bits 0->1 164   83      50.61   
+Total Bits 1->0 164   74      45.12   
+
+                             
+Ports          11  5  45.45  
+Port Bits      104 43 41.35  
+Port Bits 0->1 52  25 48.08  
+Port Bits 1->0 52  18 34.62  
+
+                                
+Signals          22  12  54.55  
+Signal Bits      224 114 50.89  
+Signal Bits 0->1 112 58  51.79  
+Signal Bits 1->0 112 56  50.00  
+
+Port Details
+               Toggle Toggle 1->0 Toggle 0->1 Direction 
+clk            Yes    Yes         Yes         INPUT     
+rst            No     No          Yes         INPUT     
+din_1[3:0]     No     No          Yes         INPUT     
+din_1[7:4]     No     No          No          INPUT     
+din_2[0]       No     No          Yes         INPUT     
+din_2[1]       Yes    Yes         Yes         INPUT     
+din_2[2]       No     No          Yes         INPUT     
+din_2[7:3]     No     No          No          INPUT     
+din_3[0]       No     No          No          INPUT     
+din_3[1]       Yes    Yes         Yes         INPUT     
+din_3[7:2]     No     No          No          INPUT     
+cmd_in[6:0]    Yes    Yes         Yes         INPUT     
+dout_high[7:0] No     No          No          OUTPUT    
+dout_low[4:0]  Yes    Yes         Yes         OUTPUT    
+dout_low[7:5]  No     No          No          OUTPUT    
+cpu_rdy        Yes    Yes         Yes         OUTPUT    
+zero           Yes    Yes         Yes         OUTPUT    
+error          Yes    Yes         Yes         OUTPUT    
+
+Signal Details
+                     Toggle Toggle 1->0 Toggle 0->1 
+data_cmd_reg_en      Yes    Yes         Yes         
+aluin_reg_en         Yes    Yes         Yes         
+out_error_reg_en     Yes    Yes         Yes         
+memoryRead           Yes    Yes         Yes         
+memoryWrite          Yes    Yes         Yes         
+selmux2              Yes    Yes         Yes         
+nvalid_data          No     No          No          
+in_select_a[1:0]     Yes    Yes         Yes         
+in_select_b[1:0]     Yes    Yes         Yes         
+opcode[2:0]          Yes    Yes         Yes         
+cmd_reg_q[6:0]       Yes    Yes         Yes         
+mux_a_out[0]         No     No          Yes         
+mux_a_out[3:1]       Yes    Yes         Yes         
+mux_a_out[7:4]       No     No          No          
+mux_b_out[4:0]       Yes    Yes         Yes         
+mux_b_out[7:5]       No     No          No          
+operand_a[0]         No     No          Yes         
+operand_a[3:1]       Yes    Yes         Yes         
+operand_a[7:4]       No     No          No          
+operand_b[3:0]       Yes    Yes         Yes         
+operand_b[7:4]       No     No          No          
+alu_result[4:0]      Yes    Yes         Yes         
+alu_result[15:5]     No     No          No          
+alu_zero             Yes    Yes         Yes         
+alu_error            Yes    Yes         Yes         
+invalid_data         No     No          No          
+memory_data_out[3:0] Yes    Yes         Yes         
+memory_data_out[7:4] No     No          No          
+mux2_out[4:0]        Yes    Yes         Yes         
+mux2_out[15:5]       No     No          No          
+output_reg_q[4:0]    Yes    Yes         Yes         
+output_reg_q[15:5]   No     No          No          
+
+
+-------------------------------------------------------------------------------
+Branch Coverage for Module : cpu
+         Line No. Total Covered Percent 
+Branches          15    14      93.33   
+CASE     94       5     4       80.00   
+CASE     115      5     5       100.00  
+IF       221      2     2       100.00  
+IF       250      3     3       100.00  
+
+
+94                 case(in_select_a)
+                   -1-  
+95         
+96                     2'b00: mux_a_out = din_1;
+                       ==>
+97                     2'b01: mux_a_out = din_2;
+                       ==>
+98                     2'b10: mux_a_out = din_3;
+                       ==>
+99                     2'b11: mux_a_out = dout_high;       // aqui nada mas ver como es que sabe que es ese ya sea separando el bus de reg_out u otra manera
+                       ==>
+100        
+101                    default: mux_a_out = '0;
+                       ==>
+
+Branches:
+
+-1-     Status      
+2'b00   Covered     
+2'b01   Covered     
+2'b10   Covered     
+2'b11   Not Covered 
+default Covered     
+
+
+115                case(in_select_b)
+                   -1-  
+116        
+117                    2'b00: mux_b_out = din_1;
+                       ==>
+118                    2'b01: mux_b_out = din_2;
+                       ==>
+119                    2'b10: mux_b_out = din_3;
+                       ==>
+120                    2'b11: mux_b_out = dout_low;
+                       ==>
+121        
+122                    default: mux_b_out = '0;
+                       ==>
+
+Branches:
+
+-1-     Status  
+2'b00   Covered 
+2'b01   Covered 
+2'b10   Covered 
+2'b11   Covered 
+default Covered 
+
+
+221                if (selmux2) // NADA MAS CHECAR SI ESTA leyendo la memoria dependiendo de la intrucccion si no invertirlo
+                   -1-  
+222                    mux2_out = {{WIDTH{1'b0}}, memory_data_out};
+                       ==>
+223                else
+224                    mux2_out = alu_result;
+                       ==>
+
+Branches:
+
+-1- Status  
+1   Covered 
+0   Covered 
+
+
+250                if(!rst) begin
+                   -1-  
+251                    zero  <= 1'b0;
+                       ==>
+252                    error <= 1'b0;
+253                end
+254                else if(out_error_reg_en) begin
+                        -2-  
+255                    zero  <= alu_zero;
+                       ==>
+256                    error <= alu_error;
+257                end
+                   MISSING_ELSE
+                   ==>
+
+Branches:
+
+-1- -2- Status  
+1   -   Covered 
+0   1   Covered 
+0   0   Covered 
+
+
+-------------------------------------------------------------------------------
+===============================================================================
+Module Instance : cpu_tb.DUT
+===============================================================================
+
+Instance :
+
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 78.81  95.24  47.87 --      93.33 
+
+
+Instance's subtree :
+
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 77.91  95.10  50.00  75.00  91.53 
+
+
+Module : 
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME 
+ 78.81  95.24  47.87 --      93.33 cpu  
+
+
+Parent : 
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME   
+ 63.78 100.00  27.56 --     --     cpu_tb 
+
+
+Subtrees :
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME        
+ 71.56  89.47  35.21 --      90.00 alu_inst    
+ 99.02 100.00  97.06 --     100.00 cmd_reg     
+ 81.27  94.74  72.97  75.00  82.35 control     
+ 83.93 100.00  51.79 --     100.00 memory_inst 
+ 78.57 100.00  35.71 --     100.00 output_reg  
+ 83.33 100.00  50.00 --     100.00 reg_a       
+ 86.84 100.00  60.53 --     100.00 reg_b       
+
+
+
+-------------------------------------------------------------------------------
+Since this is the module's only instance, the coverage report is the same as for the module.
+===============================================================================
+Module : control
+===============================================================================
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 81.27  94.74  72.97  75.00  82.35 
+
+Source File(s) : 
+
+/home/temporal11/digitalDesign/gf180mcu_cpu/simulation/../rtl/control.sv
+
+Module self-instances :
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME               
+ 81.27  94.74  72.97  75.00  82.35 cpu_tb.DUT.control 
+
+
+
+-------------------------------------------------------------------------------
+Line Coverage for Module : control
+
+             Line No.   Total   Covered  Percent
+TOTAL                       38       36    94.74
+ALWAYS             52        3        3   100.00
+ALWAYS             68        4        4   100.00
+ALWAYS             82        6        5    83.33
+ALWAYS            109        3        3   100.00
+ALWAYS            123        3        2    66.67
+ALWAYS            146       19       19   100.00
+
+51                          begin
+52         1/1                  if(!rst)
+53         1/1                      current_state <= FETCH;
+54                              else
+55         1/1                      current_state <= next_state;
+56                          end
+57                      
+58                          //-----------------------------------------
+59                          // Instruction register
+60                          //-----------------------------------------
+61                      
+62                          //-----------------------------------------
+63                          // Result valid tracking
+64                          //-----------------------------------------
+65                      
+66                          always_ff @(posedge clk or negedge rst)
+67                          begin
+68         1/1                  if(!rst)
+69         1/1                      result_valid <= 1'b0;
+70                      
+71         1/1                  else if(current_state == EXECUTE)
+72         1/1                      result_valid <= 1'b1;
+                        MISSING_ELSE
+73                          end
+74                      
+75                          //-----------------------------------------
+76                          // Next-state logic
+77                          //-----------------------------------------
+78                      
+79                          always_comb
+80                          begin
+81                      
+82         1/1                  next_state = current_state;
+83                      
+84         1/1                  case(current_state)
+85                      
+86                                  FETCH:
+87         1/1                          next_state = LOAD;
+88                      
+89                                  LOAD:
+90         1/1                          next_state = EXECUTE;
+91                      
+92                                  EXECUTE:
+93         1/1                          next_state = FETCH;
+94                      
+95                                  default:
+96         0/1     ==>                  next_state = FETCH;
+97                      
+98                              endcase
+99                      
+100                         end
+101                     
+102                         //-----------------------------------------
+103                         // Decode instruction
+104                         //-----------------------------------------
+105                     
+106                         always_comb
+107                         begin
+108                     
+109        1/1                  in_select_a = cmd_in[6:5];
+110        1/1                  in_select_b = cmd_in[4:3];
+111                     
+112        1/1                  opcode = {1'b0, cmd_in[2:0]};
+113                     
+114                         end
+115                     
+116                         //-----------------------------------------
+117                         // Invalid feedback detection
+118                         //-----------------------------------------
+119                     
+120                         always_comb
+121                         begin
+122                     
+123        1/1                  nvalid_data = 1'b0;
+124                     
+125        1/1                  if(
+126                                 ((in_select_a == 2'b11) ||
+127                                  (in_select_b == 2'b11))
+128                                  &&
+129                                  !result_valid
+130                               )
+131        0/1     ==>              nvalid_data = 1'b1;
+                        MISSING_ELSE
+132                     
+133                         end
+134                     
+135                         //-----------------------------------------
+136                         // Output logic
+137                         //-----------------------------------------
+138                     
+139                         always_comb
+140                         begin
+141                     
+142                             //---------------------------------
+143                             // Defaults
+144                             //---------------------------------
+145                     
+146        1/1                  aluin_reg_en  = 1'b0;
+147        1/1                  data_cmd_reg_en = 1'b0;
+148        1/1                  memoryWrite   = 1'b0;
+149        1/1                  memoryRead    = 1'b0;
+150        1/1                  selmux2       = 1'b0;
+151        1/1                  cpu_rdy       = 1'b0;
+152        1/1                  out_error_reg_en = 1'b0;
+153                     
+154        1/1                  case(current_state)
+155                     
+156                                 //---------------------------------
+157                                 // FETCH
+158                                 //---------------------------------
+159                     
+160                                 FETCH:
+161                                 begin
+162                     
+163        1/1                          cpu_rdy       = 1'b1;
+164                     
+165                                     // Capture next instruction
+166        1/1                          data_cmd_reg_en = 1'b1;
+167        1/1                          memoryWrite = 1'b0; // STORE writes during EXECUTE, no durante FETCH
+168                                     // STORE writes during FETCH
+169        1/1                          if(cmd_in[2:0] == 3'b110)
+170        1/1                              memoryWrite = 1'b1;
+                        MISSING_ELSE
+171                     
+172                                 end
+173                     
+174                                 //---------------------------------
+175                                 // LOAD
+176                                 //---------------------------------
+177                     
+178                                 LOAD:
+179                                 begin
+180                     
+181        1/1                          aluin_reg_en = 1'b1;
+182                     
+183                                 end
+184                     
+185                                 //---------------------------------
+186                                 // EXECUTE
+187                                 //---------------------------------
+188                     
+189                                 EXECUTE:
+190                                 begin
+191        1/1                          out_error_reg_en = 1'b1; // NADA MAS CHECAR SI ESTA leyendo la memoria dependiendo de la intrucccion si no voltearlo
+192                                    // aluout_error_reg_en = 1'b1;
+193        1/1                         memoryRead = 1'b0;
+194                     
+195                                     // LOAD instruction
+196        1/1                          if(cmd_in[2:0] == 3'b101)
+197                                     begin
+198        1/1                              memoryRead = 1'b1;
+199        1/1                              selmux2    = 1'b1;
+200                                     end
+                        MISSING_ELSE
+201                     
+202                                 end
+                   ==>  MISSING_DEFAULT
+
+-------------------------------------------------------------------------------
+Toggle Coverage for Module : control
+                Total Covered Percent 
+Totals          18    13      72.22   
+Total Bits      74    54      72.97   
+Total Bits 0->1 37    28      75.68   
+Total Bits 1->0 37    26      70.27   
+
+                            
+Ports          14 11 78.57  
+Port Bits      50 45 90.00  
+Port Bits 0->1 25 23 92.00  
+Port Bits 1->0 25 22 88.00  
+
+                             
+Signals          4  2 50.00  
+Signal Bits      24 9 37.50  
+Signal Bits 0->1 12 5 41.67  
+Signal Bits 1->0 12 4 33.33  
+
+Port Details
+                 Toggle Toggle 1->0 Toggle 0->1 Direction 
+clk              Yes    Yes         Yes         INPUT     
+rst              No     No          Yes         INPUT     
+cmd_in[6:0]      Yes    Yes         Yes         INPUT     
+aluin_reg_en     Yes    Yes         Yes         OUTPUT    
+data_cmd_reg_en  Yes    Yes         Yes         OUTPUT    
+memoryWrite      Yes    Yes         Yes         OUTPUT    
+memoryRead       Yes    Yes         Yes         OUTPUT    
+selmux2          Yes    Yes         Yes         OUTPUT    
+cpu_rdy          Yes    Yes         Yes         OUTPUT    
+out_error_reg_en Yes    Yes         Yes         OUTPUT    
+nvalid_data      No     No          No          OUTPUT    
+in_select_a[1:0] Yes    Yes         Yes         OUTPUT    
+in_select_b[1:0] Yes    Yes         Yes         OUTPUT    
+opcode[2:0]      Yes    Yes         Yes         OUTPUT    
+opcode[3]        No     No          No          OUTPUT    
+
+Signal Details
+                   Toggle Toggle 1->0 Toggle 0->1 
+current_state[1:0] Yes    Yes         Yes         
+next_state[1:0]    Yes    Yes         Yes         
+cmd_reg[6:0]       No     No          No          
+result_valid       No     No          Yes         
+
+
+-------------------------------------------------------------------------------
+FSM Coverage for Module : control
+Summary for FSM :: current_state
+            Total Covered Percent                         
+States      3     3       100.00  (Not included in score) 
+Transitions 4     3       75.00                           
+Sequences   0     0                                       
+
+State, Transition and Sequence Details for FSM :: current_state
+-------------------------------------------------------------------------------
+states  Line No. Covered 
+EXECUTE 90       Covered 
+FETCH   53       Covered 
+LOAD    87       Covered 
+
+transitions    Line No. Covered     
+EXECUTE->FETCH 53       Covered     
+FETCH->LOAD    87       Covered     
+LOAD->EXECUTE  90       Covered     
+LOAD->FETCH    53       Not Covered 
+
+
+-------------------------------------------------------------------------------
+Branch Coverage for Module : control
+         Line No. Total Covered Percent 
+Branches          17    14      82.35   
+IF       52       2     2       100.00  
+IF       68       3     3       100.00  
+CASE     84       4     3       75.00   
+IF       125      2     1       50.00   
+CASE     154      6     5       83.33   
+
+
+52                 if(!rst)
+                   -1-  
+53                     current_state <= FETCH;
+                       ==>
+54                 else
+55                     current_state <= next_state;
+                       ==>
+
+Branches:
+
+-1- Status  
+1   Covered 
+0   Covered 
+
+
+68                 if(!rst)
+                   -1-  
+69                     result_valid <= 1'b0;
+                       ==>
+70         
+71                 else if(current_state == EXECUTE)
+                        -2-  
+72                     result_valid <= 1'b1;
+                       ==>
+                       MISSING_ELSE
+                       ==>
+
+Branches:
+
+-1- -2- Status  
+1   -   Covered 
+0   1   Covered 
+0   0   Covered 
+
+
+84                 case(current_state)
+                   -1-  
+85         
+86                     FETCH:
+87                         next_state = LOAD;
+                           ==>
+88         
+89                     LOAD:
+90                         next_state = EXECUTE;
+                           ==>
+91         
+92                     EXECUTE:
+93                         next_state = FETCH;
+                           ==>
+94         
+95                     default:
+96                         next_state = FETCH;
+                           ==>
+
+Branches:
+
+-1-      Status      
+FETCH    Covered     
+LOAD     Covered     
+EXECUTE  Covered     
+default  Not Covered 
+
+
+125                if(
+                   -1-  
+126                    ((in_select_a == 2'b11) ||
+127                     (in_select_b == 2'b11))
+128                     &&
+129                     !result_valid
+130                  )
+131                    nvalid_data = 1'b1;
+                       ==>
+                       MISSING_ELSE
+                       ==>
+
+Branches:
+
+-1- Status      
+1   Not Covered 
+0   Covered     
+
+
+154                case(current_state)
+                   -1-  
+155        
+156                    //---------------------------------
+157                    // FETCH
+158                    //---------------------------------
+159        
+160                    FETCH:
+161                    begin
+162        
+163                        cpu_rdy       = 1'b1;
+164        
+165                        // Capture next instruction
+166                        data_cmd_reg_en = 1'b1;
+167                        memoryWrite = 1'b0; // STORE writes during EXECUTE, no durante FETCH
+168                        // STORE writes during FETCH
+169                        if(cmd_in[2:0] == 3'b110)
+                           -2-  
+170                            memoryWrite = 1'b1;
+                               ==>
+                               MISSING_ELSE
+                               ==>
+171        
+172                    end
+173        
+174                    //---------------------------------
+175                    // LOAD
+176                    //---------------------------------
+177        
+178                    LOAD:
+179                    begin
+180        
+181                        aluin_reg_en = 1'b1;
+                           ==>
+182        
+183                    end
+184        
+185                    //---------------------------------
+186                    // EXECUTE
+187                    //---------------------------------
+188        
+189                    EXECUTE:
+190                    begin
+191                        out_error_reg_en = 1'b1; // NADA MAS CHECAR SI ESTA leyendo la memoria dependiendo de la intrucccion si no voltearlo
+192                       // aluout_error_reg_en = 1'b1;
+193                       memoryRead = 1'b0;
+194        
+195                        // LOAD instruction
+196                        if(cmd_in[2:0] == 3'b101)
+                           -3-  
+197                        begin
+198                            memoryRead = 1'b1;
+                               ==>
+199                            selmux2    = 1'b1;
+200                        end
+                           MISSING_ELSE
+                           ==>
+201        
+202                    end
+                       MISSING_DEFAULT
+                       ==>
+
+Branches:
+
+-1-             -2- -3- Status      
+FETCH           1   -   Covered     
+FETCH           0   -   Covered     
+LOAD            -   -   Covered     
+EXECUTE         -   1   Covered     
+EXECUTE         -   0   Covered     
+MISSING_DEFAULT -   -   Not Covered 
+
+
+-------------------------------------------------------------------------------
+===============================================================================
+Module Instance : cpu_tb.DUT.control
+===============================================================================
+
+Instance :
+
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 81.27  94.74  72.97  75.00  82.35 
+
+
+Instance's subtree :
+
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 81.27  94.74  72.97  75.00  82.35 
+
+
+Module : 
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME    
+ 81.27  94.74  72.97  75.00  82.35 control 
+
+
+Parent : 
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME 
+ 78.81  95.24  47.87 --      93.33 DUT  
+
+
+Subtrees :
+
+
+no children
+----------------
+
+
+-------------------------------------------------------------------------------
+Since this is the module's only instance, the coverage report is the same as for the module.
+===============================================================================
+Module : memory
+===============================================================================
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 83.93 100.00  51.79 --     100.00 
+
+Source File(s) : 
+
+/home/temporal11/digitalDesign/gf180mcu_cpu/simulation/../rtl/memory.sv
+
+Module self-instances :
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME                   
+ 83.93 100.00  51.79 --     100.00 cpu_tb.DUT.memory_inst 
+
+
+
+-------------------------------------------------------------------------------
+Line Coverage for Module : memory
+
+             Line No.   Total   Covered  Percent
+TOTAL                        8        8   100.00
+ALWAYS             28        5        5   100.00
+ALWAYS             52        3        3   100.00
+
+27                      
+28         1/1                  if(!rst)
+29                              begin
+30                      
+31         1/1                      for(i=0;i<DEPTH;i=i+1)
+32         1/1                          mem[i] <= 1'b1;
+33                      
+34                              end
+35                      
+36         1/1                  else if(memoryWrite)
+37                              begin
+38                      
+39         1/1                      mem[address] <= data_in;
+40                      
+41                              end
+                        MISSING_ELSE
+42                      
+43                          end
+44                      
+45                          //---------------------------------------
+46                          // READ
+47                          //---------------------------------------
+48                      
+49                          always_comb
+50                          begin
+51                      
+52         1/1                  if(memoryRead)
+53         1/1                      data_out = mem[address];
+54                              else
+55         1/1                      data_out = 1'b0;
+
+-------------------------------------------------------------------------------
+Toggle Coverage for Module : memory
+                Total Covered Percent 
+Totals          7     3       42.86   
+Total Bits      56    29      51.79   
+Total Bits 0->1 28    17      60.71   
+Total Bits 1->0 28    12      42.86   
+
+                            
+Ports          7  3  42.86  
+Port Bits      56 29 51.79  
+Port Bits 0->1 28 17 60.71  
+Port Bits 1->0 28 12 42.86  
+
+Port Details
+              Toggle Toggle 1->0 Toggle 0->1 Direction 
+clk           Yes    Yes         Yes         INPUT     
+rst           No     No          Yes         INPUT     
+memoryWrite   Yes    Yes         Yes         INPUT     
+memoryRead    Yes    Yes         Yes         INPUT     
+address[3:0]  No     No          Yes         INPUT     
+address[7:4]  No     No          No          INPUT     
+data_in[4:0]  Yes    Yes         Yes         INPUT     
+data_in[7:5]  No     No          No          INPUT     
+data_out[3:0] Yes    Yes         Yes         OUTPUT    
+data_out[7:4] No     No          No          OUTPUT    
+
+
+-------------------------------------------------------------------------------
+Branch Coverage for Module : memory
+         Line No. Total Covered Percent 
+Branches          5     5       100.00  
+IF       28       3     3       100.00  
+IF       52       2     2       100.00  
+
+
+28                 if(!rst)
+                   -1-  
+29                 begin
+30         
+31                     for(i=0;i<DEPTH;i=i+1)
+                       ==>
+32                         mem[i] <= 1'b1;
+33         
+34                 end
+35         
+36                 else if(memoryWrite)
+                        -2-  
+37                 begin
+38         
+39                     mem[address] <= data_in;
+                       ==>
+40         
+41                 end
+                   MISSING_ELSE
+                   ==>
+
+Branches:
+
+-1- -2- Status  
+1   -   Covered 
+0   1   Covered 
+0   0   Covered 
+
+
+52                 if(memoryRead)
+                   -1-  
+53                     data_out = mem[address];
+                       ==>
+54                 else
+55                     data_out = 1'b0;
+                       ==>
+
+Branches:
+
+-1- Status  
+1   Covered 
+0   Covered 
+
+
+-------------------------------------------------------------------------------
+===============================================================================
+Module Instance : cpu_tb.DUT.memory_inst
+===============================================================================
+
+Instance :
+
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 83.93 100.00  51.79 --     100.00 
+
+
+Instance's subtree :
+
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 83.93 100.00  51.79 --     100.00 
+
+
+Module : 
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME   
+ 83.93 100.00  51.79 --     100.00 memory 
+
+
+Parent : 
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME 
+ 78.81  95.24  47.87 --      93.33 DUT  
+
+
+Subtrees :
+
+
+no children
+----------------
+
+
+-------------------------------------------------------------------------------
+Since this is the module's only instance, the coverage report is the same as for the module.
+===============================================================================
+Module : reg_en
+===============================================================================
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 88.14 100.00  64.43 --     100.00 
+
+Source File(s) : 
+
+/home/temporal11/digitalDesign/gf180mcu_cpu/simulation/../rtl/reg_en.sv
+
+Module self-instances :
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME                  
+ 78.57 100.00  35.71 --     100.00 cpu_tb.DUT.output_reg 
+ 83.33 100.00  50.00 --     100.00 cpu_tb.DUT.reg_a      
+ 86.84 100.00  60.53 --     100.00 cpu_tb.DUT.reg_b      
+ 99.02 100.00  97.06 --     100.00 cpu_tb.DUT.cmd_reg    
+
+
+
+-------------------------------------------------------------------------------
+Line Coverage for Module : reg_en
+
+             Line No.   Total   Covered  Percent
+TOTAL                        4        4   100.00
+ALWAYS             16        4        4   100.00
+
+15                      
+16         1/1                  if(!rst)
+17         1/1                      q <= '0;
+18                      
+19         1/1                  else if(en)
+20         1/1                      q <= d;
+                        MISSING_ELSE
+
+-------------------------------------------------------------------------------
+Toggle Coverage for Module : reg_en ( parameter WIDTH=7 ) 
+Toggle Coverage for Module self-instances : 
+cpu_tb.DUT.cmd_reg
+----------------
+SCORE  TOGGLE 
+ 99.02  97.06 
+
+                Total Covered Percent 
+Totals          5     4       80.00   
+Total Bits      34    33      97.06   
+Total Bits 0->1 17    17      100.00  
+Total Bits 1->0 17    16      94.12   
+
+                            
+Ports          5  4  80.00  
+Port Bits      34 33 97.06  
+Port Bits 0->1 17 17 100.00 
+Port Bits 1->0 17 16 94.12  
+
+Port Details
+       Toggle Toggle 1->0 Toggle 0->1 Direction 
+clk    Yes    Yes         Yes         INPUT     
+rst    No     No          Yes         INPUT     
+en     Yes    Yes         Yes         INPUT     
+d[6:0] Yes    Yes         Yes         INPUT     
+q[6:0] Yes    Yes         Yes         OUTPUT    
+
+
+-------------------------------------------------------------------------------
+Toggle Coverage for Module : reg_en ( parameter WIDTH=8 ) 
+Toggle Coverage for Module self-instances : 
+cpu_tb.DUT.reg_a
+----------------
+SCORE  TOGGLE 
+ 83.33  50.00 
+
+cpu_tb.DUT.reg_b
+----------------
+SCORE  TOGGLE 
+ 86.84  60.53 
+
+                Total Covered Percent 
+Totals          5     2       40.00   
+Total Bits      38    23      60.53   
+Total Bits 0->1 19    12      63.16   
+Total Bits 1->0 19    11      57.89   
+
+                            
+Ports          5  2  40.00  
+Port Bits      38 23 60.53  
+Port Bits 0->1 19 12 63.16  
+Port Bits 1->0 19 11 57.89  
+
+Port Details
+       Toggle Toggle 1->0 Toggle 0->1 Direction 
+clk    Yes    Yes         Yes         INPUT     
+rst    No     No          Yes         INPUT     
+en     Yes    Yes         Yes         INPUT     
+d[4:0] Yes    Yes         Yes         INPUT     
+d[7:5] No     No          No          INPUT     
+q[3:0] Yes    Yes         Yes         OUTPUT    
+q[7:4] No     No          No          OUTPUT    
+
+
+-------------------------------------------------------------------------------
+Toggle Coverage for Module : reg_en ( parameter WIDTH=16 ) 
+Toggle Coverage for Module self-instances : 
+cpu_tb.DUT.output_reg
+----------------
+SCORE  TOGGLE 
+ 78.57  35.71 
+
+                Total Covered Percent 
+Totals          5     2       40.00   
+Total Bits      70    25      35.71   
+Total Bits 0->1 35    13      37.14   
+Total Bits 1->0 35    12      34.29   
+
+                            
+Ports          5  2  40.00  
+Port Bits      70 25 35.71  
+Port Bits 0->1 35 13 37.14  
+Port Bits 1->0 35 12 34.29  
+
+Port Details
+        Toggle Toggle 1->0 Toggle 0->1 Direction 
+clk     Yes    Yes         Yes         INPUT     
+rst     No     No          Yes         INPUT     
+en      Yes    Yes         Yes         INPUT     
+d[4:0]  Yes    Yes         Yes         INPUT     
+d[15:5] No     No          No          INPUT     
+q[4:0]  Yes    Yes         Yes         OUTPUT    
+q[15:5] No     No          No          OUTPUT    
+
+
+-------------------------------------------------------------------------------
+Branch Coverage for Module : reg_en
+         Line No. Total Covered Percent 
+Branches          3     3       100.00  
+IF       16       3     3       100.00  
+
+
+16                 if(!rst)
+                   -1-  
+17                     q <= '0;
+                       ==>
+18         
+19                 else if(en)
+                        -2-  
+20                     q <= d;
+                       ==>
+                       MISSING_ELSE
+                       ==>
+
+Branches:
+
+-1- -2- Status  
+1   -   Covered 
+0   1   Covered 
+0   0   Covered 
+
+
+-------------------------------------------------------------------------------
+===============================================================================
+Module Instance : cpu_tb.DUT.output_reg
+===============================================================================
+
+Instance :
+
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 78.57 100.00  35.71 --     100.00 
+
+
+Instance's subtree :
+
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 78.57 100.00  35.71 --     100.00 
+
+
+Module : 
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME   
+ 88.14 100.00  64.43 --     100.00 reg_en 
+
+
+Parent : 
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME 
+ 78.81  95.24  47.87 --      93.33 DUT  
+
+
+Subtrees :
+
+
+no children
+----------------
+
+
+-------------------------------------------------------------------------------
+Line Coverage for Instance : cpu_tb.DUT.output_reg
+
+             Line No.   Total   Covered  Percent
+TOTAL                        4        4   100.00
+ALWAYS             16        4        4   100.00
+
+15                      
+16         1/1                  if(!rst)
+17         1/1                      q <= '0;
+18                      
+19         1/1                  else if(en)
+20         1/1                      q <= d;
+                        MISSING_ELSE
+
+-------------------------------------------------------------------------------
+Toggle Coverage for Instance : cpu_tb.DUT.output_reg
+                Total Covered Percent 
+Totals          5     2       40.00   
+Total Bits      70    25      35.71   
+Total Bits 0->1 35    13      37.14   
+Total Bits 1->0 35    12      34.29   
+
+                            
+Ports          5  2  40.00  
+Port Bits      70 25 35.71  
+Port Bits 0->1 35 13 37.14  
+Port Bits 1->0 35 12 34.29  
+
+Port Details
+        Toggle Toggle 1->0 Toggle 0->1 Direction 
+clk     Yes    Yes         Yes         INPUT     
+rst     No     No          Yes         INPUT     
+en      Yes    Yes         Yes         INPUT     
+d[4:0]  Yes    Yes         Yes         INPUT     
+d[15:5] No     No          No          INPUT     
+q[4:0]  Yes    Yes         Yes         OUTPUT    
+q[15:5] No     No          No          OUTPUT    
+
+
+-------------------------------------------------------------------------------
+Branch Coverage for Instance : cpu_tb.DUT.output_reg
+         Line No. Total Covered Percent 
+Branches          3     3       100.00  
+IF       16       3     3       100.00  
+
+
+16                 if(!rst)
+                   -1-  
+17                     q <= '0;
+                       ==>
+18         
+19                 else if(en)
+                        -2-  
+20                     q <= d;
+                       ==>
+                       MISSING_ELSE
+                       ==>
+
+Branches:
+
+-1- -2- Status  
+1   -   Covered 
+0   1   Covered 
+0   0   Covered 
+
+
+-------------------------------------------------------------------------------
+===============================================================================
+Module Instance : cpu_tb.DUT.reg_a
+===============================================================================
+
+Instance :
+
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 83.33 100.00  50.00 --     100.00 
+
+
+Instance's subtree :
+
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 83.33 100.00  50.00 --     100.00 
+
+
+Module : 
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME   
+ 88.14 100.00  64.43 --     100.00 reg_en 
+
+
+Parent : 
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME 
+ 78.81  95.24  47.87 --      93.33 DUT  
+
+
+Subtrees :
+
+
+no children
+----------------
+
+
+-------------------------------------------------------------------------------
+Line Coverage for Instance : cpu_tb.DUT.reg_a
+
+             Line No.   Total   Covered  Percent
+TOTAL                        4        4   100.00
+ALWAYS             16        4        4   100.00
+
+15                      
+16         1/1                  if(!rst)
+17         1/1                      q <= '0;
+18                      
+19         1/1                  else if(en)
+20         1/1                      q <= d;
+                        MISSING_ELSE
+
+-------------------------------------------------------------------------------
+Toggle Coverage for Instance : cpu_tb.DUT.reg_a
+                Total Covered Percent 
+Totals          5     2       40.00   
+Total Bits      38    19      50.00   
+Total Bits 0->1 19    11      57.89   
+Total Bits 1->0 19    8       42.11   
+
+                            
+Ports          5  2  40.00  
+Port Bits      38 19 50.00  
+Port Bits 0->1 19 11 57.89  
+Port Bits 1->0 19 8  42.11  
+
+Port Details
+       Toggle Toggle 1->0 Toggle 0->1 Direction 
+clk    Yes    Yes         Yes         INPUT     
+rst    No     No          Yes         INPUT     
+en     Yes    Yes         Yes         INPUT     
+d[0]   No     No          Yes         INPUT     
+d[3:1] Yes    Yes         Yes         INPUT     
+d[7:4] No     No          No          INPUT     
+q[0]   No     No          Yes         OUTPUT    
+q[3:1] Yes    Yes         Yes         OUTPUT    
+q[7:4] No     No          No          OUTPUT    
+
+
+-------------------------------------------------------------------------------
+Branch Coverage for Instance : cpu_tb.DUT.reg_a
+         Line No. Total Covered Percent 
+Branches          3     3       100.00  
+IF       16       3     3       100.00  
+
+
+16                 if(!rst)
+                   -1-  
+17                     q <= '0;
+                       ==>
+18         
+19                 else if(en)
+                        -2-  
+20                     q <= d;
+                       ==>
+                       MISSING_ELSE
+                       ==>
+
+Branches:
+
+-1- -2- Status  
+1   -   Covered 
+0   1   Covered 
+0   0   Covered 
+
+
+-------------------------------------------------------------------------------
+===============================================================================
+Module Instance : cpu_tb.DUT.reg_b
+===============================================================================
+
+Instance :
+
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 86.84 100.00  60.53 --     100.00 
+
+
+Instance's subtree :
+
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 86.84 100.00  60.53 --     100.00 
+
+
+Module : 
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME   
+ 88.14 100.00  64.43 --     100.00 reg_en 
+
+
+Parent : 
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME 
+ 78.81  95.24  47.87 --      93.33 DUT  
+
+
+Subtrees :
+
+
+no children
+----------------
+
+
+-------------------------------------------------------------------------------
+Line Coverage for Instance : cpu_tb.DUT.reg_b
+
+             Line No.   Total   Covered  Percent
+TOTAL                        4        4   100.00
+ALWAYS             16        4        4   100.00
+
+15                      
+16         1/1                  if(!rst)
+17         1/1                      q <= '0;
+18                      
+19         1/1                  else if(en)
+20         1/1                      q <= d;
+                        MISSING_ELSE
+
+-------------------------------------------------------------------------------
+Toggle Coverage for Instance : cpu_tb.DUT.reg_b
+                Total Covered Percent 
+Totals          5     2       40.00   
+Total Bits      38    23      60.53   
+Total Bits 0->1 19    12      63.16   
+Total Bits 1->0 19    11      57.89   
+
+                            
+Ports          5  2  40.00  
+Port Bits      38 23 60.53  
+Port Bits 0->1 19 12 63.16  
+Port Bits 1->0 19 11 57.89  
+
+Port Details
+       Toggle Toggle 1->0 Toggle 0->1 Direction 
+clk    Yes    Yes         Yes         INPUT     
+rst    No     No          Yes         INPUT     
+en     Yes    Yes         Yes         INPUT     
+d[4:0] Yes    Yes         Yes         INPUT     
+d[7:5] No     No          No          INPUT     
+q[3:0] Yes    Yes         Yes         OUTPUT    
+q[7:4] No     No          No          OUTPUT    
+
+
+-------------------------------------------------------------------------------
+Branch Coverage for Instance : cpu_tb.DUT.reg_b
+         Line No. Total Covered Percent 
+Branches          3     3       100.00  
+IF       16       3     3       100.00  
+
+
+16                 if(!rst)
+                   -1-  
+17                     q <= '0;
+                       ==>
+18         
+19                 else if(en)
+                        -2-  
+20                     q <= d;
+                       ==>
+                       MISSING_ELSE
+                       ==>
+
+Branches:
+
+-1- -2- Status  
+1   -   Covered 
+0   1   Covered 
+0   0   Covered 
+
+
+-------------------------------------------------------------------------------
+===============================================================================
+Module Instance : cpu_tb.DUT.cmd_reg
+===============================================================================
+
+Instance :
+
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 99.02 100.00  97.06 --     100.00 
+
+
+Instance's subtree :
+
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 99.02 100.00  97.06 --     100.00 
+
+
+Module : 
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME   
+ 88.14 100.00  64.43 --     100.00 reg_en 
+
+
+Parent : 
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME 
+ 78.81  95.24  47.87 --      93.33 DUT  
+
+
+Subtrees :
+
+
+no children
+----------------
+
+
+-------------------------------------------------------------------------------
+Line Coverage for Instance : cpu_tb.DUT.cmd_reg
+
+             Line No.   Total   Covered  Percent
+TOTAL                        4        4   100.00
+ALWAYS             16        4        4   100.00
+
+15                      
+16         1/1                  if(!rst)
+17         1/1                      q <= '0;
+18                      
+19         1/1                  else if(en)
+20         1/1                      q <= d;
+                        MISSING_ELSE
+
+-------------------------------------------------------------------------------
+Toggle Coverage for Instance : cpu_tb.DUT.cmd_reg
+                Total Covered Percent 
+Totals          5     4       80.00   
+Total Bits      34    33      97.06   
+Total Bits 0->1 17    17      100.00  
+Total Bits 1->0 17    16      94.12   
+
+                            
+Ports          5  4  80.00  
+Port Bits      34 33 97.06  
+Port Bits 0->1 17 17 100.00 
+Port Bits 1->0 17 16 94.12  
+
+Port Details
+       Toggle Toggle 1->0 Toggle 0->1 Direction 
+clk    Yes    Yes         Yes         INPUT     
+rst    No     No          Yes         INPUT     
+en     Yes    Yes         Yes         INPUT     
+d[6:0] Yes    Yes         Yes         INPUT     
+q[6:0] Yes    Yes         Yes         OUTPUT    
+
+
+-------------------------------------------------------------------------------
+Branch Coverage for Instance : cpu_tb.DUT.cmd_reg
+         Line No. Total Covered Percent 
+Branches          3     3       100.00  
+IF       16       3     3       100.00  
+
+
+16                 if(!rst)
+                   -1-  
+17                     q <= '0;
+                       ==>
+18         
+19                 else if(en)
+                        -2-  
+20                     q <= d;
+                       ==>
+                       MISSING_ELSE
+                       ==>
+
+Branches:
+
+-1- -2- Status  
+1   -   Covered 
+0   1   Covered 
+0   0   Covered 
+
+

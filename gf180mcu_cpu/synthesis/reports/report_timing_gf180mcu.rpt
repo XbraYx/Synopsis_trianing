@@ -1,0 +1,124 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : cpu_WIDTH8_MEM_DEPTH256
+Version: X-2025.06-SP3
+Date   : Fri Jun 12 01:28:30 2026
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: gf180mcu_fd_sc_mcu7t5v0__tt_025C_1v80   Library: gf180mcu_fd_sc_mcu7t5v0__tt_025C_1v80
+Wire Load Model Mode: top
+
+  Startpoint: reg_b/q_reg[4]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: zero_reg (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             8.00       8.00
+  reg_b/q_reg[4]/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                                                          0.00 #     8.00 r
+  reg_b/q_reg[4]/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                                                          9.72      17.72 r
+  reg_b/q[4] (reg_en_WIDTH8_1)                            0.00      17.72 r
+  alu_inst/operand_b[4] (ALU_WIDTH8)                      0.00      17.72 r
+  alu_inst/U95/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)     5.63      23.35 f
+  alu_inst/U131/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)     4.04      27.39 r
+  alu_inst/U132/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)
+                                                          2.91      30.31 f
+  alu_inst/U136/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)     2.77      33.08 r
+  alu_inst/U78/ZN (gf180mcu_fd_sc_mcu7t5v0__inv_1)        1.82      34.90 f
+  alu_inst/U325/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)     1.51      36.41 r
+  alu_inst/U326/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)
+                                                          0.87      37.28 f
+  alu_inst/U712/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)     1.18      38.46 r
+  alu_inst/U720/ZN (gf180mcu_fd_sc_mcu7t5v0__nand4_1)     0.77      39.24 f
+  alu_inst/U721/ZN (gf180mcu_fd_sc_mcu7t5v0__nor4_1)      1.96      41.20 r
+  alu_inst/U722/ZN (gf180mcu_fd_sc_mcu7t5v0__nand4_1)     2.14      43.33 f
+  alu_inst/div_2/u_div/DP_OP_35_125_7078/I2[3] (ALU_WIDTH8_DP_OP_35_125_7078_1)
+                                                          0.00      43.33 f
+  alu_inst/div_2/u_div/DP_OP_35_125_7078/U822/ZN (gf180mcu_fd_sc_mcu7t5v0__xnor2_1)
+                                                          2.38      45.71 f
+  alu_inst/div_2/u_div/DP_OP_35_125_7078/U797/ZN (gf180mcu_fd_sc_mcu7t5v0__oai22_1)
+                                                          2.06      47.77 r
+  alu_inst/div_2/u_div/DP_OP_35_125_7078/U1003/S (gf180mcu_fd_sc_mcu7t5v0__addh_1)
+                                                          2.43      50.20 f
+  alu_inst/div_2/u_div/DP_OP_35_125_7078/U662/S (gf180mcu_fd_sc_mcu7t5v0__addf_1)
+                                                          3.63      53.82 r
+  alu_inst/div_2/u_div/DP_OP_35_125_7078/U661/S (gf180mcu_fd_sc_mcu7t5v0__addf_1)
+                                                          2.87      56.70 f
+  alu_inst/div_2/u_div/DP_OP_35_125_7078/U506/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+                                                          0.66      57.36 r
+  alu_inst/div_2/u_div/DP_OP_35_125_7078/U491/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.41      57.76 f
+  alu_inst/div_2/u_div/DP_OP_35_125_7078/U489/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          1.16      58.93 r
+  alu_inst/div_2/u_div/DP_OP_35_125_7078/U437/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.62      59.55 f
+  alu_inst/div_2/u_div/DP_OP_35_125_7078/U384/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.84      60.39 r
+  alu_inst/div_2/u_div/DP_OP_35_125_7078/U377/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.56      60.95 f
+  alu_inst/div_2/u_div/DP_OP_35_125_7078/U367/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.83      61.78 r
+  alu_inst/div_2/u_div/DP_OP_35_125_7078/U360/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.56      62.34 f
+  alu_inst/div_2/u_div/DP_OP_35_125_7078/U350/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.83      63.18 r
+  alu_inst/div_2/u_div/DP_OP_35_125_7078/U343/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.56      63.74 f
+  alu_inst/div_2/u_div/DP_OP_35_125_7078/U333/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.83      64.57 r
+  alu_inst/div_2/u_div/DP_OP_35_125_7078/U326/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.76      65.33 f
+  alu_inst/div_2/u_div/DP_OP_35_125_7078/U316/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          1.40      66.72 r
+  alu_inst/div_2/u_div/DP_OP_35_125_7078/U309/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.94      67.66 f
+  alu_inst/div_2/u_div/DP_OP_35_125_7078/U299/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          1.47      69.13 r
+  alu_inst/div_2/u_div/DP_OP_35_125_7078/U292/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.94      70.06 f
+  alu_inst/div_2/u_div/DP_OP_35_125_7078/U1027/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          1.47      71.53 r
+  alu_inst/div_2/u_div/DP_OP_35_125_7078/U275/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.87      72.40 f
+  alu_inst/div_2/u_div/DP_OP_35_125_7078/U271/CO (gf180mcu_fd_sc_mcu7t5v0__addf_1)
+                                                          2.46      74.86 f
+  alu_inst/div_2/u_div/DP_OP_35_125_7078/U269/CO (gf180mcu_fd_sc_mcu7t5v0__addf_1)
+                                                          2.46      77.33 f
+  alu_inst/div_2/u_div/DP_OP_35_125_7078/U265/ZN (gf180mcu_fd_sc_mcu7t5v0__xnor2_1)
+                                                          1.43      78.76 f
+  alu_inst/div_2/u_div/DP_OP_35_125_7078/O1[32] (ALU_WIDTH8_DP_OP_35_125_7078_1)
+                                                          0.00      78.76 f
+  alu_inst/U116/Z (gf180mcu_fd_sc_mcu7t5v0__or2_1)        1.70      80.46 f
+  alu_inst/U28/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi222_1)     3.10      83.56 r
+  alu_inst/U26/ZN (gf180mcu_fd_sc_mcu7t5v0__nand4_1)      1.07      84.63 f
+  alu_inst/U25/ZN (gf180mcu_fd_sc_mcu7t5v0__nor4_1)       1.95      86.58 r
+  alu_inst/zero (ALU_WIDTH8)                              0.00      86.58 r
+  U2/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)                  1.24      87.82 r
+  zero_reg/D (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)          0.00      87.82 r
+  data arrival time                                                 87.82
+
+  clock clk (rise edge)                                 100.00     100.00
+  clock network delay (ideal)                             8.00     108.00
+  clock uncertainty                                     -10.00      98.00
+  zero_reg/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)        0.00      98.00 r
+  library setup time                                     -0.43      97.57
+  data required time                                                97.57
+  --------------------------------------------------------------------------
+  data required time                                                97.57
+  data arrival time                                                -87.82
+  --------------------------------------------------------------------------
+  slack (MET)                                                        9.75
+
+
+1

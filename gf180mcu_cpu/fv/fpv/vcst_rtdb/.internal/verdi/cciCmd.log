@@ -1,0 +1,16 @@
+22:46:48 : gui:pc-064-243.cic.ipn.mx:44221
+22:46:48 : ___vcstRenameMan
+22:46:48 : MasterSourceFile scripts/fpv_script.tcl
+22:47:01 : ___fvSavePropDBToStream
+22:47:05 : ___vcDumpDefMsgColor
+22:47:07 : get_blackbox -designs -verdi
+22:47:07 : get_glassbox -verdi
+22:47:09 : get_snips -verdi
+22:47:09 : ___fvReportGridUsage /home/temporal11/digitalDesign/gf180mcu_cpu/fv/fpv/vcst_rtdb/.internal/verdi/gridUsage.xml0
+22:47:09 : ___fvWaitAnnotation
+22:47:10 : ___fvSetReuseWave
+22:47:14 : ___fvSyncSignoffCovParam {action aaMonetSyncSignoffCovParam -effortIndex 0 -trigger}
+22:47:14 : ___vcChangeMsgColor msg_color_warn magenta
+22:47:14 : ___vcChangeMsgColor msg_color_info black
+22:47:27 : ___fvReportGridUsage /home/temporal11/digitalDesign/gf180mcu_cpu/fv/fpv/vcst_rtdb/.internal/verdi/gridUsage.xml1
+22:50:23 : exit

@@ -1,0 +1,95 @@
+****************************************
+Report : timing
+        -path_type full
+        -delay_type max
+        -max_paths 1
+        -report_by design
+        -nosplit
+        -nets
+        -capacitance
+        -attributes
+        -physical
+Design : counter_DATA_WIDTH16
+Version: X-2025.06-SP2
+Date   : Wed Jun 10 13:13:36 2026
+****************************************
+
+  Startpoint: q_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: q_reg[15] (rising edge-triggered flip-flop clocked by clk)
+  Mode: functional
+  Corner: typical
+  Scenario: functional_typical
+  Path Group: clk
+  Path Type: max
+
+
+Attributes
+    b - black-box (unknown)
+    s - size_only
+    d - dont_touch
+    u - dont_use
+    g - generic
+    h - hierarchical
+    i - ideal
+    n - noncombinational
+    E - extracted timing model
+    Q - Quick timing model
+
+
+  Point                                                         Fanout    Cap       Incr      Path          Location       Attributes
+  -----------------------------------------------------------------------------------------------------------------------------------------
+  clock clk (rise edge)                                                             0.00      0.00
+  clock network delay (propagated)                                                  5.59      5.59
+
+  q_reg[0]/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)                                  0.00      5.59 r    (366.56,364.80)   s, n
+  q_reg[0]/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)                                    3.06      8.65 r    (384.33,364.79)   s, n
+  q[0] (net)                                                       3      0.12
+  add_x_1/U15/CO (gf180mcu_fd_sc_mcu7t5v0__addh_1)                                  0.79      9.44 r    (356.48,360.93)
+  add_x_1/n14 (net)                                                1      0.01
+  add_x_1/U14/CO (gf180mcu_fd_sc_mcu7t5v0__addh_1)                                  0.56      9.99 r    (365.84,392.29)
+  add_x_1/n13 (net)                                                1      0.01
+  add_x_1/U13/CO (gf180mcu_fd_sc_mcu7t5v0__addh_1)                                  0.50     10.50 r    (375.36,403.95)
+  add_x_1/n12 (net)                                                1      0.01
+  add_x_1/copt_h_inst_1631/Z (gf180mcu_fd_sc_mcu7t5v0__dlya_1)                      0.67     11.17 r    (364.19,396.15)
+  add_x_1/copt_net_18 (net)                                        1      0.01
+  add_x_1/U12/CO (gf180mcu_fd_sc_mcu7t5v0__addh_1)                                  0.52     11.69 r    (356.48,407.97)
+  add_x_1/n11 (net)                                                1      0.01
+  add_x_1/U11/CO (gf180mcu_fd_sc_mcu7t5v0__addh_1)                                  0.51     12.20 r    (365.84,415.81)
+  add_x_1/n10 (net)                                                1      0.01
+  add_x_1/U10/CO (gf180mcu_fd_sc_mcu7t5v0__addh_1)                                  0.56     12.76 r    (366.00,411.79)
+  add_x_1/n9 (net)                                                 1      0.01
+  add_x_1/U9/CO (gf180mcu_fd_sc_mcu7t5v0__addh_1)                                   0.52     13.27 r    (393.28,403.95)
+  add_x_1/n8 (net)                                                 1      0.01
+  add_x_1/U8/CO (gf180mcu_fd_sc_mcu7t5v0__addh_1)                                   0.55     13.83 r    (394.00,403.95)
+  add_x_1/n7 (net)                                                 1      0.01
+  add_x_1/U7/CO (gf180mcu_fd_sc_mcu7t5v0__addh_1)                                   0.62     14.44 r    (403.52,415.81)
+  add_x_1/n6 (net)                                                 1      0.01
+  add_x_1/U6/CO (gf180mcu_fd_sc_mcu7t5v0__addh_1)                                   0.66     15.10 r    (420.16,380.43)
+  add_x_1/n5 (net)                                                 1      0.01
+  add_x_1/U5/CO (gf180mcu_fd_sc_mcu7t5v0__addh_1)                                   0.58     15.68 r    (374.40,356.91)
+  add_x_1/n4 (net)                                                 1      0.01
+  add_x_1/U4/CO (gf180mcu_fd_sc_mcu7t5v0__addh_1)                                   0.57     16.25 r    (385.04,364.75)
+  add_x_1/n3 (net)                                                 1      0.01
+  add_x_1/U3/CO (gf180mcu_fd_sc_mcu7t5v0__addh_1)                                   0.53     16.78 r    (387.84,384.45)
+  add_x_1/n2 (net)                                                 1      0.01
+  add_x_1/U2/CO (gf180mcu_fd_sc_mcu7t5v0__addh_1)                                   0.56     17.34 r    (384.32,380.43)
+  add_x_1/n1 (net)                                                 1      0.01
+  add_x_1/U19/Z (gf180mcu_fd_sc_mcu7t5v0__xor2_1)                                   0.58     17.92 r    (388.17,368.49)
+  add_x_1/SUM[15] (net)                                            1      0.00
+  q_reg[15]/D (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)                                   0.00     17.92 r    (388.08,372.64)   s, n
+  data arrival time                                                                          17.92
+
+  clock clk (rise edge)                                                           100.00    100.00
+  clock network delay (propagated)                                                  0.83    100.83
+  q_reg[15]/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)                                 0.00    100.83 r    (385.60,372.64)   s, n
+  clock uncertainty                                                               -10.00     90.83
+  library setup time                                                               -0.39     90.44
+  data required time                                                                         90.44
+  -----------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                         90.44
+  data arrival time                                                                         -17.92
+  -----------------------------------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                72.52
+
+
+1

@@ -1,0 +1,538 @@
+===============================================================================
+Module : prueba
+===============================================================================
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 96.28  91.38 100.00 100.00  93.75 
+
+Source File(s) : 
+
+/home/temporal11/digitalDesign/sky130_trafic_light/simulation/../rtl/prueba.sv
+
+Module self-instances :
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME          
+ 96.28  91.38 100.00 100.00  93.75 prueba_tb.DUT 
+
+
+
+-------------------------------------------------------------------------------
+Line Coverage for Module : prueba
+
+             Line No.   Total   Covered  Percent
+TOTAL                       58       53    91.38
+ALWAYS             19       58       53    91.38
+
+18                      always @(posedge clk) begin
+19         1/1              if (rst) begin
+20         1/1                  time_counter <= 0;
+21         1/1                  state <= 0;
+22         1/1                  toggle <= 0;
+23         1/1                  S1 <= GREEN;
+24         1/1                  S2 <= RED;
+25                          end else begin
+26         1/1                  case (state)
+27                                  0: begin  // Primer estado arranca el semaforo para S1 en verde durante 5 tiempos y S2 en rojo
+28         1/1                          if (time_counter < 4) begin
+29         1/1                              S1 <= GREEN;
+30         1/1                              S2 <= RED;
+31         1/1                              time_counter <= time_counter + 1;
+32                                      end  else begin // pasa al siguiente estado y vuelve el contador a 0
+33         1/1                              state <= 1;
+34         1/1                              time_counter <= 0;
+35                                      end
+36                                  end
+37                                  
+38                                  1: begin  // Segundo estado ahora se hace el cambio de S1 en verde a amarillo durante 2 tiempos mientras S2 se queda en rojo
+39         1/1                          if (time_counter < 2) begin
+40         1/1                              S1 <= YELLOW;
+41         1/1                              S2 <= RED;
+42         1/1                              time_counter <= time_counter + 1;
+43                                      end  else begin
+44         1/1                              state <= 2;
+45         1/1                              time_counter <= 0;
+46                                      end
+47                                  end
+48                                  2: begin  // Parpadeo de amarillo S1
+49         1/1                          if (time_counter < 4) begin
+50         1/1                              S2 <= RED;
+51         1/1                              if (toggle)
+52         1/1                                  S1 <= YELLOW;
+53                                          else
+54         1/1                                  S1 <= OFF;
+55         1/1                              toggle <= ~toggle;  // Alterna cada ciclo de reloj
+56         1/1                              time_counter <= time_counter + 1;
+57                                      end else begin
+58         1/1                              S1 <= OFF;
+59         1/1                              state <= 3;
+60         1/1                              time_counter <= 0;
+61         1/1                              toggle <= 0;  // Reinicia el toggle
+62                                      end
+63                                  end
+64                      
+65                                  3: begin  // Cuarto estado ahora S2 esta en verde y S1 en rojo durante 5 tiempos
+66         1/1                          if (time_counter < 4) begin
+67         1/1                              S1 <= RED;
+68         1/1                              S2 <= GREEN;
+69         1/1                              time_counter <= time_counter + 1;
+70                                      end  else begin
+71         1/1                              state <= 4;
+72         1/1                              time_counter <= 0;
+73                                      end
+74                                  end
+75                                  4: begin  // Quinto estado ahora se hace el cambio de S2 en verde a amarillo durante 2 tiempos mientras S1 se queda en rojo
+76         1/1                          if (time_counter < 2) begin
+77         1/1                              S1 <= RED;
+78         1/1                              S2 <= YELLOW;
+79         1/1                              time_counter <= time_counter + 1;
+80                                      end  else begin
+81         1/1                              state <= 5;
+82         1/1                              time_counter <= 0;
+83                                      end
+84                                  end
+85                      
+86                                  5: begin  // Parpadeo de amarillo S2
+87         1/1                          if (time_counter < 4 ) begin
+88         1/1                              S1 <= RED;
+89         1/1                              if (toggle)
+90         1/1                                  S2 <= YELLOW;
+91                                          else
+92         1/1                                  S2 <= OFF;
+93         1/1                              toggle <= ~toggle;  // Alterna cada ciclo de reloj
+94         1/1                              time_counter <= time_counter + 1;
+95                                      end else begin
+96         1/1                              S2 <= OFF;
+97         1/1                              state <= 0;  // Vuelve al primer estado
+98         1/1                              time_counter <= 0;
+99         1/1                              toggle <= 0;  // Reinicia el toggle
+100                                     end
+101                                 end
+102                                 default: begin
+103        0/1     ==>                  state <= 0;
+104        0/1     ==>                  time_counter <= 0;
+105        0/1     ==>                  toggle <= 0;
+106        0/1     ==>                  S1 <= GREEN;
+107        0/1     ==>                  S2 <= RED;
+
+-------------------------------------------------------------------------------
+Toggle Coverage for Module : prueba
+                Total Covered Percent 
+Totals          7     7       100.00  
+Total Bits      30    30      100.00  
+Total Bits 0->1 15    15      100.00  
+Total Bits 1->0 15    15      100.00  
+
+                            
+Ports          4  4  100.00 
+Port Bits      16 16 100.00 
+Port Bits 0->1 8  8  100.00 
+Port Bits 1->0 8  8  100.00 
+
+                              
+Signals          3  3  100.00 
+Signal Bits      14 14 100.00 
+Signal Bits 0->1 7  7  100.00 
+Signal Bits 1->0 7  7  100.00 
+
+Port Details
+        Toggle Toggle 1->0 Toggle 0->1 Direction 
+clk     Yes    Yes         Yes         INPUT     
+rst     Yes    Yes         Yes         INPUT     
+S1[2:0] Yes    Yes         Yes         OUTPUT    
+S2[2:0] Yes    Yes         Yes         OUTPUT    
+
+Signal Details
+                  Toggle Toggle 1->0 Toggle 0->1 
+time_counter[2:0] Yes    Yes         Yes         
+state[2:0]        Yes    Yes         Yes         
+toggle            Yes    Yes         Yes         
+
+
+-------------------------------------------------------------------------------
+FSM Coverage for Module : prueba
+Summary for FSM :: state
+            Total Covered Percent                         
+States      6     6       100.00  (Not included in score) 
+Transitions 10    10      100.00                          
+Sequences   0     0                                       
+
+State, Transition and Sequence Details for FSM :: state
+-------------------------------------------------------------------------------
+states Line No. Covered 
+'h0    21       Covered 
+'h1    33       Covered 
+'h2    44       Covered 
+'h3    59       Covered 
+'h4    71       Covered 
+'h5    81       Covered 
+
+transitions Line No. Covered 
+'h0->'h1    33       Covered 
+'h1->'h0    21       Covered 
+'h1->'h2    44       Covered 
+'h2->'h0    21       Covered 
+'h2->'h3    59       Covered 
+'h3->'h0    21       Covered 
+'h3->'h4    71       Covered 
+'h4->'h0    21       Covered 
+'h4->'h5    81       Covered 
+'h5->'h0    21       Covered 
+
+
+-------------------------------------------------------------------------------
+Branch Coverage for Module : prueba
+         Line No. Total Covered Percent 
+Branches          16    15      93.75   
+IF       19       16    15      93.75   
+
+
+19             if (rst) begin
+               -1-  
+20                 time_counter <= 0;
+                   ==>
+21                 state <= 0;
+22                 toggle <= 0;
+23                 S1 <= GREEN;
+24                 S2 <= RED;
+25             end else begin
+26                 case (state)
+                   -2-  
+27                     0: begin  // Primer estado arranca el semaforo para S1 en verde durante 5 tiempos y S2 en rojo
+28                         if (time_counter < 4) begin
+                           -3-  
+29                             S1 <= GREEN;
+                               ==>
+30                             S2 <= RED;
+31                             time_counter <= time_counter + 1;
+32                         end  else begin // pasa al siguiente estado y vuelve el contador a 0
+33                             state <= 1;
+                               ==>
+34                             time_counter <= 0;
+35                         end
+36                     end
+37                     
+38                     1: begin  // Segundo estado ahora se hace el cambio de S1 en verde a amarillo durante 2 tiempos mientras S2 se queda en rojo
+39                         if (time_counter < 2) begin
+                           -4-  
+40                             S1 <= YELLOW;
+                               ==>
+41                             S2 <= RED;
+42                             time_counter <= time_counter + 1;
+43                         end  else begin
+44                             state <= 2;
+                               ==>
+45                             time_counter <= 0;
+46                         end
+47                     end
+48                     2: begin  // Parpadeo de amarillo S1
+49                         if (time_counter < 4) begin
+                           -5-  
+50                             S2 <= RED;
+51                             if (toggle)
+                               -6-  
+52                                 S1 <= YELLOW;
+                                   ==>
+53                             else
+54                                 S1 <= OFF;
+                                   ==>
+55                             toggle <= ~toggle;  // Alterna cada ciclo de reloj
+56                             time_counter <= time_counter + 1;
+57                         end else begin
+58                             S1 <= OFF;
+                               ==>
+59                             state <= 3;
+60                             time_counter <= 0;
+61                             toggle <= 0;  // Reinicia el toggle
+62                         end
+63                     end
+64         
+65                     3: begin  // Cuarto estado ahora S2 esta en verde y S1 en rojo durante 5 tiempos
+66                         if (time_counter < 4) begin
+                           -7-  
+67                             S1 <= RED;
+                               ==>
+68                             S2 <= GREEN;
+69                             time_counter <= time_counter + 1;
+70                         end  else begin
+71                             state <= 4;
+                               ==>
+72                             time_counter <= 0;
+73                         end
+74                     end
+75                     4: begin  // Quinto estado ahora se hace el cambio de S2 en verde a amarillo durante 2 tiempos mientras S1 se queda en rojo
+76                         if (time_counter < 2) begin
+                           -8-  
+77                             S1 <= RED;
+                               ==>
+78                             S2 <= YELLOW;
+79                             time_counter <= time_counter + 1;
+80                         end  else begin
+81                             state <= 5;
+                               ==>
+82                             time_counter <= 0;
+83                         end
+84                     end
+85         
+86                     5: begin  // Parpadeo de amarillo S2
+87                         if (time_counter < 4 ) begin
+                           -9-  
+88                             S1 <= RED;
+89                             if (toggle)
+                               -10-  
+90                                 S2 <= YELLOW;
+                                   ==>
+91                             else
+92                                 S2 <= OFF;
+                                   ==>
+93                             toggle <= ~toggle;  // Alterna cada ciclo de reloj
+94                             time_counter <= time_counter + 1;
+95                         end else begin
+96                             S2 <= OFF;
+                               ==>
+97                             state <= 0;  // Vuelve al primer estado
+98                             time_counter <= 0;
+99                             toggle <= 0;  // Reinicia el toggle
+100                        end
+101                    end
+102                    default: begin
+103                        state <= 0;
+                           ==>
+
+Branches:
+
+-1- -2-     -3- -4- -5- -6- -7- -8- -9- -10- Status      
+1   -       -   -   -   -   -   -   -   -    Covered     
+0   0       1   -   -   -   -   -   -   -    Covered     
+0   0       0   -   -   -   -   -   -   -    Covered     
+0   1       -   1   -   -   -   -   -   -    Covered     
+0   1       -   0   -   -   -   -   -   -    Covered     
+0   2       -   -   1   1   -   -   -   -    Covered     
+0   2       -   -   1   0   -   -   -   -    Covered     
+0   2       -   -   0   -   -   -   -   -    Covered     
+0   3       -   -   -   -   1   -   -   -    Covered     
+0   3       -   -   -   -   0   -   -   -    Covered     
+0   4       -   -   -   -   -   1   -   -    Covered     
+0   4       -   -   -   -   -   0   -   -    Covered     
+0   5       -   -   -   -   -   -   1   1    Covered     
+0   5       -   -   -   -   -   -   1   0    Covered     
+0   5       -   -   -   -   -   -   0   -    Covered     
+0   default -   -   -   -   -   -   -   -    Not Covered 
+
+
+-------------------------------------------------------------------------------
+===============================================================================
+Module Instance : prueba_tb.DUT
+===============================================================================
+
+Instance :
+
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 96.28  91.38 100.00 100.00  93.75 
+
+
+Instance's subtree :
+
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 96.28  91.38 100.00 100.00  93.75 
+
+
+Module : 
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME   
+ 96.28  91.38 100.00 100.00  93.75 prueba 
+
+
+Parent : 
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME      
+100.00 100.00 100.00 --     --     prueba_tb 
+
+
+Subtrees :
+
+
+no children
+----------------
+
+
+-------------------------------------------------------------------------------
+Since this is the module's only instance, the coverage report is the same as for the module.
+===============================================================================
+Module : prueba_tb
+===============================================================================
+SCORE  LINE   TOGGLE FSM    BRANCH 
+100.00 100.00 100.00 --     --     
+
+Source File(s) : 
+
+/home/temporal11/digitalDesign/sky130_trafic_light/simulation/prueba_tb.sv
+
+Module self-instances :
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME      
+100.00 100.00 100.00 --     --     prueba_tb 
+
+
+
+-------------------------------------------------------------------------------
+Line Coverage for Module : prueba_tb
+
+             Line No.   Total   Covered  Percent
+TOTAL                       68       68   100.00
+INITIAL            36       62       62   100.00
+INITIAL           100        1        1   100.00
+INITIAL           104        3        3   100.00
+INITIAL           124        2        2   100.00
+
+35                      initial begin : start 
+36         1/1              clk = 0; 
+37         1/1              rst = 1;
+38                          
+39         1/1              $display("=== Iniciando Simulación de Semáforos ===");
+40         1/1              $display("Código de colores: 001=Rojo | 010=Verde | 100=Amarillo");
+41                          
+42         2/2              #20;
+43         1/1              rst = 0;
+44                          
+45         1/1              $display("\n--- Reset desactivado, comienza simulación ---");
+46         2/2              #1000;  // Aumenta a 1000ns para ver al menos 2 ciclos completos
+47         1/1              rst = 1;
+48         2/2              #30;
+49         1/1              $display("\n--- Reset activado, finalizando simulación ---");
+50         1/1              rst = 0;
+51         2/2              #200;
+52                      
+53                          //=====================================================
+54                      // Verificar reset desde cada estado
+55                      //=====================================================
+56                      
+57                          // Reset desde state 1
+58         2/2              wait(DUT.state == 1);
+59         2/2              @(posedge clk);
+60         1/1              rst = 1;
+61         2/2              @(posedge clk);
+62         1/1              rst = 0;
+63                      
+64                          // Reset desde state 2
+65         2/2              wait(DUT.state == 2);
+66         2/2              @(posedge clk);
+67         1/1              rst = 1;
+68         2/2              @(posedge clk);
+69         1/1              rst = 0;
+70                      
+71                          // Reset desde state 3
+72         2/2              wait(DUT.state == 3);
+73         2/2              @(posedge clk);
+74         1/1              rst = 1;
+75         2/2              @(posedge clk);
+76         1/1              rst = 0;
+77                      
+78                          // Reset desde state 4
+79         2/2              wait(DUT.state == 4);
+80         2/2              @(posedge clk);
+81         1/1              rst = 1;
+82         2/2              @(posedge clk);
+83         1/1              rst = 0;
+84                      
+85                          // Reset desde state 5
+86         2/2              wait(DUT.state == 5);
+87         2/2              @(posedge clk);
+88         1/1              rst = 1;
+89         2/2              @(posedge clk);
+90         1/1              rst = 0;
+91                      
+92                          // Dejar correr algunos ciclos más
+93         3/3              repeat(50) @(posedge clk);
+                        REPEAT_FALSE
+94                          
+95         1/1              $info("Simulation completed ✅ ✅ ✅");
+96         1/1              $finish;
+97                      end
+98                      
+99                      initial begin
+100        1/1              $monitor("%0t ns | rst=%b | state=%0d | time_counter=%0d | S1=%b | S2=%b", $time, rst, DUT.state, DUT.time_counter, S1, S2);
+101                     end
+102                     
+103                     initial begin
+104        3/3              forever #10 clk = ~clk;
+105                     end
+106                     
+107                     //-------------------------------------------------------------------
+108                     // Stimuli
+109                     //-------------------------------------------------------------------
+110                     
+111                     
+112                     
+113                     //-------------------------------------------------------------------
+114                     // Tasks Definitions
+115                     //-------------------------------------------------------------------
+116                     
+117                     
+118                     
+119                     //-------------------------------------------------------------------
+120                     // FSDB Dump
+121                     //-------------------------------------------------------------------
+122                     
+123                     initial begin
+124        1/1          	$fsdbDumpfile("waveform.fsdb");
+125        1/1          	$fsdbDumpvars(0, DUT, "+all");	
+
+-------------------------------------------------------------------------------
+Toggle Coverage for Module : prueba_tb
+                Total Covered Percent 
+Totals          4     4       100.00  
+Total Bits      16    16      100.00  
+Total Bits 0->1 8     8       100.00  
+Total Bits 1->0 8     8       100.00  
+
+                              
+Signals          4  4  100.00 
+Signal Bits      16 16 100.00 
+Signal Bits 0->1 8  8  100.00 
+Signal Bits 1->0 8  8  100.00 
+
+Signal Details
+        Toggle Toggle 1->0 Toggle 0->1 
+clk     Yes    Yes         Yes         
+rst     Yes    Yes         Yes         
+S1[2:0] Yes    Yes         Yes         
+S2[2:0] Yes    Yes         Yes         
+
+
+-------------------------------------------------------------------------------
+===============================================================================
+Module Instance : prueba_tb
+===============================================================================
+
+Instance :
+
+SCORE  LINE   TOGGLE FSM    BRANCH 
+100.00 100.00 100.00 --     --     
+
+
+Instance's subtree :
+
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 97.45  96.03 100.00 100.00  93.75 
+
+
+Module : 
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME      
+100.00 100.00 100.00 --     --     prueba_tb 
+
+
+Parent : 
+
+none
+----------------
+
+
+Subtrees :
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME 
+ 96.28  91.38 100.00 100.00  93.75 DUT  
+
+
+
+-------------------------------------------------------------------------------
+Since this is the module's only instance, the coverage report is the same as for the module.

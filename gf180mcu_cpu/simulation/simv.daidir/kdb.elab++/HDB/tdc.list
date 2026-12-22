@@ -1,0 +1,6 @@
+../rtl/ALU.sv
+../rtl/control.sv
+../rtl/cpu.sv
+../rtl/memory.sv
+../rtl/reg_en.sv
+cpu_tb.sv

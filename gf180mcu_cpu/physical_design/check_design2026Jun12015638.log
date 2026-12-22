@@ -1,0 +1,39 @@
+****************************************
+ Report : check_design
+ Options: { pre_placement_stage }
+ Design : cpu_WIDTH8_MEM_DEPTH256
+ Version: X-2025.06-SP2
+ Date   : Fri Jun 12 01:56:38 2026
+****************************************
+
+****************************************
+Report : Data Mismatches
+Version: X-2025.06-SP2
+Date   : Fri Jun 12 01:56:38 2026
+****************************************
+No mismatches exist on the design.
+1
+1
+Information: There are no relative placement groups in the design. (NDMUI-173)
+1
+1
+
+  *** EMS Message summary ***
+  ----------------------------------------------------------------------------------------------------
+  Rule         Type   Count      Message
+  ----------------------------------------------------------------------------------------------------
+  DFT-011      Info   1          The design has no scan chain defined in the scandef.
+  DMM-104      Info   6          Mismatch type %mmtype is detected on object type %objtype at obj...
+  TCK-001      Warn   256        The reported endpoint '%endpoint' is unconstrained. Reason: '%re...
+  ----------------------------------------------------------------------------------------------------
+  Total 263 EMS messages : 0 errors, 256 warnings, 7 info.
+  ----------------------------------------------------------------------------------------------------
+
+  *** Non-EMS message summary *** 
+  ----------------------------------------------------------------------------------------------------
+   Rule         Type   Count      Message
+  ----------------------------------------------------------------------------------------------------
+     NDMUI-173   Info          1 There are no relative placement groups in the design.
+  ----------------------------------------------------------------------------------------------------
+  Total 1 non-EMS messages : 0 errors, 0 warnings, 1 info.
+  ----------------------------------------------------------------------------------------------------

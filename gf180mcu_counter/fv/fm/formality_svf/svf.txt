@@ -1,0 +1,143 @@
+
+
+##################################################################################
+# Copyright 2002-2026 Synopsys, Inc.  All rights reserved.
+# This Synopsys product and all associated documentation and files are
+# proprietary to Synopsys, Inc. and may only be used pursuant to the terms
+# and conditions of a written license agreement with Synopsys, Inc. All other
+# use, reproduction, modification, or distribution of the Synopsys product or
+# the associated documentation or files is strictly prohibited.
+##################################################################################
+
+
+## SVF file read: /home/share/benito/gf180mcu_counter/synthesis/default.svf
+
+guide \
+  -tool { Design Compiler } \
+  -version { X-2025.06-SP3 built Oct 16, 2025 } \
+  -SVF { 21.230 } \
+  -timestamp { Mon Jun  8 15:40:22 2026 } 
+
+## Operation Id: 1
+guide_environment \
+  { { dc_product_version X-2025.06-SP3 } \
+    { dc_product_build_date { Oct 16, 2025 } } \
+    { bus_dimension_separator_style ][ } \
+    { bus_extraction_style %s\[%d:%d\] } \
+    { bus_multiple_separator_style , } \
+    { bus_naming_style %s[%d] } \
+    { bus_range_separator_style : } \
+    { dc_allow_rtl_pg false } \
+    { hdlin_allow_4state_parameters TRUE } \
+    { hdlin_unified_rtl_read FALSE } \
+    { hdlin_enable_hier_naming FALSE } \
+    { hdlin_enable_upf_compatible_naming FALSE } \
+    { hdlin_vhdl_preserve_case FALSE } \
+    { hdlin_generate_naming_style %s_%d } \
+    { hdlin_generate_separator_style _ } \
+    { hdlin_infer_enumerated_types FALSE } \
+    { hdlin_interface_port_downto FALSE } \
+    { hdlin_optimize_enum_types FALSE } \
+    { hdlin_preserve_sequential none } \
+    { hdlin_sverilog_std 2017 } \
+    { hdlin_sv_packages dont_chain } \
+    { hdlin_sv_union_member_naming FALSE } \
+    { hdlin_vhdl_std 2008 } \
+    { hdlin_vrlg_std 2005 } \
+    { hdlin_v2005_replication_semantics TRUE } \
+    { hdlin_while_loop_iterations 4096 } \
+    { hdlin_enable_verilog_configurations_canonical TRUE } \
+    { hdlin_enable_verilog_configurations_array_n_block TRUE } \
+    { hdlin_enable_persistent_macros FALSE } \
+    { hdlin_persistent_macros_filename syn_auto_generated_macro_file.sv } \
+    { link_portname_allow_period_to_match_underscore false } \
+    { link_portname_allow_square_bracket_to_match_underscore false } \
+    { port_complement_naming_style %s_BAR } \
+    { simplified_verification_mode FALSE } \
+    { template_naming_style %s_%p } \
+    { template_parameter_style %s%d } \
+    { template_separator_style _ } \
+    { upf_iso_filter_elements_with_applies_to ENABLE } \
+    { upf_isols_allow_instances_in_elements true } \
+    { link_library { * gf180mcu_fd_sc_mcu7t5v0__tt_025C_1v80.db gf180mcu_fd_sc_mcu7t5v0__tt_025C_3v30.db gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00.db } } \
+    { target_library { gf180mcu_fd_sc_mcu7t5v0__tt_025C_1v80.db gf180mcu_fd_sc_mcu7t5v0__tt_025C_3v30.db gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00.db } } \
+    { search_path { . /opt/Synopsys/syn/X-2025.06-SP3/libraries/syn /opt/Synopsys/syn/X-2025.06-SP3/dw/syn_ver /opt/Synopsys/syn/X-2025.06-SP3/dw/sim_ver . ../rtl /home/share/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/db } } \
+    { hdlin_fmsvf_enable_div_by_pow2 true } \
+    { synopsys_root /opt/Synopsys/syn/X-2025.06-SP3 } \
+    { cwd /home/share/benito/gf180mcu_counter/synthesis } \
+    { analyze { -format sverilog -library WORK counter.sv } } \
+    { compile_seqmap_propagate_high_effort true } } 
+
+## Operation Id: 2
+guide_mark \
+  -type { svfMarkTypeBegin } \
+  -phase { svfMarkPhasePresto } 
+
+## Operation Id: 3
+guide_file_info \
+  -file { ../rtl/counter.sv } \
+  -cksum_file { Svf1/checksums/25161_5ab74e224b743b84d5b58afbba50bddc.cksum } \
+  -language { svfFileInfoLangVerilog } \
+  -nameID { 25161 } \
+  -cksum { 5ab74e224b743b84d5b58afbba50bddc } \
+  -version { 21.230 } 
+
+## Operation Id: 4
+guide_mark \
+  -type { svfMarkTypeEnd } \
+  -phase { svfMarkPhasePresto } 
+
+## Operation Id: 5
+guide_environment \
+  { { precompile_db_list /opt/Synopsys/syn/X-2025.06-SP3/libraries/syn/gtech.db } } 
+
+## Operation Id: 6
+guide_environment \
+  { { elaborate { -library WORK -parameters \{ DATA_WIDTH=16 \} counter } } \
+    { current_design counter_DATA_WIDTH16 } \
+    { link_library { * gf180mcu_fd_sc_mcu7t5v0__tt_025C_1v80.db gf180mcu_fd_sc_mcu7t5v0__tt_025C_3v30.db gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00.db dw_foundation.sldb } } \
+    { compile_seqmap_propagate_high_effort true } } 
+
+## Operation Id: 7
+guide_change_names \
+  -design { counter_DATA_WIDTH16 } \
+  { { cell add_22 add_x_1 } } 
+
+## Operation Id: 8
+guide_environment \
+  { { postcompile_db_list /home/share/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/db/gf180mcu_fd_sc_mcu7t5v0__tt_025C_1v80.db } } 
+
+## Operation Id: 9
+guide_environment \
+  { { precompile_db_list /home/share/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/db/gf180mcu_fd_sc_mcu7t5v0__tt_025C_1v80.db } } 
+
+## Operation Id: 10
+guide_environment \
+  { { link_library { * gf180mcu_fd_sc_mcu7t5v0__tt_025C_1v80.db gf180mcu_fd_sc_mcu7t5v0__tt_025C_3v30.db gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00.db dw_foundation.sldb } } \
+    { compile_seqmap_propagate_high_effort true } } 
+
+## Operation Id: 11
+guide_environment \
+  { { postcompile_db_list /home/share/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/db/gf180mcu_fd_sc_mcu7t5v0__tt_025C_1v80.db } } 
+
+## Operation Id: 12
+guide_environment \
+  { { link_library { * gf180mcu_fd_sc_mcu7t5v0__tt_025C_1v80.db gf180mcu_fd_sc_mcu7t5v0__tt_025C_3v30.db gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00.db } } \
+    { compile_seqmap_propagate_high_effort true } } 
+
+## Operation Id: 13
+guide_file_info \
+  -file { outputs/mapped_counter_gf180mcu.v } \
+  -language { svfFileInfoLangSynthesisVerilog } \
+  -cksum { v1:SynthesisVerilog:N:476424af-f7d3-5b81-a70f-8023b36bca8f } \
+  -version { 21.230 } 
+
+## Operation Id: 14
+guide_environment \
+  { { write_file { -format verilog -hierarchy -output outputs/mapped_counter_gf180mcu.v } } \
+    { write_file { -format ddc -hierarchy -output outputs/mapped_counter_gf180mcu.ddc } } \
+    { current_design counter_DATA_WIDTH16 } \
+    { compile_seqmap_propagate_high_effort true } } 
+
+setup
+

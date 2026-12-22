@@ -1,0 +1,23 @@
+rc file Version 1.0
+
+[Design]
+COMPILE_PATH=/home/temporal11/digitalDesign/sky130_trafic_light/fv/fpv
+VCS_HOME=/opt/Synopsys/vc_formal/X-2025.06-SP1-1/vcs-mx
+VERDI_HOME=/opt/Synopsys/vc_formal/X-2025.06-SP1-1/verdi
+SystemC=FALSE
+UUM=TRUE
+KDB=TRUE
+USE_NOVAS_HOME=FALSE
+COSIM=FALSE
+ENV="SYNOPSYS_SIM_SETUP=/home/temporal11/digitalDesign/sky130_trafic_light/fv/fpv/vcst_rtdb/.internal/design/synopsys_sim.setup" 
+TOP=prueba 
+ELAB=TRUE
+COMMON_ELAB=TRUE
+SIMV_WRAPPER=FALSE
+ELABCOM_PARTAIL_LOAD=TRUE
+[Value]
+WREALX=ffff534e50535f58
+WREALZ=ffff534e50535f5a
+
+[CompInfo]
+FLOW_OPTS=-kdb=common_elab 

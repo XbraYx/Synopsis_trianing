@@ -1,0 +1,699 @@
+<ICD>
+  <SystemReset name="" value="" />
+  <Module name="fv_prueba" DesignLang="Verilog" FileName="/home/temporal11/digitalDesign/sky130_trafic_light/fv/fpv/fpv_properties_tb.sv" LineNo="8">
+    <ModuleVariant name="fv_prueba"  CheckerModule="">
+      <Property name="cov_fpv_cover_reset_low" type="cover" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="/home/temporal11/digitalDesign/sky130_trafic_light/fv/fpv/fpv_properties_tb.sv" LineNo="35" MultiAutomata="1" SequentialDepth="1">
+        <PropertySource><![CDATA[cov_fpv_cover_reset_low: cover property(@(posedge clk) (!rst));
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="rst" PropertySig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_1_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_1_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="cov_full_cycle" type="cover" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="/home/temporal11/digitalDesign/sky130_trafic_light/fv/fpv/fpv_properties_tb.sv" LineNo="39" MultiAutomata="1">
+        <PropertySource><![CDATA[cov_full_cycle: cover property(@(posedge clk) (state == 0) ##[1:$] (state == 1) ##[1:$] (state == 2) ##[1:$] (state == 3) ##[1:$] (state == 4) ##[1:$] (state == 5) ##[1:$] (state == 0));
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="state" PropertySig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_2_states" rhs="12'b0" />
+          <RegInitialization signal="_SVAC_2_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_2_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="unnamed$$_0" type="cover" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="/home/temporal11/digitalDesign/sky130_trafic_light/fv/fpv/fpv_properties_tb.sv" LineNo="56" MultiAutomata="1" SequentialDepth="1">
+        <PropertySource><![CDATA[unnamed$$_0: cover property(@(posedge clk) ((state == 3'h2) && (S1 == OFF)));
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="S1" PropertySig="1" />
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="state" PropertySig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_3_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_3_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="unnamed$$_1" type="cover" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="/home/temporal11/digitalDesign/sky130_trafic_light/fv/fpv/fpv_properties_tb.sv" LineNo="62" MultiAutomata="1" SequentialDepth="1">
+        <PropertySource><![CDATA[unnamed$$_1: cover property(@(posedge clk) ((state == 3'h2) && (S1 == YELLOW)));
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="S1" PropertySig="1" />
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="state" PropertySig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_4_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_4_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="unnamed$$_2" type="cover" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="/home/temporal11/digitalDesign/sky130_trafic_light/fv/fpv/fpv_properties_tb.sv" LineNo="68" MultiAutomata="1" SequentialDepth="1">
+        <PropertySource><![CDATA[unnamed$$_2: cover property(@(posedge clk) ((state == 3'h5) && (S2 == OFF)));
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="S2" PropertySig="1" />
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="state" PropertySig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_5_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_5_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="unnamed$$_3" type="cover" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="/home/temporal11/digitalDesign/sky130_trafic_light/fv/fpv/fpv_properties_tb.sv" LineNo="74" MultiAutomata="1" SequentialDepth="1">
+        <PropertySource><![CDATA[unnamed$$_3: cover property(@(posedge clk) ((state == 3'h5) && (S2 == YELLOW)));
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="S2" PropertySig="1" />
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="state" PropertySig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_6_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_6_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="unnamed$$_4" type="cover" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="/home/temporal11/digitalDesign/sky130_trafic_light/fv/fpv/fpv_properties_tb.sv" LineNo="81" MultiAutomata="1" SequentialDepth="1">
+        <PropertySource><![CDATA[unnamed$$_4: cover property(@(posedge clk) (((state == 3'h2) && (toggle == 1'b1)) && (S1 == OFF)));
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="S1" PropertySig="1" />
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="state" PropertySig="1" />
+          <PropertyLeaf signal="toggle" PropertySig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_7_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_7_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="unnamed$$_5" type="cover" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="/home/temporal11/digitalDesign/sky130_trafic_light/fv/fpv/fpv_properties_tb.sv" LineNo="89" MultiAutomata="1" SequentialDepth="1">
+        <PropertySource><![CDATA[unnamed$$_5: cover property(@(posedge clk) (((state == 3'h2) && (toggle == 1'b0)) && (S1 == YELLOW)));
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="S1" PropertySig="1" />
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="state" PropertySig="1" />
+          <PropertyLeaf signal="toggle" PropertySig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_8_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_8_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="unnamed$$_6" type="cover" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="/home/temporal11/digitalDesign/sky130_trafic_light/fv/fpv/fpv_properties_tb.sv" LineNo="98" MultiAutomata="1" SequentialDepth="1">
+        <PropertySource><![CDATA[unnamed$$_6: cover property(@(posedge clk) (((state == 3'h5) && (toggle == 1'b1)) && (S2 == OFF)));
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="S2" PropertySig="1" />
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="state" PropertySig="1" />
+          <PropertyLeaf signal="toggle" PropertySig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_9_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_9_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="unnamed$$_7" type="cover" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="/home/temporal11/digitalDesign/sky130_trafic_light/fv/fpv/fpv_properties_tb.sv" LineNo="106" MultiAutomata="1" SequentialDepth="1">
+        <PropertySource><![CDATA[unnamed$$_7: cover property(@(posedge clk) (((state == 3'h5) && (toggle == 1'b0)) && (S2 == YELLOW)));
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="S2" PropertySig="1" />
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="state" PropertySig="1" />
+          <PropertyLeaf signal="toggle" PropertySig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_10_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_10_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="ast_no_two_green" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="/home/temporal11/digitalDesign/sky130_trafic_light/fv/fpv/fpv_properties_tb.sv" LineNo="123" MultiAutomata="1" SequentialDepth="1">
+        <PropertySource><![CDATA[ast_no_two_green: assert property(@(posedge clk) disable iff (rst) (!((S1 == 3'b010) && (S2 == 3'b010))));
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="rst" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="S1" PropertySig="1" />
+          <PropertyLeaf signal="S2" PropertySig="1" />
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_11_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_11_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_11_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_11_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="ast_no_two_yellow" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="/home/temporal11/digitalDesign/sky130_trafic_light/fv/fpv/fpv_properties_tb.sv" LineNo="130" MultiAutomata="1" SequentialDepth="1">
+        <PropertySource><![CDATA[ast_no_two_yellow: assert property(@(posedge clk) disable iff (rst) (!((S1 == 3'b100) && (S2 == 3'b100))));
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="rst" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="S1" PropertySig="1" />
+          <PropertyLeaf signal="S2" PropertySig="1" />
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_12_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_12_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_12_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_12_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="ast_time_counter_max4" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="/home/temporal11/digitalDesign/sky130_trafic_light/fv/fpv/fpv_properties_tb.sv" LineNo="137" MultiAutomata="1" SequentialDepth="1">
+        <PropertySource><![CDATA[ast_time_counter_max4: assert property(@(posedge clk) disable iff (rst) (time_counter <= 4'h4));
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="rst" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="time_counter" PropertySig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_13_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_13_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_13_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_13_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="ast_no_two_off" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="/home/temporal11/digitalDesign/sky130_trafic_light/fv/fpv/fpv_properties_tb.sv" LineNo="144" MultiAutomata="1" SequentialDepth="1">
+        <PropertySource><![CDATA[ast_no_two_off: assert property(@(posedge clk) disable iff (rst) (!((S1 == 3'b0) && (S2 == 3'b0))));
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="rst" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="S1" PropertySig="1" />
+          <PropertyLeaf signal="S2" PropertySig="1" />
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_14_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_14_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_14_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_14_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="ast_always_one_red" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="/home/temporal11/digitalDesign/sky130_trafic_light/fv/fpv/fpv_properties_tb.sv" LineNo="151" MultiAutomata="1" SequentialDepth="1">
+        <PropertySource><![CDATA[ast_always_one_red: assert property(@(posedge clk) disable iff (rst) ((S1 == 3'b1) || (S2 == 3'b1)));
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="rst" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="S1" PropertySig="1" />
+          <PropertyLeaf signal="S2" PropertySig="1" />
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_15_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_15_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_15_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_15_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="ast_valid_s1_encoding" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="/home/temporal11/digitalDesign/sky130_trafic_light/fv/fpv/fpv_properties_tb.sv" LineNo="158" MultiAutomata="1" SequentialDepth="1">
+        <PropertySource><![CDATA[ast_valid_s1_encoding: assert property(@(posedge clk) disable iff (rst) ((((S1 == 3'b1) || (S1 == 3'b010)) || (S1 == 3'b100)) || (S1 == 3'b0)));
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="rst" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="S1" PropertySig="1" />
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_16_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_16_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_16_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_16_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="ast_valid_s2_encoding" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="/home/temporal11/digitalDesign/sky130_trafic_light/fv/fpv/fpv_properties_tb.sv" LineNo="168" MultiAutomata="1" SequentialDepth="1">
+        <PropertySource><![CDATA[ast_valid_s2_encoding: assert property(@(posedge clk) disable iff (rst) ((((S2 == 3'b1) || (S2 == 3'b010)) || (S2 == 3'b100)) || (S2 == 3'b0)));
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="rst" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="S2" PropertySig="1" />
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_17_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_17_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_17_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_17_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="ast_state_range" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="/home/temporal11/digitalDesign/sky130_trafic_light/fv/fpv/fpv_properties_tb.sv" LineNo="178" MultiAutomata="1" SequentialDepth="1">
+        <PropertySource><![CDATA[ast_state_range: assert property(@(posedge clk) disable iff (rst) (state <= 3'h5));
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="rst" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="state" PropertySig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_18_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_18_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_18_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_18_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="ast_state1_outputs" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="/home/temporal11/digitalDesign/sky130_trafic_light/fv/fpv/fpv_properties_tb.sv" LineNo="187" MultiAutomata="1" SequentialDepth="2" IsImplication="1">
+        <PropertySource><![CDATA[ast_state1_outputs: assert property(@(posedge clk) disable iff (rst) ((state == 1) |=> ((S1 == YELLOW) && (S2 == RED))));
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="rst" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="S1" PropertySig="1" ConsequentSig="1" />
+          <PropertyLeaf signal="S2" PropertySig="1" ConsequentSig="1" />
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="state" PropertySig="1" AntecedentSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_19_states_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_19_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_19_ended_reg_1" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_19_states" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_19_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_19_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="vacuityEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_19_ended_reg_1" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_19_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="ast_state2_outputs" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="/home/temporal11/digitalDesign/sky130_trafic_light/fv/fpv/fpv_properties_tb.sv" LineNo="197" MultiAutomata="1" SequentialDepth="1" IsImplication="1">
+        <PropertySource><![CDATA[ast_state2_outputs: assert property(@(posedge clk) disable iff (rst) ((state == 2) |-> ((S2 == RED) && ((S1 == OFF) || (S1 == YELLOW)))));
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="rst" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="S1" PropertySig="1" ConsequentSig="1" />
+          <PropertyLeaf signal="S2" PropertySig="1" ConsequentSig="1" />
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="state" PropertySig="1" AntecedentSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_20_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_20_ended_reg_1" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_20_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_20_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="vacuityEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_20_ended_reg_1" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_20_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="ast_state3_outputs" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="/home/temporal11/digitalDesign/sky130_trafic_light/fv/fpv/fpv_properties_tb.sv" LineNo="210" MultiAutomata="1" SequentialDepth="2" IsImplication="1">
+        <PropertySource><![CDATA[ast_state3_outputs: assert property(@(posedge clk) disable iff (rst) ((state == 3) |=> ((S1 == RED) && (S2 == GREEN))));
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="rst" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="S1" PropertySig="1" ConsequentSig="1" />
+          <PropertyLeaf signal="S2" PropertySig="1" ConsequentSig="1" />
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="state" PropertySig="1" AntecedentSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_21_states_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_21_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_21_ended_reg_1" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_21_states" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_21_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_21_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="vacuityEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_21_ended_reg_1" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_21_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="ast_state4_outputs" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="/home/temporal11/digitalDesign/sky130_trafic_light/fv/fpv/fpv_properties_tb.sv" LineNo="221" MultiAutomata="1" SequentialDepth="2" IsImplication="1">
+        <PropertySource><![CDATA[ast_state4_outputs: assert property(@(posedge clk) disable iff (rst) ((state == 4) |=> ((S1 == RED) && (S2 == YELLOW))));
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="rst" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="S1" PropertySig="1" ConsequentSig="1" />
+          <PropertyLeaf signal="S2" PropertySig="1" ConsequentSig="1" />
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="state" PropertySig="1" AntecedentSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_22_states_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_22_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_22_ended_reg_1" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_22_states" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_22_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_22_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="vacuityEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_22_ended_reg_1" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_22_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="ast_state5_outputs" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="/home/temporal11/digitalDesign/sky130_trafic_light/fv/fpv/fpv_properties_tb.sv" LineNo="232" MultiAutomata="1" SequentialDepth="1" IsImplication="1">
+        <PropertySource><![CDATA[ast_state5_outputs: assert property(@(posedge clk) disable iff (rst) ((state == 5) |-> ((S1 == RED) && ((S2 == OFF) || (S2 == YELLOW)))));
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="rst" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="S1" PropertySig="1" ConsequentSig="1" />
+          <PropertyLeaf signal="S2" PropertySig="1" ConsequentSig="1" />
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="state" PropertySig="1" AntecedentSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_23_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_23_ended_reg_1" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_23_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_23_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="vacuityEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_23_ended_reg_1" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_23_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="ast_state2_toggle0" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="/home/temporal11/digitalDesign/sky130_trafic_light/fv/fpv/fpv_properties_tb.sv" LineNo="247" MultiAutomata="1" SequentialDepth="2" IsImplication="1">
+        <PropertySource><![CDATA[ast_state2_toggle0: assert property(@(posedge clk) disable iff (rst) (((state == 2) && (toggle == 0)) |=> (S1 == OFF)));
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="rst" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="S1" PropertySig="1" ConsequentSig="1" />
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="state" PropertySig="1" AntecedentSig="1" />
+          <PropertyLeaf signal="toggle" PropertySig="1" AntecedentSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_24_states_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_24_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_24_ended_reg_1" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_24_states" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_24_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_24_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="vacuityEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_24_ended_reg_1" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_24_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="ast_state2_toggle1" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="/home/temporal11/digitalDesign/sky130_trafic_light/fv/fpv/fpv_properties_tb.sv" LineNo="257" MultiAutomata="1" SequentialDepth="2" IsImplication="1">
+        <PropertySource><![CDATA[ast_state2_toggle1: assert property(@(posedge clk) disable iff (rst) (((state == 2) && (toggle == 1)) |=> (S1 == YELLOW)));
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="rst" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="S1" PropertySig="1" ConsequentSig="1" />
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="state" PropertySig="1" AntecedentSig="1" />
+          <PropertyLeaf signal="toggle" PropertySig="1" AntecedentSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_25_states_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_25_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_25_ended_reg_1" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_25_states" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_25_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_25_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="vacuityEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_25_ended_reg_1" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_25_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="ast_state5_toggle0" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="/home/temporal11/digitalDesign/sky130_trafic_light/fv/fpv/fpv_properties_tb.sv" LineNo="266" MultiAutomata="1" SequentialDepth="2" IsImplication="1">
+        <PropertySource><![CDATA[ast_state5_toggle0: assert property(@(posedge clk) disable iff (rst) (((state == 5) && (toggle == 0)) |=> (S2 == OFF)));
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="rst" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="S2" PropertySig="1" ConsequentSig="1" />
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="state" PropertySig="1" AntecedentSig="1" />
+          <PropertyLeaf signal="toggle" PropertySig="1" AntecedentSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_26_states_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_26_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_26_ended_reg_1" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_26_states" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_26_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_26_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="vacuityEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_26_ended_reg_1" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_26_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="ast_state5_toggle1" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="/home/temporal11/digitalDesign/sky130_trafic_light/fv/fpv/fpv_properties_tb.sv" LineNo="277" MultiAutomata="1" SequentialDepth="2" IsImplication="1">
+        <PropertySource><![CDATA[ast_state5_toggle1: assert property(@(posedge clk) disable iff (rst) (((state == 5) && (toggle == 1)) |=> (S2 == YELLOW)));
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="rst" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="S2" PropertySig="1" ConsequentSig="1" />
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="state" PropertySig="1" AntecedentSig="1" />
+          <PropertyLeaf signal="toggle" PropertySig="1" AntecedentSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_27_states_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_27_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_27_ended_reg_1" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_27_states" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_27_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_27_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="vacuityEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_27_ended_reg_1" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_27_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <VariantInstance name="prueba.fv_prueba_inst" FileName="/home/temporal11/digitalDesign/sky130_trafic_light/fv/fpv/fpv_properties_tb.sv" LineNo="307">
+      </VariantInstance>
+    </ModuleVariant>
+  </Module>
+</ICD>

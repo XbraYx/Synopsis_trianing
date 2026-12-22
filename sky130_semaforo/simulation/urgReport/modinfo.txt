@@ -1,0 +1,225 @@
+===============================================================================
+Module : counter_tb
+===============================================================================
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 63.89 100.00  27.78 --     --     
+
+Source File(s) : 
+
+/home/temporal11/digitalDesign/sky130_counter/simulation/counter_tb.sv
+
+Module self-instances :
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME       
+ 63.89 100.00  27.78 --     --     counter_tb 
+
+
+
+-------------------------------------------------------------------------------
+Line Coverage for Module : counter_tb
+
+             Line No.   Total   Covered  Percent
+TOTAL                       17       17   100.00
+INITIAL            33        8        8   100.00
+INITIAL            41        4        4   100.00
+INITIAL            47        3        3   100.00
+INITIAL            55        2        2   100.00
+
+32                      initial begin : rst_ops
+33         1/1          	clk = 1;
+34         1/1          	reset = 0;
+35         2/2          #100 reset = 1;
+36         2/2          #500 reset = 0;
+37         2/2          #100 reset = 1;
+38                      end
+39                      
+40                      initial begin : stop
+41         2/2          	#2000000;
+42         1/1          	$info("Simulation completed  ✅ ✅ ✅");
+43         1/1          	$finish;
+44                      end
+45                      
+46                      initial begin
+47         3/3          forever #10 clk = ~clk;
+48                      end
+49                      
+50                      //-------------------------------------------------------------------
+51                      // FSDB Dump
+52                      //-------------------------------------------------------------------
+53                      
+54                      initial begin
+55         1/1          	$fsdbDumpfile("waveform.fsdb");
+56         1/1          	$fsdbDumpvars(0, DUT, "+all");	
+
+-------------------------------------------------------------------------------
+Toggle Coverage for Module : counter_tb
+                Total Covered Percent 
+Totals          3     2       66.67   
+Total Bits      36    10      27.78   
+Total Bits 0->1 18    5       27.78   
+Total Bits 1->0 18    5       27.78   
+
+                              
+Signals          3  2  66.67  
+Signal Bits      36 10 27.78  
+Signal Bits 0->1 18 5  27.78  
+Signal Bits 1->0 18 5  27.78  
+
+Signal Details
+            Toggle Toggle 1->0 Toggle 0->1 
+clk         Yes    Yes         Yes         
+reset       Yes    Yes         Yes         
+count[2:0]  Yes    Yes         Yes         
+count[15:3] No     No          No          
+
+
+-------------------------------------------------------------------------------
+===============================================================================
+Module Instance : counter_tb
+===============================================================================
+
+Instance :
+
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 63.89 100.00  27.78 --     --     
+
+
+Instance's subtree :
+
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 75.93 100.00  27.78 --     100.00 
+
+
+Module : 
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME       
+ 63.89 100.00  27.78 --     --     counter_tb 
+
+
+Parent : 
+
+none
+----------------
+
+
+Subtrees :
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME 
+ 75.93 100.00  27.78 --     100.00 DUT  
+
+
+
+-------------------------------------------------------------------------------
+Since this is the module's only instance, the coverage report is the same as for the module.
+===============================================================================
+Module : counter
+===============================================================================
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 75.93 100.00  27.78 --     100.00 
+
+Source File(s) : 
+
+/home/temporal11/digitalDesign/sky130_counter/simulation/../rtl/counter.sv
+
+Module self-instances :
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME           
+ 75.93 100.00  27.78 --     100.00 counter_tb.DUT 
+
+
+
+-------------------------------------------------------------------------------
+Line Coverage for Module : counter
+
+             Line No.   Total   Covered  Percent
+TOTAL                        3        3   100.00
+ALWAYS             17        3        3   100.00
+
+16                      begin
+17         1/1                  if (reset)
+18         1/1                      count <= 16'b000000000000000;
+19                              else
+20         1/1                      count <= count+1;
+
+-------------------------------------------------------------------------------
+Toggle Coverage for Module : counter
+                Total Covered Percent 
+Totals          3     2       66.67   
+Total Bits      36    10      27.78   
+Total Bits 0->1 18    5       27.78   
+Total Bits 1->0 18    5       27.78   
+
+                            
+Ports          3  2  66.67  
+Port Bits      36 10 27.78  
+Port Bits 0->1 18 5  27.78  
+Port Bits 1->0 18 5  27.78  
+
+Port Details
+            Toggle Toggle 1->0 Toggle 0->1 Direction 
+clk         Yes    Yes         Yes         INPUT     
+reset       Yes    Yes         Yes         INPUT     
+count[2:0]  Yes    Yes         Yes         OUTPUT    
+count[15:3] No     No          No          OUTPUT    
+
+
+-------------------------------------------------------------------------------
+Branch Coverage for Module : counter
+         Line No. Total Covered Percent 
+Branches          2     2       100.00  
+IF       17       2     2       100.00  
+
+
+17                 if (reset)
+                   -1-  
+18                     count <= 16'b000000000000000;
+                       ==>
+19                 else
+20                     count <= count+1;
+                       ==>
+
+Branches:
+
+-1- Status  
+1   Covered 
+0   Covered 
+
+
+-------------------------------------------------------------------------------
+===============================================================================
+Module Instance : counter_tb.DUT
+===============================================================================
+
+Instance :
+
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 75.93 100.00  27.78 --     100.00 
+
+
+Instance's subtree :
+
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 75.93 100.00  27.78 --     100.00 
+
+
+Module : 
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME    
+ 75.93 100.00  27.78 --     100.00 counter 
+
+
+Parent : 
+
+SCORE  LINE   TOGGLE FSM    BRANCH NAME       
+ 63.89 100.00  27.78 --     --     counter_tb 
+
+
+Subtrees :
+
+
+no children
+----------------
+
+
+-------------------------------------------------------------------------------
+Since this is the module's only instance, the coverage report is the same as for the module.

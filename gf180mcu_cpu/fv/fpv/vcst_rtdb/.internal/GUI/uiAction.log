@@ -1,0 +1,18 @@
+action aaMonetActionReplayMode -trigger
+
+action aaMonetViewDone:0 -reset
+action aaMonetView:0 -dock {0} -tag {all} -title {___SNPS_NONE} -trigger
+waitfor aaMonetViewDone:0
+
+action aaMonetVerdiMode:0 -reset
+action aaMonetVerdiMode:0 -trigger
+waitfor aaMonetVerdiMode:0
+
+action aaHierViewSrc:0 -reset
+action aaHierViewSrc:0 -trigger
+waitfor aaHierViewSrc:0
+
+action aaMonetAvClickedDone:0 -reset
+action aaMonetAvClicked:0 -fromLicChkFin {1} -trigger
+waitfor aaMonetAvClickedDone:0
+

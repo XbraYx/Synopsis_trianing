@@ -1,0 +1,49 @@
+1780960997.605421: 1777451-14d78c24e8c0: cdpl_log.c:236: in cdpl_log_open(): info: @@start_of_log@@
+1780960997.605450: 1777451-14d78c24e8c0: cdpl_log.c:874: in cdpl_log_dump_sysinfo(): info: time: 2026/06/08 16:23:17 PDT -0700
+1780960997.605458: 1777451-14d78c24e8c0: cdpl_log.c:876: in cdpl_log_dump_sysinfo(): info: version: V-2023.09-SP1 
+1780960997.605464: 1777451-14d78c24e8c0: cdpl_log.c:878: in cdpl_log_dump_sysinfo(): info: system: Linux 5.14.0-687.12.1.el9_8.x86_64 #1 SMP PREEMPT_DYNAMIC Mon May 25 06:29:57 EDT 2026
+1780960997.605468: 1777451-14d78c24e8c0: cdpl_log.c:883: in cdpl_log_dump_sysinfo(): info: processor: x86_64 64-bits
+1780960997.605473: 1777451-14d78c24e8c0: cdpl_log.c:887: in cdpl_log_dump_sysinfo(): info: hostname: pc-064-243.cic.ipn.mx
+1780960997.605477: 1777451-14d78c24e8c0: cdpl_log.c:238: in cdpl_log_open(): debug: path: /home/temporal11/digitalDesign/gf180mcu_fifo16/fv/fm/FM_WORK/.cdpl/worker.W1.pc-064-243.cic.ipn.mx.1777451.log
+1780960997.605481: 1777451-14d78c24e8c0: cdpl_log.c:239: in cdpl_log_open(): debug: dir: /home/temporal11/digitalDesign/gf180mcu_fifo16/fv/fm/FM_WORK/.cdpl
+1780960997.605487: 1777451-14d78c24e8c0: cdpl_worker.c:916: in cdpl_wk_new(): info: creating worker instance
+1780960997.605504: 1777451-14d78c24e8c0: cdpl_ipc.c:3332: in cdpl_ipc_init(): info: requesting IPv4 protocol
+1780960997.631680: 1777451-14d78c24e8c0: cdpl_monitor.c:1117: in cdpl_mn_new_server(): info: creating server monitor instance
+1780960997.631725: 1777451-14d78c24e8c0: cdpl_worker.c:1150: in cdpl_wk_start(): debug: starting worker
+1780960997.631733: 1777451-14d78c24e8c0: cdpl_worker.c:329: in cdpl_wk_setup(): info: CDPL_SERVER is "148.204.64.243:33977"
+1780960997.631740: 1777451-14d78c24e8c0: cdpl_worker.c:351: in cdpl_wk_setup(): info: server 148.204.64.243, port 33977
+1780960997.631746: 1777451-14d78c24e8c0: cdpl_worker.c:372: in cdpl_wk_setup(): info: CDPL_ID is "1:1:1:1:512211185"
+1780960997.631758: 1777451-14d78c24e8c0: cdpl_worker.c:414: in cdpl_wk_setup(): info: we are W1-B1-J1-M1-S512211185
+1780960997.631763: 1777451-14d78c24e8c0: cdpl_worker.c:422: in cdpl_wk_setup(): info: we are on host pc-064-243.cic.ipn.mx
+1780960997.631770: 1777451-14d78c24e8c0: cdpl_worker.c:448: in cdpl_wk_daemonize(): debug: will *not* daemonize
+1780960997.631776: 1777451-14d78c24e8c0: cdpl_ipc.c:3646: in cdpl_ipc_connect(): info: connecting to 148.204.64.243:33977
+1780960997.631988: 1777451-14d78c24e8c0: cdpl_ipc.c:3717: in cdpl_ipc_connect(): info: connected as `148.204.64.243:38448'
+1780960997.632015: 1777451-14d78c24e8c0: cdpl_ipc.c:2457: in cdpl_ipc_host_accept(): debug: accepted host `148.204.64.243:33977'
+1780960997.632026: 1777451-14d78c24e8c0: cdpl_ipc.c:3489: in cdpl_ipc_start(): debug: starting IPC server 148.204.64.243:38465
+1780960997.632225: 1777451-14d78c24e8c0: cdpl_compat_worker.c:462: in cdplStartWorker(): info: SNPSLMD_LICENSE_FILE is 27020@pc-064-243.cic.ipn.mx
+1780960997.632254: 1777451-14d77e1fe640: cdpl_worker.c:716: in cdpl_wk_listen(): debug: ready
+1780960997.632728: 1777451-14d77e1fe640: cdpl_worker.c:773: in cdpl_wk_listen(): debug: received ASSIGN message
+1780960997.632753: 1777451-14d78c24e8c0: cdpl_worker.c:1317: in cdpl_wk_wait_timeout(): info: starting task T0
+1780960997.632852: 1777451-14d78c24e8c0: cdpl_worker.c:1433: in cdpl_wk_finalize(): info: finishing task T0
+1780960997.635219: 1777451-14d77e1fe640: cdpl_worker.c:773: in cdpl_wk_listen(): debug: received ASSIGN message
+1780960997.635256: 1777451-14d78c24e8c0: cdpl_worker.c:1317: in cdpl_wk_wait_timeout(): info: starting task T1
+1780960997.635318: 1777451-14d78c24e8c0: cdpl_worker.c:1433: in cdpl_wk_finalize(): info: finishing task T1
+1780960999.371717: 1777451-14d77e3ff640: cdpl_ipc.c:769: in _readv(): warning: read(): EOF
+1780960999.371785: 1777451-14d77e3ff640: cdpl_ipc.c:2054: in _epoll_recv(): debug: _readv(): Broken pipe
+1780960999.371800: 1777451-14d77e3ff640: cdpl_ipc.c:2378: in _epoll_main(): debug: _epoll_recv(): Broken pipe
+1780960999.371817: 1777451-14d77e3ff640: cdpl_ipc.c:1611: in _host_drop__UNSAFE(): debug: dropping host `148.204.64.243:33977'
+1780960999.371989: 1777451-14d77e1fe640: cdpl_worker.c:749: in cdpl_wk_listen(): debug: received DROP notification
+1780960999.372026: 1777451-14d77e1fe640: cdpl_worker.c:753: in cdpl_wk_listen(): debug: we were dropped by the server
+1780960999.372038: 1777451-14d77e1fe640: cdpl_worker.c:568: in _wk_kill(): debug: killing worker
+1780960999.372046: 1777451-14d77e1fe640: cdpl_ipc.c:3534: in cdpl_ipc_kill(): debug: stopping event server
+1780960999.372074: 1777451-14d77e1fe640: cdpl_worker.c:730: in cdpl_wk_listen(): debug: leaving now
+1780960999.372096: 1777451-14d77e3ff640: cdpl_ipc.c:2414: in _epoll_main(): debug: server going down...
+1780960999.372144: 1777451-14d78c24e8c0: cdpl_ipc.c:2467: in cdpl_ipc_host_release(): debug: releasing host `148.204.64.243:33977'
+1780960999.372187: 1777451-14d78c24e8c0: cdpl_ipc.c:2483: in cdpl_ipc_host_release(): debug: scheduling for immediate release
+1780960999.372204: 1777451-14d78c24e8c0: cdpl_monitor.c:1390: in cdpl_mn_free(): debug: freeing monitor server
+1780960999.372216: 1777451-14d78c24e8c0: cdpl_ipc.c:3585: in cdpl_ipc_free(): debug: releasing IPC handle
+1780960999.372223: 1777451-14d78c24e8c0: cdpl_ipc.c:1536: in _host_free__UNSAFE(): debug: freeing host `148.204.64.243:33977'
+1780960999.372230: 1777451-14d78c24e8c0: cdpl_ipc.c:1575: in _host_free__UNSAFE(): debug: [0 outq, 0 spR, 0 spW]
+1780960999.372261: 1777451-14d78c24e8c0: cdpl_ipc.c:3624: in cdpl_ipc_free(): debug: done
+1780960999.372271: 1777451-14d78c24e8c0: cdpl_worker.c:1137: in cdpl_wk_free(): info: freed
+1780960999.372278: 1777451-14d78c24e8c0: cdpl_log.c:379: in cdpl_log_close(): info: @@end_of_log@@

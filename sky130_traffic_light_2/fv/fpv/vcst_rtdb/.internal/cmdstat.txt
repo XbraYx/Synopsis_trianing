@@ -1,0 +1,175 @@
+
+
+### MasterSourceFile	Num_calls 1	Total_time 6.96103	Total_CpuTime 2.28	Total malloc-M 36
+1	Shell:	Time:6.96103	CpuTime:2.28	 Malloc-MB:36
+
+### action	Num_calls 6	Total_time 0.092358	Total_CpuTime 0	Total malloc-M 0
+1	Shell:	Time:0.084281	CpuTime:0.00	 Malloc-MB:0
+2	Shell:	Time:0.005855	CpuTime:0.00	 Malloc-MB:0
+
+### analyze	Num_calls 2	Total_time 1.07936	Total_CpuTime 0.43	Total malloc-M 2
+1	File:scripts/fpv_script.tcl::22	Time:0.569339	CpuTime:0.24	 Malloc-MB:2
+2	File:scripts/fpv_script.tcl::24	Time:0.510025	CpuTime:0.19	 Malloc-MB:0
+
+### check_fv	Num_calls 1	Total_time 0.121867	Total_CpuTime 0.08	Total malloc-M 3
+1	File:scripts/fpv_script.tcl::39	Time:0.121867	CpuTime:0.08	 Malloc-MB:3
+
+### configure_tag	Num_calls 1	Total_time 0.05023	Total_CpuTime 0.04	Total malloc-M 5
+1	File:/opt/Synopsys/vc_formal/X-2025.06-SP1-1/auxx/monet/tcl/merge_commands.tcl::0	Time:0.05023	CpuTime:0.04	 Malloc-MB:5
+
+### create_clock	Num_calls 1	Total_time 0.035264	Total_CpuTime 0.04	Total malloc-M 0
+1	File:scripts/fpv_script.tcl::31	Time:0.035264	CpuTime:0.04	 Malloc-MB:0
+
+### create_proc_command	Num_calls 252	Total_time 0.021664	Total_CpuTime 0.01	Total malloc-M 2
+
+### create_reset	Num_calls 1	Total_time 0.001772	Total_CpuTime 0	Total malloc-M 0
+1	File:scripts/fpv_script.tcl::33	Time:0.001772	CpuTime:0.00	 Malloc-MB:0
+
+### define_proc_attributes	Num_calls 324	Total_time 0.008804	Total_CpuTime 0	Total malloc-M 1
+
+### elaborate	Num_calls 1	Total_time 5.71972	Total_CpuTime 1.72	Total malloc-M 30
+1	File:scripts/fpv_script.tcl::29	Time:5.71972	CpuTime:1.72	 Malloc-MB:30
+
+### fv_app	Num_calls 1	Total_time 9e-05	Total_CpuTime 0	Total malloc-M 0
+
+### fv_update_command_consistency_flow	Num_calls 1	Total_time 0.000803	Total_CpuTime 0	Total malloc-M 0
+
+### fv_var_report	Num_calls 1	Total_time 0.00018	Total_CpuTime 0	Total malloc-M 0
+
+### get_app_var	Num_calls 2	Total_time 1.2e-05	Total_CpuTime 0	Total malloc-M 0
+
+### get_blackbox	Num_calls 1	Total_time 0.000316	Total_CpuTime 0	Total malloc-M 0
+
+### get_glassbox	Num_calls 1	Total_time 0.000307	Total_CpuTime 0	Total malloc-M 0
+
+### get_message_db_ptr	Num_calls 1	Total_time 1.1e-05	Total_CpuTime 0	Total malloc-M 0
+
+### get_report_db_ptr	Num_calls 1	Total_time 1e-05	Total_CpuTime 0	Total malloc-M 0
+
+### get_snips	Num_calls 1	Total_time 0.000625	Total_CpuTime 0	Total malloc-M 0
+
+### proc_cmd_command_consistency_check	Num_calls 1	Total_time 0.000266	Total_CpuTime 0	Total malloc-M 0
+
+### pwd	Num_calls 2	Total_time 2.6e-05	Total_CpuTime 0	Total malloc-M 0
+
+### redirect	Num_calls 1	Total_time 0.000245	Total_CpuTime 0	Total malloc-M 0
+
+### rename	Num_calls 2	Total_time 0.000112	Total_CpuTime 0	Total malloc-M 0
+
+### report_grid_usage	Num_calls 1	Total_time 0.000117	Total_CpuTime 0	Total malloc-M 0
+
+### report_vcst_var	Num_calls 1	Total_time 0.001898	Total_CpuTime 0	Total malloc-M 0
+1	Shell:	Time:0.001898	CpuTime:0.00	 Malloc-MB:0
+
+### restore_session	Num_calls 1	Total_time 9.6e-05	Total_CpuTime 0	Total malloc-M 0
+
+### set_app_var	Num_calls 22	Total_time 0.00182	Total_CpuTime 0	Total malloc-M 0
+
+### source	Num_calls 76	Total_time 7.22111	Total_CpuTime 2.49	Total malloc-M 63
+1	Shell:	Time:6.96063	CpuTime:2.28	 Malloc-MB:36
+2	Shell:	Time:0.076825	CpuTime:0.06	 Malloc-MB:8
+3	File:/opt/Synopsys/vc_formal/X-2025.06-SP1-1/auxx/monet/tcl/lowpower.tcl::36	Time:0.05698	CpuTime:0.04	 Malloc-MB:6
+4	Shell:	Time:0.039026	CpuTime:0.03	 Malloc-MB:4
+5	File:/opt/Synopsys/vc_formal/X-2025.06-SP1-1/auxx/monet/tcl/fv.tcl::8	Time:0.016076	CpuTime:0.01	 Malloc-MB:2
+6	File:/opt/Synopsys/vc_formal/X-2025.06-SP1-1/auxx/monet/tcl/fv.tcl::8	Time:0.009077	CpuTime:0.01	 Malloc-MB:0
+7	Shell:	Time:0.005008	CpuTime:0.00	 Malloc-MB:0
+8	File:/opt/Synopsys/vc_formal/X-2025.06-SP1-1/auxx/monet/tcl/lowpower.tcl::34	Time:0.003635	CpuTime:0.01	 Malloc-MB:0
+9	Shell:	Time:0.002815	CpuTime:0.00	 Malloc-MB:0
+10	File:/opt/Synopsys/vc_formal/X-2025.06-SP1-1/auxx/monet/tcl/fv_command_consistency_helper.tcl::0	Time:0.002637	CpuTime:0.00	 Malloc-MB:0
+11	File:/opt/Synopsys/vc_formal/X-2025.06-SP1-1/auxx/monet/tcl/fv.tcl::8	Time:0.002589	CpuTime:0.01	 Malloc-MB:0
+12	Shell:	Time:0.002501	CpuTime:0.00	 Malloc-MB:0
+13	File:/opt/Synopsys/vc_formal/X-2025.06-SP1-1/auxx/monet/tcl/lowpower.tcl::32	Time:0.002454	CpuTime:0.00	 Malloc-MB:0
+14	Shell:	Time:0.002053	CpuTime:0.00	 Malloc-MB:0
+15	Shell:	Time:0.001993	CpuTime:0.01	 Malloc-MB:0
+16	File:/opt/Synopsys/vc_formal/X-2025.06-SP1-1/auxx/monet/tcl/fv.tcl::8	Time:0.001971	CpuTime:0.00	 Malloc-MB:0
+17	File:/opt/Synopsys/vc_formal/X-2025.06-SP1-1/auxx/monet/tcl/lowpower.tcl::13	Time:0.001874	CpuTime:0.00	 Malloc-MB:0
+18	File:/opt/Synopsys/vc_formal/X-2025.06-SP1-1/auxx/monet/tcl/fv_command_consistency_helper.tcl::0	Time:0.001779	CpuTime:0.00	 Malloc-MB:0
+19	File:/opt/Synopsys/vc_formal/X-2025.06-SP1-1/auxx/monet/tcl/lowpower.tcl::14	Time:0.001718	CpuTime:0.01	 Malloc-MB:0
+20	File:/opt/Synopsys/vc_formal/X-2025.06-SP1-1/auxx/monet/tcl/fv.tcl::8	Time:0.001694	CpuTime:0.00	 Malloc-MB:0
+21	File:/opt/Synopsys/vc_formal/X-2025.06-SP1-1/auxx/monet/tcl/fv.tcl::8	Time:0.00156	CpuTime:0.00	 Malloc-MB:0
+22	File:/opt/Synopsys/vc_formal/X-2025.06-SP1-1/auxx/monet/tcl/fv_command_consistency_helper.tcl::0	Time:0.001498	CpuTime:0.01	 Malloc-MB:0
+23	File:/opt/Synopsys/vc_formal/X-2025.06-SP1-1/auxx/monet/tcl/fv.tcl::8	Time:0.001482	CpuTime:0.00	 Malloc-MB:0
+24	File:/opt/Synopsys/vc_formal/X-2025.06-SP1-1/auxx/monet/tcl/fv.tcl::8	Time:0.001268	CpuTime:0.00	 Malloc-MB:0
+25	Shell:	Time:0.001222	CpuTime:0.00	 Malloc-MB:0
+26	File:/opt/Synopsys/vc_formal/X-2025.06-SP1-1/auxx/monet/tcl/lowpower.tcl::11	Time:0.001095	CpuTime:0.00	 Malloc-MB:0
+27	File:/opt/Synopsys/vc_formal/X-2025.06-SP1-1/auxx/monet/tcl/lowpower.tcl::21	Time:0.001046	CpuTime:0.00	 Malloc-MB:0
+28	File:/opt/Synopsys/vc_formal/X-2025.06-SP1-1/auxx/monet/tcl/cdc_scripts/cdc_default_settings.tcl::146	Time:0.001036	CpuTime:0.00	 Malloc-MB:0
+
+### verdi_cmd	Num_calls 2	Total_time 0.462592	Total_CpuTime 0.01	Total malloc-M 0
+1	Shell:	Time:0.4212	CpuTime:0.01	 Malloc-MB:0
+2	Shell:	Time:0.041392	CpuTime:0.00	 Malloc-MB:0
+
+ ****************************Shell commands Recording************************
+___fvReportGridUsage /home/temporal11/digitalDesign/sky130_traffic_light_2/fv/fpv/vcst_rtdb/.internal/verdi/gridUsage.xml0
+
+
+ ****************************ThreadTask Recording************************
+Thread: CommonMgr Time: 0(s) Mem: 0(KB) MaxSize: 0
+Thread: ReportDb Time: 0.0710621(s) Mem: 0(KB) MaxSize: 4
+Thread: disk_watchdog Time: 0.000231028(s) Mem: 0(KB) MaxSize: 1
+Thread: heartbeat_watchdog Time: 0.000987053(s) Mem: 0(KB) MaxSize: 1
+
+
+ ****************************ProcessTask Recording************************
+
+ Task : VCS Analyzer Task
+ args: sh,-c,$VCS_HOME/bin/vlogan  -kdb=common_elab /home/temporal11/digitalDesign/sky130_traffic_light_2/fv/fpv/vcst_rtdb/.internal/design/undef_vcs.v -Xvd_opts=-silent,+disable_message+C00373,-ssy,-ssv,-ssz -file /home/temporal11/digitalDesign/sky130_traffic_light_2/fv/fpv/vcst_rtdb/.internal/design/analyzeCmd1 -kdb=incopt  -Xufe=parallel:incrdump  -full64  -libfile_opt 
+ file: scripts/fpv_script.tcl line: 22
+ Start Time: 2026-06-08 16:55:42, CpuTime: 1.8
+ End Time: 2026-06-08 16:55:43, CpuTime: 1.98
+
+ Task : VCS Analyzer Task
+ args: sh,-c,$VCS_HOME/bin/vlogan  -kdb=common_elab /home/temporal11/digitalDesign/sky130_traffic_light_2/fv/fpv/vcst_rtdb/.internal/design/undef_vcs.v -Xvd_opts=-silent,+disable_message+C00373,-ssy,-ssv,-ssz -file /home/temporal11/digitalDesign/sky130_traffic_light_2/fv/fpv/vcst_rtdb/.internal/design/analyzeCmd2 -kdb=incopt  -Xufe=parallel:incrdump  -full64  -libfile_opt 
+ file: scripts/fpv_script.tcl line: 24
+ Start Time: 2026-06-08 16:55:43, CpuTime: 2.04
+ End Time: 2026-06-08 16:55:44, CpuTime: 2.23
+
+ Task : VCS Elaborater Task
+ args: sh,-c,$VCS_HOME/bin/vcs -file /home/temporal11/digitalDesign/sky130_traffic_light_2/fv/fpv/vcst_rtdb/.internal/design/elaborateCmd -Xvcstatic_extns=0x4  -Xvcstatic_extns=0x1000  -Xvcstatic_extns=0x100  +warn=noSM_CCE  -units  -error=IRRIPS  -kdb=common_elab  -Xufe=parallel:incrdump  -kdb=incopt  +warn=noKDB-ELAB-E  -Xverdi_elab_opts=-saveLevel  -verdi_opts "-logdir /home/temporal11/digitalDesign/sky130_traffic_light_2/fv/fpv/vcst_rtdb/verdi/elabcomLog " -Xvd_opts=,-ssy,-ssv,-ssz,-silent,+disable_message+C00373, -full64 
+ file: scripts/fpv_script.tcl line: 29
+ Start Time: 2026-06-08 16:55:44, CpuTime: 2.27
+ End Time: 2026-06-08 16:55:49, CpuTime: 3.95
+
+ Task : TW_0
+ args: tw_master_csc,-log,/home/temporal11/digitalDesign/sky130_traffic_light_2/fv/fpv/vcst_rtdb/.internal/formal/fpId0/tw/tw.log,-interactive,-workDir,/home/temporal11/digitalDesign/sky130_traffic_light_2/fv/fpv/vcst_rtdb/.internal/formal/fpId0/tw,-worker,4,-encryptLogs,-time,12
+ file: scripts/fpv_script.tcl line: 39
+ Start Time: 2026-06-08 16:55:49, CpuTime: 4.06
+ End Time: 2026-06-08 16:56:00, CpuTime: 5.69
+
+
+ **************************** Command Stats (without vnrstat) ************************
+### VnrEntry 2026-06-08 16:55:41
+	configure_tag	Num_calls 1	Total_time 0.05023	Total_CpuTime 0.04	Total malloc-M 5
+	create_proc_command	Num_calls 252	Total_time 0.021664	Total_CpuTime 0.01	Total malloc-M 2
+	define_proc_attributes	Num_calls 324	Total_time 0.008804	Total_CpuTime 0	Total malloc-M 1
+	fv_app	Num_calls 1	Total_time 9e-05	Total_CpuTime 0	Total malloc-M 0
+	fv_update_command_consistency_flow	Num_calls 1	Total_time 0.000803	Total_CpuTime 0	Total malloc-M 0
+	get_app_var	Num_calls 2	Total_time 1.2e-05	Total_CpuTime 0	Total malloc-M 0
+	get_message_db_ptr	Num_calls 1	Total_time 1.1e-05	Total_CpuTime 0	Total malloc-M 0
+	get_report_db_ptr	Num_calls 1	Total_time 1e-05	Total_CpuTime 0	Total malloc-M 0
+	rename	Num_calls 2	Total_time 0.000112	Total_CpuTime 0	Total malloc-M 0
+	report_vcst_var	Num_calls 1	Total_time 0.001898	Total_CpuTime 0	Total malloc-M 0
+	restore_session	Num_calls 1	Total_time 9.6e-05	Total_CpuTime 0	Total malloc-M 0
+	set_app_var	Num_calls 21	Total_time 0.001812	Total_CpuTime 0	Total malloc-M 0
+	source	Num_calls 75	Total_time 0.260475	Total_CpuTime 0.21	Total malloc-M 26
+### VnrEntry 2026-06-08 16:55:43
+	analyze	Num_calls 1	Total_time 0.569339	Total_CpuTime 0.24	Total malloc-M 2
+	set_app_var	Num_calls 1	Total_time 8e-06	Total_CpuTime 0	Total malloc-M 0
+### VnrEntry 2026-06-08 16:55:44
+	analyze	Num_calls 1	Total_time 0.510025	Total_CpuTime 0.19	Total malloc-M 0
+### VnrEntry 2026-06-08 16:55:49
+	MasterSourceFile	Num_calls 1	Total_time 6.96103	Total_CpuTime 2.28	Total malloc-M 36
+	action	Num_calls 6	Total_time 0.092358	Total_CpuTime 0	Total malloc-M 0
+	check_fv	Num_calls 1	Total_time 0.121867	Total_CpuTime 0.08	Total malloc-M 3
+	create_clock	Num_calls 1	Total_time 0.035264	Total_CpuTime 0.04	Total malloc-M 0
+	create_reset	Num_calls 1	Total_time 0.001772	Total_CpuTime 0	Total malloc-M 0
+	elaborate	Num_calls 1	Total_time 5.71972	Total_CpuTime 1.72	Total malloc-M 30
+	fv_var_report	Num_calls 1	Total_time 0.00018	Total_CpuTime 0	Total malloc-M 0
+	get_blackbox	Num_calls 1	Total_time 0.000316	Total_CpuTime 0	Total malloc-M 0
+	get_glassbox	Num_calls 1	Total_time 0.000307	Total_CpuTime 0	Total malloc-M 0
+	get_snips	Num_calls 1	Total_time 0.000625	Total_CpuTime 0	Total malloc-M 0
+	proc_cmd_command_consistency_check	Num_calls 1	Total_time 0.000266	Total_CpuTime 0	Total malloc-M 0
+	redirect	Num_calls 1	Total_time 0.000245	Total_CpuTime 0	Total malloc-M 0
+	report_grid_usage	Num_calls 1	Total_time 0.000117	Total_CpuTime 0	Total malloc-M 0
+	source	Num_calls 1	Total_time 6.96063	Total_CpuTime 2.28	Total malloc-M 36
+	verdi_cmd	Num_calls 2	Total_time 0.462592	Total_CpuTime 0.01	Total malloc-M 0

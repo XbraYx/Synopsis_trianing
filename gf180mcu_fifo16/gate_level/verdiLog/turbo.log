@@ -1,0 +1,4 @@
+Command Line: /opt/Synopsys/verdi/X-2025.06-SP1-1/platform/LINUXAMD64/bin/Novas -i -simflow -simBin ./simv -simOpt  
+uname(Linux pc-064-243.cic.ipn.mx 5.14.0-687.12.1.el9_8.x86_64 #1 SMP PREEMPT_DYNAMIC Mon May 25 06:29:57 EDT 2026 x86_64)
+KdbImportParallelMixAllLib time 0.013800 0.006854 0.020655 delta 36892672 36892672 total 1078943744 1078943744
+au time 39.918769 8.610345 0.720588 delta 276590592 276590592 total 1170235392 1170235392

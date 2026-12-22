@@ -1,0 +1,53 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : fifo16_DATA_WIDTH32_DEPTH16
+Version: X-2025.06-SP3
+Date   : Mon Jun  8 16:10:43 2026
+****************************************
+
+Operating Conditions: gf180mcu_fd_sc_mcu7t5v0__tt_025C_1v80   Library: gf180mcu_fd_sc_mcu7t5v0__tt_025C_1v80
+Wire Load Model Mode: top
+
+  Startpoint: entries_reg[3]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: data_o[0] (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             8.00       8.00
+  entries_reg[3]/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                                                          0.00       8.00 r
+  entries_reg[3]/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                                                          3.94      11.94 f
+  U84/Z (gf180mcu_fd_sc_mcu7t5v0__or4_1)                  3.87      15.81 f
+  U81/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)                4.79      20.60 r
+  U80/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)              0.85      21.45 f
+  U76/Z (gf180mcu_fd_sc_mcu7t5v0__and3_1)                 3.65      25.11 f
+  fifo_ram/rd_en (fifo_ram)                               0.00      25.11 f
+  fifo_ram/U544/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)     1.89      27.00 r
+  fifo_ram/U543/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)
+                                                          1.39      28.38 f
+  fifo_ram/data_o[0] (fifo_ram)                           0.00      28.38 f
+  data_o[0] (out)                                         0.00      28.38 f
+  data arrival time                                                 28.38
+
+  clock clk (rise edge)                                 100.00     100.00
+  clock network delay (ideal)                             8.00     108.00
+  clock uncertainty                                     -10.00      98.00
+  output external delay                                  -5.00      93.00
+  data required time                                                93.00
+  --------------------------------------------------------------------------
+  data required time                                                93.00
+  data arrival time                                                -28.38
+  --------------------------------------------------------------------------
+  slack (MET)                                                       64.62
+
+
+1

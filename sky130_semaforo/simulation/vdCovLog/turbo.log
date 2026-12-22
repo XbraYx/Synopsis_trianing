@@ -1,0 +1,3 @@
+Command Line: /opt/Synopsys/verdi/X-2025.06-SP1-1/platform/LINUXAMD64/bin/vdCov -covdir simv.vdb
+uname(Linux pc-064-243.cic.ipn.mx 5.14.0-611.49.1.el9_7.x86_64 #1 SMP PREEMPT_DYNAMIC Tue Apr 7 14:39:16 EDT 2026 x86_64)
+au time 2324.908399 16.511312 4.541270 delta 0 0 total 62768167 0

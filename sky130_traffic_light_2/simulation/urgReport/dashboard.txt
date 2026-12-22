@@ -1,0 +1,27 @@
+Dashboard
+
+Date: Mon Jun  8 16:54:46 2026
+
+User: temporal11
+
+Version: X-2025.06-SP1-1
+Command line: urg -dir simv.vdb -format both
+Number of tests: 1
+
+-------------------------------------------------------------------------------
+Total Coverage Summary 
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 91.55  96.75  75.00 100.00  94.44 
+
+
+-------------------------------------------------------------------------------
+Hierarchical coverage data for top-level instances 
+SCORE  LINE   TOGGLE FSM    BRANCH NAME      
+ 91.55  96.75  75.00 100.00  94.44 prueba_tb 
+
+
+-------------------------------------------------------------------------------
+Total Module Definition Coverage Summary 
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 91.55  96.75  75.00 100.00  94.44 
+

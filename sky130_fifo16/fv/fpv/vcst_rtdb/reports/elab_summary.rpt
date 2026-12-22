@@ -1,0 +1,38 @@
+###############################################################
+ # This report contains names of design units along with parameter
+ # values and self instances.
+ # Some parameters may have more than one possible values for that
+ # design unit, values will be unique for instances. It is indicated as
+ # "Multiple Values".
+ # In some cases instance count shown may be less than actual instance
+ # count in the design due to optimizations. It is indicated as
+ # "Optimized".
+###############################################################
+
+
+Design Unit Name: 'fifo16', (/home/temporal11/digitalDesign/sky130_fifo16/rtl/fifo16.sv:9)
+    Parameters (Total 2)
+        DATA_WIDTH = 32  (default: 32)
+        DEPTH = 16  (default: 16)
+    Instances (Total: 0)
+=============================================
+
+
+Design Unit Name: 'fifo_ram', (/home/temporal11/digitalDesign/sky130_fifo16/rtl/fifo_ram.sv:9)
+    Parameters (Total 2)
+        DATA_WIDTH = 32  (default: 32)
+        DEPTH = 16  (default: 16)
+    Instances (Total 1)(Optimized)
+        fifo16.fifo_ram
+=============================================
+
+
+Design Unit Name: 'fv_fifo16', (fpv_properties_tb.sv:8)
+    Parameters (Total 2)
+        DATA_WIDTH = 32  (default: 32)
+        DEPTH = 16  (default: 16)
+    Instances (Total 1)
+        fifo16.fv_fifo16_inst
+=============================================
+
+

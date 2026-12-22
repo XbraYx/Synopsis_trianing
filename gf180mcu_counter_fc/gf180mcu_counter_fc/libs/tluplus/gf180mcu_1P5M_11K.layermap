@@ -1,0 +1,19 @@
+*********************************************
+* (Layout DB layer name)   (GRD layer name) *
+*********************************************
+conducting_layers
+Metal1      M1
+Metal2      M2
+Metal3      M3
+Metal4      M4
+Metal5    TM_11KA
+
+via_layers
+Via1    Via1
+Via2    Via2
+Via3    Via3
+Via4    Via5
+
+marker_layers
+
+remove_layers

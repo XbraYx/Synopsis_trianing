@@ -1,0 +1,24 @@
+Error: Cannot read file '//sky130_fd_sc_hd__ff_100C_1v65.db'. (UID-58)
+Error: Cannot read file '//sky130_fd_sc_hd__ss_n40C_1v28.db'. (UID-58)
+Error: Cannot read file '//sky130_fd_sc_hd__ff_100C_1v95.db'. (UID-58)
+Error: Cannot read file '//sky130_fd_sc_hd__ss_n40C_1v35.db'. (UID-58)
+Error: Cannot read file '//sky130_fd_sc_hd__ff_n40C_1v56.db'. (UID-58)
+Error: Cannot read file '//sky130_fd_sc_hd__ss_n40C_1v40.db'. (UID-58)
+Error: Cannot read file '//sky130_fd_sc_hd__ff_n40C_1v65.db'. (UID-58)
+Error: Cannot read file '//sky130_fd_sc_hd__ss_n40C_1v44.db'. (UID-58)
+Error: Cannot read file '//sky130_fd_sc_hd__ff_n40C_1v76.db'. (UID-58)
+Error: Cannot read file '//sky130_fd_sc_hd__ss_n40C_1v76.db'. (UID-58)
+Error: Cannot read file '//sky130_fd_sc_hd__ss_100C_1v40.db'. (UID-58)
+Error: Cannot read 3 more files ...
+ 
+****************************************
+Report : constraint
+        -all_violators
+Design : prueba
+Version: X-2025.06-SP3
+Date   : Mon Jun  8 11:44:01 2026
+****************************************
+
+This design has no violated constraints.
+
+1

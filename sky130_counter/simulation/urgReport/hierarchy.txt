@@ -1,0 +1,11 @@
+Design Hierarchy
+
+
+----------------
+SCORE  LINE   TOGGLE FSM    BRANCH            
+ 75.93 100.00  27.78 --     100.00 counter_tb 
+  
+  ----------------
+  SCORE  LINE   TOGGLE FSM    BRANCH     
+   75.93 100.00  27.78 --     100.00 DUT 
+

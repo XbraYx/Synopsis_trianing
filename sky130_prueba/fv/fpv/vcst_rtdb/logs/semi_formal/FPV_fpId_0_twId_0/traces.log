@@ -1,0 +1,6 @@
+Property,Type,Trace
+prueba.fv_prueba_inst.cov_fpv_cover_rst_high,cover,vTsk4.trace_11
+prueba.fv_prueba_inst.cov_fpv_cover_state_0,cover,vTsk6.trace_12
+prueba.fv_prueba_inst.cov_fpv_cover_state_1,cover,vTsk5.trace_1
+prueba.fv_prueba_inst.cov_fpv_cover_time_counter_0,cover,vTsk5.trace_3
+prueba.fv_prueba_inst.cov_fpv_cover_time_counter_6,cover,vTsk5.trace_5

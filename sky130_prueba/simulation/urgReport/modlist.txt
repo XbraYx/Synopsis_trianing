@@ -1,0 +1,13 @@
+Design Module List
+
+Total Module Definition Coverage Summary 
+SCORE  LINE   TOGGLE FSM    BRANCH 
+ 86.31 100.00  71.43 --      87.50 
+
+
+Total modules in report: 2
+-------------------------------------------------------------------------------
+SCORE  LINE   TOGGLE FSM    BRANCH NAME      
+ 78.57 100.00  57.14 --     --     prueba_tb 
+ 91.07 100.00  85.71 --      87.50 prueba    
+

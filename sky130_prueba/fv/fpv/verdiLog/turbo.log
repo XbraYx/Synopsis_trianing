@@ -1,0 +1,4 @@
+Command Line: /opt/Synopsys/vc_formal/X-2025.06-SP1-1/verdi/platform/LINUXAMD64/bin/Novas -vcst -vcstOpts {-demo -file scripts/fpv_script.tcl -fml_license_access TIERED_ONLY -prompt vcf -mode64 -fmode _default -new_verdi_comm} -lca
+uname(Linux pc-064-243.cic.ipn.mx 5.14.0-687.12.1.el9_8.x86_64 #1 SMP PREEMPT_DYNAMIC Mon May 25 06:29:57 EDT 2026 x86_64)
+KdbImportParallelMixAllLib time 0.017046 0.004753 0.004051 delta 29417472 29417472 total 1494609920 1494609920
+au time 260.687699 10.531052 1.399514 delta 306511872 306511872 total 1199386624 1199386624

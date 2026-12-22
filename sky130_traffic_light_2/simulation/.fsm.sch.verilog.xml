@@ -1,0 +1,8 @@
+<Command name="schRTLInfo"  delimiter="."  >
+<RTLBlock >
+<RTLInfo   name="state_0"  type="2"  fileName="../rtl/prueba.sv"  >
+    <Seg beginLine="89"  endLine="220"  />
+  </RTLInfo>
+ <Instance name="prueba_tb.DUT"  />
+</RTLBlock>
+ </Command>
