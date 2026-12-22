@@ -17,8 +17,6 @@ Entrenamiento en el Centro de Investigación en Computación (CIC) del IPN: fluj
 | Carpeta | PDK | Diseño |
 |---|---|---|
 | `gf180mcu_cpu` | GF180MCU | CPU multiciclo de diseño propio, con operaciones básicas |
-| `gf180mcu_counter` | GF180MCU | Contador |
-| `gf180mcu_counter_fc` | GF180MCU | Contador, variante _fc_ |
 | `sky130_semaforo` | SKY130 | Controlador de semáforo |
 | `sky130_trafic_light` | SKY130 | Controlador de semáforo |
 | `sky130_traffic_light_2` | SKY130 | Controlador de semáforo, segunda versión |
