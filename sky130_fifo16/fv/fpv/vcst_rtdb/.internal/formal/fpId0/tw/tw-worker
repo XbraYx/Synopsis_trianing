@@ -1,7 +1,0 @@
-#!/bin/sh
-if [ -z ${MG_HOME+x} ]; then export MG_HOME=/opt/Synopsys/vc_formal/X-2025.06-SP1-1; fi
-TWARCH=$($MG_HOME/bin/snps_arch -64)
-export SVI_ARCH=$TWARCH
-export LD_LIBRARY_PATH=$MG_HOME/$TWARCH/vcst/lib:$LD_LIBRARY_PATH
-EXEDIR=$MG_HOME/$TWARCH/ctg/bin
-$EXEDIR/tw_slave -exeDir $EXEDIR -workDir /home/temporal11/digitalDesign/sky130_fifo16/fv/fpv/vcst_rtdb/.internal/formal/fpId0/tw/run_tw_session/log.tw-slave -mgHome $MG_HOME -ydLogDir /home/temporal11/digitalDesign/sky130_fifo16/fv/fpv/vcst_rtdb/.internal/formal/fpId0/tw/run_tw_session/log.tw-to-yd -tipCutCone -encryptLogs -glHome $GL_HOME -traceCompression -seqaigCompression -bmcMessages -taskRusageMessages -logTimestamps -useMTLim -handshakeTimeout 7200 -skipLowerDepthMsg 3 -ftaFlowVersion 0 -taskRusageMessagesInterval 300 -watchdogInterval 10 -wdv 0

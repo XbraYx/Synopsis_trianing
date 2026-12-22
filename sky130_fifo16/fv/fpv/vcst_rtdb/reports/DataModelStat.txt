@@ -1,6 +1,0 @@
-# Data Model Stats 
-Number of Operator = 94
-Number of OpBits = 1851
-
-Number of Abstract Models Used   : 0
-

@@ -1,4 +1,0 @@
-Command Line: /opt/Synopsys/verdi/X-2025.06-SP1-1/platform/LINUXAMD64/bin/Novas -ssf ./waveform.fsdb -sswr fifo16.rc
-uname(Linux pc-064-243.cic.ipn.mx 5.14.0-611.49.1.el9_7.x86_64 #1 SMP PREEMPT_DYNAMIC Tue Apr 7 14:39:16 EDT 2026 x86_64)
-KdbImportParallelMixAllLib time 0.007792 0.003621 0.005116 delta 2658304 2658304 total 1068302336 1068302336
-au time 151.520315 5.620037 0.805033 delta 286679040 286679040 total 1180266496 1180266496

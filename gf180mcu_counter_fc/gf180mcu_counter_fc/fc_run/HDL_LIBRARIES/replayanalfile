@@ -1,9 +1,0 @@
-set search_path [list . /opt/Synopsys/fusioncompiler/X-2025.06-SP2/dw/syn_ver /opt/Synopsys/fusioncompiler/X-2025.06-SP2/dw/sim_ver /opt/Synopsys/fusioncompiler/X-2025.06-SP2/libraries/syn ] 
-analyze -format sverilog -vcs " -F /home/temporal11/digitalDesign/gf180mcu_counter_fc/gf180mcu_counter_fc/fc_run/scripts/../source.txt"  
-C/home/temporal11/digitalDesign/gf180mcu_counter_fc/gf180mcu_counter_fc/fc_run
-/home/temporal11/digitalDesign/gf180mcu_counter_fc/gf180mcu_counter_fc/fc_run/rtl/counter.sv
-counter
-/home/temporal11/digitalDesign/gf180mcu_counter_fc/gf180mcu_counter_fc/fc_run/rtl/top.sv
-top
-elaborate top
-set_top_module

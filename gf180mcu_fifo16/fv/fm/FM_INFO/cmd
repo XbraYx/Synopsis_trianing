@@ -1,6 +1,0 @@
-/opt/Synopsys/fm/X-2025.06-SP3/linux64/fm/bin/fm_shell_exec -r /opt/Synopsys/fm/X-2025.06-SP3 -f scripts/fm_script.tcl 
-
-Version    = X-2025.06-SP3
-Build      = X-2025.06-SP3-Dev-10190302
-Build date = Oct 13, 2025
-Run date   = Mon Jun  8 16:23:13 2026 PDT

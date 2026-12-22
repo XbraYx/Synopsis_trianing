@@ -1,3 +1,0 @@
-Command Line: /opt/Synopsys/vc_formal/X-2025.06-SP1-1/vcs-mx/linux64/bin/elabcom -simflow -KDBRESOLVER -simvdaidir /home/temporal11/digitalDesign/sky130_fifo16/fv/fpv/vcst_rtdb/.internal/design/fifo16.exe.daidir -logdir /home/temporal11/digitalDesign/sky130_fifo16/fv/fpv/vcst_rtdb/verdi/elabcomLog -Xprefer_tech_lib -saveLevel -ssy -ssv -ssz -silent +disable_message+C00373 -partialdesign -enable_vfsXCmp -enable_smXCmp -q -logdir /home/temporal11/digitalDesign/sky130_fifo16/fv/fpv/vcst_rtdb/.internal/design/fifo16.exe.daidir/kdbresolverLog -elabcom_partial_load
-uname(Linux pc-064-243.cic.ipn.mx 5.14.0-611.49.1.el9_7.x86_64 #1 SMP PREEMPT_DYNAMIC Tue Apr 7 14:39:16 EDT 2026 x86_64)
-au time 0.053354 0.011735 0.026885 delta 96006144 96006144 total 350732288 350732288

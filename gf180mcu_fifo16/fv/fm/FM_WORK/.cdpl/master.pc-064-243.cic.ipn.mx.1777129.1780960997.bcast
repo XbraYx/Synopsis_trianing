@@ -1,7 +1,0 @@
-# Master Broadcast File
-time 1780960997
-pid 1777129
-log /home/temporal11/digitalDesign/gf180mcu_fifo16/fv/fm/FM_WORK/.cdpl/master.pc-064-243.cic.ipn.mx.1777129.log
-tcp 148.204.64.243:33977
-wlog /home/temporal11/digitalDesign/gf180mcu_fifo16/fv/fm/FM_WORK/.cdpl/worker.W1.pc-064-243.cic.ipn.mx.1777451.log
-status done

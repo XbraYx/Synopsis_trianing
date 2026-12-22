@@ -1,2 +1,0 @@
-../rtl/fifo16.sv
-../rtl/fifo_ram.sv

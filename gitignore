@@ -1,0 +1,64 @@
+# Librerías y PDK
+*.db
+*.ndm
+*.lib
+*.lef
+*.tluplus
+*.nxtgrd
+*.tf
+
+# VCS y Verdi
+csrc/
+simv
+simv.daidir/
+simv.vdb/
+ucli.key
+vc_hdrs.h
+*.vpd
+*.fsdb
+*.vcd
+*.vdb/
+novas.*
+verdiLog/
+DVEfiles/
+AN.DB/
+
+# VC Formal y Formality
+vcst_rtdb/
+FM_WORK*/
+formality_svf/
+*.fss
+
+# Síntesis y P&R
+WORK/
+work/
+alib-*/
+*.pvl
+*.syn
+*.mr
+*.svf
+*.nlib/
+*.dlib/
+command.log*
+default.svf
+fc_output.txt
+CLIBs/
+
+# Resultados generados
+reports/
+outputs/
+results/
+logs/
+*.log
+*.rpt
+*.gds
+*.oas
+*.spef
+*.sdf
+
+# Temporales
+*.bak
+*.swp
+.synopsys*
+Thumbs.db
+desktop.ini
